@@ -5,6 +5,11 @@
 # Apache forwards https://ci.mines-stetienne.fr/sosa-ssn-observatory/ to the port below, bound
 # to the loopback only (deploy/sosa-ssn-observatory.conf, in sites-available).
 
+# the project's own name: without it, compose takes the folder's (deploy), shared with other
+# deployments of ci, and `--remove-orphans` in one of them stops the others (README.md,
+# "Project name of the container")
+name: sosa-ssn-observatory
+
 services:
   observatory:
     build:

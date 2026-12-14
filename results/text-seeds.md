@@ -2,19 +2,19 @@
 
 Written by `scripts/text_seeds.py`; seeds of `[[text_seed]]` in `protocol/seeds.toml`.
 
-Full texts held and scanned, bibliography included: 1494.
+Full texts held and scanned, bibliography included: 1672.
 
 ## Extensions to the Semantic Sensor Network Ontology (W3C Working Draft / Note)
 
 Strings: `vocab-ssn-ext`, `Extensions to the Semantic Sensor Network Ontology`, `w3.org/ns/ssn/ext`, `ssn-ext:`.
 
-Full texts held that contain one of them: **11** (A 11); in the reference list 6, in the body only 5.
-OpenAlex full-text search `2026-11-14T1101`: 13 works, of which 3 have no full text held (0 already candidates).
+Full texts held that contain one of them: **11** (A 10, B 1); in the reference list 5, in the body only 6.
+OpenAlex full-text search `2026-11-14T1101`: 13 works, of which 2 have no full text held (1 already candidates).
 
 | Work | Stratum | Where | Title |
 |---|---|---|---|
+| `openalex:W3160207165` | B | body | Generic autonomic adapter architecture and policy model for semantic socio-cyber-physical  |
 | `openalex:W3202612503` | A | body, references | SemML: Facilitating development of ML models for condition monitoring with semantics |
-| `openalex:W3208720461` | A | body, references | SemML: Facilitating Development of ML Models for Condition Monitoring with Semantics |
 | `openalex:W4210288813` | A | references | Semantically Enhanced IoT-Oriented Seismic Event Detection: An Application to Colima and V |
 | `openalex:W4229052159` | A | references | Combining ontology and probabilistic models for the design of bio-based product transforma |
 | `openalex:W4293149060` | A | references | Environmental and life sciences observations in knowledge graphs using NLP techniques to s |
@@ -30,8 +30,7 @@ Found by the search, no full text held:
 | OpenAlex | Year | Candidate | Title |
 |---|---|---|---|
 | W2602687041 | 2017 | no | Prediction of the mid-tracheal level using surface anatomical landmarks in adults: Clinica |
-| W3160207165 | 2020 | no | Generic autonomic adapter architecture and policy model for semantic socio-cyber-physical  |
-| W4206857894 | 2020 | no | Food transformation process description using PO2 and FoodOn |
+| W4206857894 | 2020 | yes | Food transformation process description using PO2 and FoodOn |
 
 ## Semantic Sensor Network Ontology, 2023 Edition (W3C drafts)
 

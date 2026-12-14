@@ -1,11 +1,12 @@
 // The knowledge graph in a worker: Oxigraph (WebAssembly) loads kg.ttl.gz and answers SPARQL
 // queries, so that neither the loading nor a long query freezes the page.
-// Oxigraph 0.5.13 (npm, published 2026-10-22), web build from jsDelivr.
+// Oxigraph 0.5.13 (npm, published 2026-10-22), its web build vendored in vendor/oxigraph/
+// (VENDOR.txt): the engine and its WebAssembly come from this site, no other server.
 //
 // Two uses: a module worker of the application and of the Sparklis page (messages "load" and
 // "query"), and a module imported by the service worker sw.js (the in-browser SPARQL endpoint),
 // which calls loadStore() and runQuery() itself.
-import init, * as oxigraph from "https://cdn.jsdelivr.net/npm/oxigraph@0.5.13/web.js";
+import init, * as oxigraph from "./vendor/oxigraph/web.js";
 
 const RESULTS = {
   json: "application/sparql-results+json", xml: "application/sparql-results+xml",

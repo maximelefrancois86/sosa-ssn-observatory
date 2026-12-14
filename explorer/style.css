@@ -178,6 +178,7 @@ dl.kv dd { margin: 0; overflow-wrap: anywhere; }
 .codes td:first-child { white-space: nowrap; font-weight: 600; }
 .codes td { overflow-wrap: anywhere; }
 blockquote.quote { margin: .3rem 0; padding: .2rem .7rem; border-left: 3px solid var(--line); font-style: italic; overflow-wrap: anywhere; }
+.anchor { margin: .2rem 0; padding-left: .7rem; border-left: 3px solid var(--line); overflow-wrap: anywhere; }
 .who { color: var(--muted); font-size: .85em; white-space: nowrap; }
 .status { padding: .4rem .7rem; border-radius: 6px; background: var(--soft); display: inline-block; }
 .status.err { background: var(--bad-bg); color: var(--bad); }

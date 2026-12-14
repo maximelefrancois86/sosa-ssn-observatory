@@ -1,0 +1,14 @@
+# question: Which works use the 2023 Edition of SOSA/SSN, and which the 2017 Recommendation, as the language model coded the version they use?
+# group: version
+# slr:q-version_used is asked of the works that use SOSA/SSN (engagement E3 to E5): their
+# namespace IRIs and term names show the version.
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?work ?title ?year ?version WHERE {
+  VALUES ?version { "ssn-2023" "sosa-ssn-2017" }
+  ?c a slr:Coding ; slr:about ?work ; slr:question slr:q-version_used ; slr:value ?version .
+  OPTIONAL { ?work fabio:hasPublicationYear ?year }
+  OPTIONAL { ?work dcterms:title ?title }
+}
+ORDER BY ?version DESC(?year)

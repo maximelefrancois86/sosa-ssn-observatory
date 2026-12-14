@@ -3,9 +3,10 @@
 Full-text harvest `2026-11-07T1627` (282 queries, strings of `results/search-strings.csv`: namespace IRIs under several spellings, prefixed names; no local names), against the OpenAlex candidate corpus of `results/scoping.md` and the last Semantic Scholar harvest; computed by `scripts/stratum_d.py`. **Not screened**: the precision of the search is not measured yet.
 
 - Distinct works found: **856**; truncated queries: 0
-- Already OpenAlex candidates: 213 — A 150 of 886 (16.9 %), B 28 of 626 (4.5 %), C 35 of 792 (4.4 %)
-- Not OpenAlex candidates but citing a seed according to Semantic Scholar: 28
+- Already OpenAlex candidates: 235 — A 164 of 1091 (15.0 %), B 31 of 751 (4.1 %), C 40 of 923 (4.3 %)
+- Not OpenAlex candidates but citing a seed according to Semantic Scholar: 6
 - **Stratum D (cites no seed in either source): 615**, by signal (rule in the script, precision to measure): strong 104, weak 468, early 43
+- Distinct works of stratum D after duplicate resolution (scripts/dedupe.py): 609 (strong 104, weak 462, early 43); 6 are another record of a work counted elsewhere
 
 ## Stratum D by what was found
 
@@ -69,33 +70,33 @@ A crude indicator of relevance (ontology, semantic, RDF, OWL, linked data, knowl
 
 | string | works | OpenAlex candidates | citing per Semantic Scholar | stratum D | stratum D, strong |
 |---|---|---|---|---|---|
-| `sosa:Sensor` | 171 | 90 | 10 | 71 | 22 |
-| `ssn:Sensor` | 138 | 29 | 4 | 105 | 9 |
-| `ssn:System` | 137 | 12 | 4 | 121 | 8 |
-| `w3.org/ns/sosa` | 87 | 45 | 3 | 39 | 39 |
-| `w3.org/ns/ssn` | 57 | 29 | 3 | 25 | 25 |
+| `sosa:Sensor` | 171 | 98 | 2 | 71 | 22 |
+| `ssn:Sensor` | 138 | 32 | 1 | 105 | 9 |
+| `ssn:System` | 137 | 15 | 1 | 121 | 8 |
+| `w3.org/ns/sosa` | 87 | 48 | 0 | 39 | 39 |
+| `w3.org/ns/ssn` | 57 | 32 | 0 | 25 | 25 |
 | `ssn:Condition` | 53 | 0 | 0 | 53 | 1 |
-| `sosa:Observation` | 45 | 32 | 2 | 11 | 9 |
-| `purl.oclc.org/NET/ssnx/ssn` | 40 | 18 | 3 | 19 | 19 |
-| `ssn:Observation` | 38 | 17 | 2 | 19 | 9 |
+| `sosa:Observation` | 45 | 34 | 0 | 11 | 9 |
+| `purl.oclc.org/NET/ssnx/ssn` | 40 | 21 | 0 | 19 | 19 |
+| `ssn:Observation` | 38 | 19 | 0 | 19 | 9 |
 | `ssn:Sensitivity` | 28 | 0 | 0 | 28 | 1 |
 | `sosa:System` | 25 | 1 | 1 | 23 | 0 |
 | `ssn:Input` | 22 | 1 | 1 | 20 | 2 |
 | `ssn:Output` | 20 | 1 | 1 | 18 | 1 |
 | `ssn:Platform` | 20 | 2 | 0 | 18 | 4 |
 | `sosa:resultTime` | 18 | 13 | 0 | 5 | 5 |
-| `sosa:madeBySensor` | 17 | 10 | 1 | 6 | 6 |
+| `sosa:madeBySensor` | 17 | 11 | 0 | 6 | 6 |
 | `sosa:hasSimpleResult` | 14 | 11 | 0 | 3 | 3 |
 | `ssn:Device` | 14 | 3 | 0 | 11 | 4 |
-| `sosa:hasResult` | 13 | 8 | 1 | 4 | 4 |
+| `sosa:hasResult` | 13 | 9 | 0 | 4 | 4 |
 | `sosa:observes` | 13 | 5 | 0 | 8 | 2 |
 | `ssn:Property` | 12 | 5 | 0 | 7 | 4 |
 | `sosa:observedProperty` | 10 | 8 | 0 | 2 | 2 |
-| `ssn:FeatureOfInterest` | 10 | 6 | 1 | 3 | 3 |
-| `ssn:featureOfInterest` | 10 | 6 | 1 | 3 | 3 |
+| `ssn:FeatureOfInterest` | 10 | 7 | 0 | 3 | 3 |
+| `ssn:featureOfInterest` | 10 | 7 | 0 | 3 | 3 |
 | `ssn:Process` | 10 | 1 | 0 | 9 | 0 |
 | `ssn:Sensing` | 10 | 1 | 0 | 9 | 2 |
-| `ssn:Stimulus` | 10 | 3 | 1 | 6 | 1 |
+| `ssn:Stimulus` | 10 | 4 | 0 | 6 | 1 |
 | `sosa:Platform` | 9 | 4 | 0 | 5 | 4 |
 | `sosa:Procedure` | 9 | 5 | 0 | 4 | 4 |
 | `ssn:Frequency` | 9 | 0 | 0 | 9 | 1 |
@@ -103,7 +104,7 @@ A crude indicator of relevance (ontology, semantic, RDF, OWL, linked data, knowl
 | `sosa:Actuator` | 8 | 4 | 0 | 4 | 3 |
 | `sosa:FeatureOfInterest` | 8 | 6 | 0 | 2 | 2 |
 | `sosa:hosts` | 8 | 3 | 0 | 5 | 1 |
-| `sosa:ObservableProperty` | 8 | 5 | 1 | 2 | 2 |
+| `sosa:ObservableProperty` | 8 | 6 | 0 | 2 | 2 |
 | `ssn:detects` | 8 | 1 | 0 | 7 | 0 |
 | `ssn:observedBy` | 8 | 5 | 0 | 3 | 3 |
 | `ssn:observes` | 8 | 6 | 0 | 2 | 0 |

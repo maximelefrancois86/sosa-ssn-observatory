@@ -14,6 +14,7 @@ Standard library only.
 """
 import csv
 import datetime as dt
+import collections
 import json
 import pathlib
 import sys
@@ -37,6 +38,11 @@ def date(stamp):
     """2026-11-07T1337 or 2026-11-07 -> 7 November 2026."""
     d = dt.date.fromisoformat(stamp[:10])
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
+
+
+def ymd(stamp):
+    """2026-11-07T1337 or 2026-11-07 -> 2026/11/07, where a caption has no room for more."""
+    return stamp[:10].replace("-", "/")
 
 
 def tex_escape(s):
@@ -76,6 +82,7 @@ def main():
         st = s["strata"]
         m.add("harvest", s["harvest"])
         m.add("harvest-date", date(s["harvest"]))
+        m.add("harvest-date-ymd", ymd(s["harvest"]))
         m.add("seeds", num(len(s["seeds"])))
         m.add("candidates", num(n))
         for k in "ABC":
@@ -133,6 +140,33 @@ def main():
     else:
         m.missing("results/scoping.json")
 
+    # the share of the works of strata A and B (full text) that use SOSA/SSN (E3 to E5), per
+    # year from 2018, the first year after the 2017 Recommendation, as the engagement figure of
+    # the ESWC paper drew it (article/eswc-resource/figures/gen_engagement.py; Maxime,
+    # 2026-12-13: the panel is replaced by a sentence)
+    eby = RESULTS / "figures/hyp-engagement-by-year.csv"
+    if eby.exists():
+        m.source("results/figures/hyp-engagement-by-year.csv (scripts/hypothetical_findings.py)")
+        shares = []
+        with open(eby, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if int(r["year"]) < 2018:
+                    continue
+                use = int(r["E3"]) + int(r["E4"]) + int(r["E5"])
+                n = use + int(r["E0"]) + int(r["E1"]) + int(r["E2"])
+                if n:
+                    shares.append((round(100 * use / n), int(r["year"])))
+        if shares:
+            m.add("hyp-eng-ab-year-first", str(min(y for _, y in shares)))
+            m.add("hyp-eng-ab-year-last", str(max(y for _, y in shares)))
+            lo, hi = min(shares), max(shares)
+            m.add("hyp-eng-ab-year-use-min-pct", f"{lo[0]}\\%")
+            m.add("hyp-eng-ab-year-use-min-year", str(lo[1]))
+            m.add("hyp-eng-ab-year-use-max-pct", f"{hi[0]}\\%")
+            m.add("hyp-eng-ab-year-use-max-year", str(hi[1]))
+    else:
+        m.missing("results/figures/hyp-engagement-by-year.csv")
+
     v = load("venue-risk.json")
     if v:
         m.source("results/venue-risk.json (scripts/venue_risk.py)")
@@ -144,7 +178,8 @@ def main():
         m.add("flagged-mdpi-pct", pct(mdpi, v["candidates"]))
         if s:
             for k in "ABC":
-                m.add(f"flagged-{k.lower()}-pct", pct(v["flagged_by_stratum"].get(k, 0), s["strata"][k]["works"]))
+                den = (v.get("candidates_by_stratum") or {}).get(k) or s["strata"][k]["works"]
+                m.add(f"flagged-{k.lower()}-pct", pct(v["flagged_by_stratum"].get(k, 0), den))
         r = v.get("register")
         if r:
             m.add("register-date", date(r["snapshot"]))
@@ -166,8 +201,19 @@ def main():
         for k in "ABC":
             m.add(f"s2-new-{k.lower()}", num(c["not_in_openalex_by_stratum"][k]))
         m.add("s2-new-ab", num(c["not_in_openalex_by_stratum"]["A"] + c["not_in_openalex_by_stratum"]["B"]))
+        if "not_in_openalex_with_text" in c:   # the S2-only works with an S2ORC text: items
+            wt = c["not_in_openalex_with_text_by_stratum"]
+            m.add("s2-new-with-text", num(c["not_in_openalex_with_text"]))
+            m.add("s2-new-with-text-ab", num(wt["A"] + wt["B"]))
+            for k in "ABC":
+                m.add(f"s2-new-with-text-{k.lower()}", num(wt[k]))
+            m.add("s2-new-without-text", num(c["not_in_openalex"] - c["not_in_openalex_with_text"]))
+            m.add("s2-new-ab-without-text", num(c["not_in_openalex_by_stratum"]["A"] + c["not_in_openalex_by_stratum"]["B"]
+                                                - wt["A"] - wt["B"]))
         m.add("s2-contexts-pct", pct(c["with_contexts"], c["citation_records"], 0))
-        if s:
+        if "candidate_works_not_in_s2" in c:  # candidate works (scripts/dedupe.py) with no S2 record
+            m.add("openalex-not-in-s2", num(c["candidate_works_not_in_s2"]))
+        elif s:
             m.add("openalex-not-in-s2", num(s["candidates"] - c["in_openalex"]))
     else:
         m.missing("results/sources.json")
@@ -183,6 +229,8 @@ def main():
             m.add(f"fulltext-recall-{k.lower()}-pct", pct(n_k, d["corpus_by_stratum"][k]))
         m.add("fulltext-s2-only", num(d["s2_only"]))
         m.add("stratum-d", num(d["stratum_d"]))
+        if "stratum_d_works" in d:   # distinct works, versions of a work counted elsewhere left out
+            m.add("stratum-d-works", num(d["stratum_d_works"]))
         for k in ("strong", "weak", "early"):
             m.add(f"stratum-d-{k}", num(d["signal"][k]))
             x = d["semweb_term"][k]
@@ -391,14 +439,7 @@ def main():
     else:
         m.missing("results/usage-leads.json")
 
-    du = load("duplicates.json")
-    if du:
-        m.source("results/duplicates.json (scripts/dedupe.py): a proposal, not applied")
-        m.add("dup-clusters", num(du["clusters"]))
-        m.add("dup-linked", num(du["linked"]))
-        m.add("dup-after", num(du["after"]))
-    else:
-        m.missing("results/duplicates.json")
+    # results/duplicates.json (scripts/dedupe.py) declares its prefix, dup: the generic loader below
 
     runs = [json.loads(x.read_text(encoding="utf-8")) | {"_file": x.name}
             for x in sorted(ROOT.glob("raw/*-oa-fulltext-manifest.json"))]
@@ -490,12 +531,17 @@ def main():
             m.add(f"{k}-use-missed", num(r["use_missed"]["missed"]))
             m.add(f"{k}-use-missed-pct", pct(r["use_missed"]["missed"], r["use_missed"]["n"], 0))
             m.add(f"{k}-within-one-pct", pct(r["within_one"], 1, 0))
+            if r.get("engagement_weighted_kappa") is not None:
+                m.add(f"{k}-engagement-wkappa", f"{r['engagement_weighted_kappa']:.2f}")
+                ci = r.get("engagement_weighted_kappa_ci")
+                if ci:
+                    m.add(f"{k}-engagement-wkappa-ci", f"{ci[0]:.2f}--{ci[1]:.2f}")
 
     h = load("hypothetical-findings.json")
     if h:
         # HYPOTHETICAL: the model's codes taken as the readers' decisions (Maxime, 2026-11-13);
         # printed only inside the light blue \hypothetical{} boxes of common/draft.tex
-        m.source("results/hypothetical-findings.json (scripts/hypothetical_findings.py): HYPOTHETICAL, not results")
+        m.source("results/hypothetical-findings.json (scripts/hypothetical_findings.py): codes of the language models; targeted human check under way (record review/107)")
         for key, value in h["macros"].items():
             m.add(f"hyp-{key}", value)
 
@@ -509,7 +555,7 @@ def main():
     pc = load("pattern-coding.json")
     if pc and pc.get("macros"):
         # HYPOTHETICAL: the modelling patterns coded from excerpts by Claude agents, unchecked
-        m.source("results/pattern-coding.json (scripts/pattern_coding.py): HYPOTHETICAL, agent codes")
+        m.source("results/pattern-coding.json (scripts/pattern_coding.py): codes of Claude agents from excerpts; targeted human check under way (record review/107)")
         for key, value in pc["macros"].items():
             m.add(f"hyp-pat-{key}", value)
         # agreement of the second, blind coder on its sample (Cohen's kappa per question)
@@ -523,13 +569,77 @@ def main():
             m.add("hyp-pat-agree-kappa-median", f"{kappas[len(kappas) // 2]:.2f}")
             for q, v in ag.items():
                 m.add(f"hyp-pat-agree-{q.replace('_', '-')}-kappa", f"{v['kappa']:.2f}")
+            # the same, on the works where at least one coder sees the choice ("not shown" by
+            # both left out: it dominates and inflates kappa)
+            sk = sorted(v["shown_kappa"] for v in ag.values() if v.get("shown_kappa") is not None)
+            if sk:
+                ns = sorted(v["shown_n"] for v in ag.values())
+                m.add("hyp-pat-agree-shown-kappa-min", f"{sk[0]:.2f}")
+                m.add("hyp-pat-agree-shown-kappa-max", f"{sk[-1]:.2f}")
+                m.add("hyp-pat-agree-shown-kappa-median", f"{sk[len(sk) // 2]:.2f}")
+                m.add("hyp-pat-agree-shown-n-min", num(ns[0]))
+                m.add("hyp-pat-agree-shown-n-max", num(ns[-1]))
+                for q, v in ag.items():
+                    qk = q.replace("_", "-")
+                    m.add(f"hyp-pat-agree-{qk}-shown-n", num(v["shown_n"]))
+                    if v.get("shown_kappa") is not None:
+                        m.add(f"hyp-pat-agree-{qk}-shown-kappa", f"{v['shown_kappa']:.2f}")
+                    if v.get("shown_ac1") is not None:
+                        m.add(f"hyp-pat-agree-{qk}-shown-ac1", f"{v['shown_ac1']:.2f}")
+                    m.add(f"hyp-pat-agree-{qk}-shown-same-pct", pct(v["shown_exact"], v["shown_n"], 0) if v["shown_n"] else "--")
+                    m.add(f"hyp-pat-agree-{qk}-n", num(v["n"]))
+                # the kinds of difference between the two coders, all questions together
+                if all("differences" in v for v in ag.values()):
+                    kinds = collections.Counter()
+                    for v in ag.values():
+                        kinds.update(v["differences"])
+                    tot = sum(kinds.values())
+                    m.add("hyp-pat-agree-diff", num(tot))
+                    for k in ("not_shown", "overlap", "disjoint"):
+                        m.add(f"hyp-pat-agree-diff-{k.replace('_', '-')}", num(kinds[k]))
+                        m.add(f"hyp-pat-agree-diff-{k.replace('_', '-')}-pct", pct(kinds[k], tot, 0))
+                ac = sorted(v["shown_ac1"] for v in ag.values() if v.get("shown_ac1") is not None)
+                if ac:
+                    m.add("hyp-pat-agree-shown-ac1-min", f"{ac[0]:.2f}")
+                    m.add("hyp-pat-agree-shown-ac1-max", f"{ac[-1]:.2f}")
+                    m.add("hyp-pat-agree-shown-ac1-median", f"{ac[len(ac) // 2]:.2f}")
+                    # one figure for all the questions: the mean of the AC1 of each question,
+                    # weighted by its works (Maxime, 2026-12-13); a pooled AC1 would mix
+                    # questions whose chance agreement differs
+                    wq = [(v["shown_ac1"], v["shown_n"]) for v in ag.values()
+                          if v.get("shown_ac1") is not None and v["shown_n"]]
+                    m.add("hyp-pat-agree-shown-ac1-weighted",
+                          f"{sum(a * n for a, n in wq) / sum(n for _, n in wq):.2f}")
+                    m.add("hyp-pat-agree-shown-ac1-weighted-n", num(sum(n for _, n in wq)))
         if pc.get("quotes"):
             m.add("hyp-pat-quotes", num(pc["quotes"]))
+        pp = ROOT / "screening/pattern-population.jsonl"
+        if pp.exists():  # users (E3-E5, full text) or name writers, the seeds and non-works aside
+            m.add("hyp-pat-population", num(sum(1 for line in open(pp, encoding="utf-8") if line.strip())))
+        # the rare options of each question (fewer than 5 works), counted together for Table 3
+        for q, v in pc["questions"].items():
+            qk = q.replace("_", "-")
+            rare = [x for x, n in v["counts"].items() if x != "not-shown" and n < 5]
+            ws = set().union(*(set(v["works"].get(x, [])) for x in rare)) if rare else set()
+            m.add(f"hyp-pat-{qk}-other", num(len(ws)))
+            m.add(f"hyp-pat-{qk}-other-pct", pct(len(ws), v["shown"], 0) if v["shown"] else "--")
+            m.add(f"hyp-pat-{qk}-other-list", ", ".join(x.replace("-", " ") for x in sorted(rare)) or "none")
 
-    ow = load("observatory-watch.json")
+    # the watch whose works the release took in (harvest_openalex.py --take-in): its stamped
+    # copy, so that a later monthly run does not change the figures; else the last watch
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from strata import load_corpus
+    intakes = sorted({w["intake"] for w in load_corpus() if w.get("intake")})
+    name = f"observatory-watch-{intakes[-1]}.json" if intakes else "observatory-watch.json"
+    ow = load(name) or load("observatory-watch.json")
     if ow:
-        m.source("results/observatory-watch.json (scripts/observatory_watch.py)")
-        m.add("watch-new", num(ow["new"]))
+        m.source(f"results/{name} (scripts/observatory_watch.py)")
+        if intakes:
+            m.add("watch-taken", num(sum(1 for w in load_corpus() if w.get("intake") == intakes[-1])))
+        # the works not yet in the review, less those with the title of a candidate (probably
+        # another version of it, to be merged by scripts/dedupe.py)
+        m.add("watch-new", num(ow["new"] - ow["probable_versions"]))
+        m.add("watch-versions", num(ow["probable_versions"]))
         m.add("watch-known", num(ow["known"]))
         m.add("watch-date", date(ow["stamp"]))
 
@@ -540,6 +650,47 @@ def main():
         for key, value in kg["macros"].items():
             m.add(f"kg-{key}", value)
 
+    wp = ROOT / "explorer/data/works.json"
+    if wp.exists():
+        # the works the observatory holds (scripts/build_kg.py): the reference harvest, plus the
+        # works that only Semantic Scholar or S2ORC links to a seed, plus stratum D
+        ws = json.loads(wp.read_text(encoding="utf-8"))["works"]
+        m.source("explorer/data/works.json (scripts/build_kg.py)")
+        st = collections.Counter(w["stratum"] for w in ws)
+        m.add("obs-works", num(len(ws)))
+        for s in "ABCD":
+            m.add(f"obs-stratum-{s.lower()}", num(st.get(s, 0)))
+        m.add("obs-strata-abc", num(sum(st.get(s, 0) for s in "ABC")))
+        m.add("obs-engagement-uncertain", num(sum(bool(w.get("engagement_uncertain")) for w in ws)))
+        m.add("obs-coded", num(sum(bool(w.get("engagement")) for w in ws)))
+        m.add("obs-flagged-venue", num(sum(bool(w.get("flagged_venue")) for w in ws)))
+        # the flow of the works (the ESWC review asked for it): stratum D from the full-text
+        # search of OpenAlex and from the S2ORC scan; the works of A, B, D not coded (no full
+        # text, and no abstract for A and B; D is coded from full texts only)
+        m.add("obs-stratum-d-s2orc", num(sum(w["stratum"] == "D" and w["id"].startswith("s2orc:") for w in ws)))
+        m.add("obs-stratum-d-openalex", num(sum(w["stratum"] == "D" and not w["id"].startswith("s2orc:") for w in ws)))
+        abd = [w for w in ws if w["stratum"] in ("A", "B", "D")]
+        m.add("obs-abd", num(len(abd)))
+        m.add("obs-uncoded-ab", num(sum(w["stratum"] in ("A", "B") and not w.get("basis") for w in abd)))
+        m.add("obs-uncoded-d", num(sum(w["stratum"] == "D" and not w.get("basis") for w in abd)))
+        m.add("obs-uncoded-abd", num(sum(not w.get("basis") for w in abd)))
+        m.add("obs-fulltext-abd", num(sum(w.get("basis") == "full text" for w in abd)))
+        m.add("obs-abstract-ab", num(sum(w.get("basis") == "abstract" for w in abd)))
+        mp = ROOT / "explorer/data/meta.json"
+        if mp.exists():
+            m.add("obs-date", date(json.loads(mp.read_text(encoding="utf-8"))["date"]))
+            m.add("obs-date-ymd", ymd(json.loads(mp.read_text(encoding="utf-8"))["date"]))
+
+    vnt = ROOT / "explorer/build/public/vocab.nt"
+    if vnt.exists():
+        # the vocabulary slr: of the public build (scripts/linked_data.py): its code lists
+        m.source("explorer/build/public/vocab.nt (scripts/linked_data.py)")
+        typ = "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>"
+        lines = vnt.read_text(encoding="utf-8").splitlines()
+        m.add("vocab-schemes", num(sum(f"{typ} <http://www.w3.org/2004/02/skos/core#ConceptScheme>" in l for l in lines)))
+        m.add("vocab-concepts", num(sum(f"{typ} <http://www.w3.org/2004/02/skos/core#Concept>" in l for l in lines)))
+        m.add("vocab-triples", num(sum(1 for l in lines if l.strip())))
+
     t = load("text-seeds.json")
     if t:
         m.source("results/text-seeds.json (scripts/text_seeds.py)")
@@ -549,6 +700,19 @@ def main():
             m.add(f"textseed-{key}-refs", num(v["in_references"]))
             m.add(f"textseed-{key}-search", num(v["search_found"]))
             m.add(f"textseed-{key}-new", num(len(v["search_new"])))
+
+    # any other result that declares its own prefix: results/<name>.json with
+    # {"macro_prefix": "x", "macros": {key: printed value}} gives \slr{x-key}; new scripts plug
+    # in without editing this file
+    for f in sorted((ROOT / "results").glob("*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and d.get("macro_prefix") and isinstance(d.get("macros"), dict):
+            m.source(f"results/{f.name} ({d.get('generated_by', 'its script')})")
+            for key, value in d["macros"].items():
+                m.add(f"{d['macro_prefix']}-{key}", value)
 
     head = ["% Figures of the papers, generated by slr/scripts/article_macros.py: do not edit.",
             "% Use: \\slr{key}. An unknown key prints as ??key?? and warns.",

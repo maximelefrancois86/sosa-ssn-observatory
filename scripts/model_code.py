@@ -40,7 +40,10 @@ The stronger models of [checks] (`prepare --model sonnet|opus`) code a nested pa
 `--sample N` keeps the N first works in an order fixed by a seeded hash of each work, so the
 part coded by one model contains the smaller part coded by another. `compare` measures the
 agreement between the models on the works they share (`results/model-comparison.md`), the
-first rungs of the ladder that ends with the readers' blind codes (pilotage review/105).
+first rungs of the ladder that ends with the readers' blind codes (pilotage review/105),
+on one text per work (scripts/dedupe.py). The recommendations stay one per item (the review
+application shows items); the analyses take one coding per work
+(hypothetical_findings.one_coding_per_work).
 
 `submit` refuses a batch that would take the month's cost of its model over the ceiling of
 [budget.monthly], or that would spend more than the account's credit left ([budget.credit],
@@ -351,7 +354,9 @@ def cmd_prepare(args):
         done = set()
         for m in (ROOT / "raw").glob("*-model-manifest.json"):
             man = json.loads(m.read_text(encoding="utf-8"))
-            if (ROOT / f"raw/{man['stamp']}-model-batch.json").exists() and man["model"]["id"] == cfg["model"]["id"] \
+            # sent: as a batch of the API, or coded by subagents (scripts/agent_run.py collect)
+            sent = any((ROOT / f"raw/{man['stamp']}-model-{x}.json").exists() for x in ("batch", "agents"))
+            if sent and man["model"]["id"] == cfg["model"]["id"] \
                     and man["system_sha256"] == sha(system):
                 done.update((w["item"], w["body_sha256"]) for w in man["works"])
         chosen = [i for i in chosen if (i, sha(bodies[i])) not in done]
@@ -680,13 +685,28 @@ def kappa(pairs):
     return None if pe == 1 else (po - pe) / (1 - pe)
 
 
-def kappa_ci(pairs, n_boot=2000, seed=20261113):
+def weighted_kappa(pairs, levels):
+    """Cohen's kappa with linear weights, for an ordinal scale (the engagement E0 < … < E5);
+    pairs with a label outside `levels` are left out. None when undefined."""
+    idx = {v: i for i, v in enumerate(levels)}
+    pr = [(idx[a], idx[b]) for a, b in pairs if a in idx and b in idx]
+    n, k = len(pr), len(levels) - 1
+    if not n or not k:
+        return None
+    ca, cb = collections.Counter(a for a, _ in pr), collections.Counter(b for _, b in pr)
+    do = sum(abs(a - b) for a, b in pr) / n / k
+    de = sum(ca[i] * cb[j] * abs(i - j) for i in ca for j in cb) / n / n / k
+    return None if de == 0 else 1 - do / de
+
+
+def kappa_ci(pairs, n_boot=2000, seed=20261113, stat=None):
     """A 95 % bootstrap interval of Cohen's kappa (percentiles; resampling the works)."""
     import random
     if len(pairs) < 5:
         return None
     rnd = random.Random(seed)
-    ks = sorted(k for k in (kappa([rnd.choice(pairs) for _ in pairs]) for _ in range(n_boot)) if k is not None)
+    stat = stat or kappa
+    ks = sorted(k for k in (stat([rnd.choice(pairs) for _ in pairs]) for _ in range(n_boot)) if k is not None)
     return [ks[int(0.025 * len(ks))], ks[int(0.975 * len(ks)) - 1]] if ks else None
 
 
@@ -717,13 +737,17 @@ def cmd_compare(args):
     L = ["# The models against each other\n",
          "Computed by `scripts/model_code.py compare` from the runs of `raw/`: each model of "
          "protocol/model.toml on the works it coded from the full text, against each stronger model on "
-         "the works they share. Agreement between models, not accuracy: the readers' blind codes are the "
+         "the works they share (one text per work, scripts/dedupe.py). Agreement between models, not accuracy: the readers' blind codes are the "
          "reference (pilotage review/105).\n",
          "Models: " + ", ".join(f"{n} ({m}, {len(coded[n])} works)" for n, m in ladder) + ".\n"]
     for i, (na, _) in enumerate(ladder):
         for nb, _ in ladder[i + 1:]:
             a, b = coded[na], coded[nb]
             shared = sorted(w for w in set(a) & set(b) if a[w]["_body"] == b[w]["_body"])
+            # one work, one comparison (scripts/dedupe.py): of the texts of one work that both
+            # models coded, the kept record's
+            from strata import one_per_work
+            shared = sorted(one_per_work(shared).values())
             if not shared:
                 continue
             row = {"pair": f"{na}-{nb}", "works": len(shared), "questions": {}}
@@ -753,6 +777,9 @@ def cmd_compare(args):
             row["use_kappa"] = kappa([(x in use, y in use) for x, y in eng])
             row["use_kappa_ci"] = kappa_ci([(x in use, y in use) for x, y in eng])
             row["use_missed"] = {"n": len(strong_use), "missed": sum(x in ("E0", "E1") for x, _ in strong_use)}
+            levels = ["E0", "E1", "E2", "E3", "E4", "E5"]
+            row["engagement_weighted_kappa"] = weighted_kappa(eng, levels)
+            row["engagement_weighted_kappa_ci"] = kappa_ci(eng, stat=lambda pr: weighted_kappa(pr, levels))
             row["within_one"] = sum(x[:1] == "E" and y[:1] == "E" and abs(int(x[1]) - int(y[1])) <= 1
                                     for x, y in eng) / len(eng)
             row["confusion"] = conf

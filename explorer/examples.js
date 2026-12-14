@@ -1,7 +1,7 @@
 // Example SPARQL queries of the observatory, on data/kg.ttl.gz (shape: slr/scripts/build_kg.py).
 // The prefixes come from data/meta.json ("prefixes", written by build_kg.py), so that the IRIs
 // of the queries are always those of the graph.
-const ORDER = ["slr", "kg", "fabio", "cito", "mod", "dcterms", "dcat", "prov", "oa", "rdfs", "xsd", "sosa", "ssn"];
+const ORDER = ["slr", "kg", "fabio", "cito", "mod", "dcterms", "dcat", "prov", "oa", "rdfs", "skos", "xsd", "sosa", "ssn"];
 export function prefixBlock(prefixes) {
   return ORDER.filter((p) => prefixes && prefixes[p]).map((p) => `PREFIX ${p}: <${prefixes[p]}>`).join("\n");
 }
@@ -63,9 +63,10 @@ ORDER BY ?version DESC(?works)`,
     title: "Namespace errors before 2023-09-21",
     query: `# Works whose SOSA/SSN names (found by script in the text) put a term in the wrong
 # namespace, published before the decision of 2023-09-21 that put every SSN term
-# into sosa: too (or classed "before the decision" by publication date)
+# into sosa: too (or classed "before the decision" by publication date). A name class
+# is a SKOS concept (slr:codes-names); its notation is the code.
 SELECT ?work ?year (GROUP_CONCAT(DISTINCT ?class; separator=" · ") AS ?classes) WHERE {
-  ?work slr:nameClass ?class .
+  ?work slr:nameClass/skos:notation ?class .
   FILTER (STRSTARTS(?class, "ns-") && !CONTAINS(?class, "after the decision"))
   OPTIONAL { ?work fabio:hasPublicationYear ?y }
   BIND (xsd:integer(STR(?y)) AS ?year)
@@ -81,7 +82,7 @@ ORDER BY ?year`,
 SELECT ?stratum ?characterisation (COUNT(?cit) AS ?works) WHERE {
   ?cit a cito:Citation ; cito:hasCitingEntity ?work ;
        cito:hasCitationCharacterization ?characterisation .
-  ?work slr:stratum ?stratum .
+  ?work slr:stratum/skos:notation ?stratum .
 }
 GROUP BY ?stratum ?characterisation
 ORDER BY ?stratum DESC(?works)`,
@@ -92,7 +93,7 @@ ORDER BY ?stratum DESC(?works)`,
 # reuse SOSA/SSN (MOD: mod:reliesOn), with the version they rely on
 SELECT ?work ?artefact ?kind ?reliesOn WHERE {
   ?work slr:publishes ?artefact .
-  ?artefact slr:artefactKind ?kind ; mod:reliesOn ?reliesOn .
+  ?artefact slr:artefactKind/skos:notation ?kind ; mod:reliesOn ?reliesOn .
   FILTER (?kind IN ("ontology", "alignment", "shacl-shapes", "design-pattern"))
 }
 ORDER BY ?kind ?work`,
@@ -109,6 +110,21 @@ GROUP BY ?agent ?name ?kind
 ORDER BY DESC(?answers)`,
   },
 ];
+
+// the code lists: every closed value of the codes is a SKOS concept
+EXAMPLES.push({
+  title: "The options of a modelling choice, with their definitions (code lists)",
+  query: `# Every closed value of the codes is a SKOS concept of the code list of its question
+# (slr:codeList); a coding points to its concepts with slr:code. Here the options of the
+# modelling choice "time", with their definitions and the number of works that take each.
+SELECT ?option ?definition (COUNT(DISTINCT ?work) AS ?works) WHERE {
+  slr:p-time slr:codeList ?list .
+  ?concept skos:inScheme ?list ; skos:notation ?option ; skos:definition ?definition .
+  OPTIONAL { ?c slr:code ?concept ; slr:about ?work }
+}
+GROUP BY ?option ?definition
+ORDER BY DESC(?works)`,
+});
 
 // the licence of the graph, on its dataset node
 EXAMPLES.push({

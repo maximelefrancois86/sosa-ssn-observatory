@@ -4,7 +4,11 @@
     python3 -I scripts/scoping.py            # writes results/scoping.md
 
 Reads corpus/openalex-candidates.jsonl.gz and protocol/seeds.toml. Every figure of
-results/scoping.md comes from this script; none is copied by hand.
+results/scoping.md comes from this script; none is copied by hand. The figures count the
+distinct works (scripts/dedupe.py, corpus/duplicate-of.csv): a candidate linked to another
+OpenAlex record counts under its kept record, which takes the seeds of its cluster; the
+number of records harvested and the changes since the previous harvest are those of the
+records.
 """
 import collections
 import gzip
@@ -15,7 +19,8 @@ import sys
 import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from strata import ROOT, STRATA, load_corpus, load_seeds, seed_group, stratum as stratum_of  # noqa: E402
+from strata import (ROOT, STRATA, canonical, load_corpus, load_seeds, merged_seeds, seed_group,  # noqa: E402
+                    stratum as stratum_of)
 
 RISKY_DOI_PREFIXES = {"10.3390": "MDPI"}
 
@@ -72,22 +77,34 @@ def changes_since_previous(seeds):
 
 
 def main():
-    works = load_corpus()
+    records = load_corpus()
     seeds = load_seeds()
     role = {s["key"]: s["role"] for s in seeds}
     manifest = sorted(ROOT.glob("raw/*-openalex-manifest.json"))[-1]
     stamp = json.loads(manifest.read_text(encoding="utf-8"))["stamp"]
+    # one work, one record (scripts/dedupe.py): the candidates linked to another OpenAlex record
+    # count under their kept record, which takes the seeds of its whole cluster
+    works = []
+    for w in records:
+        k = canonical(f"openalex:{w['openalex']}")
+        if k.startswith("openalex:") and k != f"openalex:{w['openalex']}":
+            continue
+        sd = merged_seeds(k)
+        works.append({**w, "seeds": sd} if sd is not None and set(sd) != set(w["seeds"]) else w)
     n = len(works)
 
     def group(w):
         return seed_group(w, role)
 
-    F = {"harvest": stamp, "candidates": n}  # results/scoping.json, read by article_macros.py
+    # results/scoping.json, read by article_macros.py
+    F = {"harvest": stamp, "candidates": n, "records": len(records), "records_linked": len(records) - n}
 
     L = [f"# Scoping figures of the candidate corpus\n",
          f"Harvest `{stamp}` (OpenAlex, forward citations of the seeds in `protocol/seeds.toml`). "
          f"No screening yet: these are **candidates**, not included studies.\n",
-         f"- Distinct candidate works: **{n}**"]
+         f"- Candidate records: {len(records)}; linked to another OpenAlex record of their work "
+         f"(scripts/dedupe.py): {len(records) - n}; **distinct candidate works: {n}**, which the figures "
+         "below count"]
     g = collections.Counter(group(w) for w in works)
     F["seed_groups"] = dict(g)
     L.append("- By seed group: " + ", ".join(f"{k} {v} ({pct(v, n)})" for k, v in g.most_common()))
@@ -108,10 +125,10 @@ def main():
     sec = sum(1 for w in works if secondary.search(w["title"]))
     L.append(f"- Likely secondary studies (survey, review, state of the art, systematic, mapping study, "
              f"bibliometric in the title): {sec} ({pct(sec, n)})")
-    titles = collections.Counter(norm_title(w["title"]) for w in works)
+    titles = collections.Counter(norm_title(w["title"]) for w in records)
     dup = sum(c - 1 for c in titles.values() if c > 1)
     F.update(secondary_by_title=sec, duplicate_titles=dup)
-    L.append(f"- Records sharing a normalised title with another record (likely versions of one work): {dup}\n")
+    L.append(f"- Records sharing a normalised title with another record (before duplicate resolution): {dup}\n")
 
     def stratum(w):
         return STRATA[stratum_of(w, role)]

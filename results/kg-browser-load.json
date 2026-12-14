@@ -1,0 +1,34 @@
+{
+ "generated_by": "slr/scripts/browser_load_time.py",
+ "date": "2026-12-14",
+ "data_date": "2026-12-14",
+ "triples": 368394,
+ "graph_bytes": 3894245,
+ "seconds": 1.51,
+ "parse_seconds": 1.08,
+ "runs": [
+  {
+   "seconds": 1.52,
+   "parse_seconds": 1.08
+  },
+  {
+   "seconds": 1.49,
+   "parse_seconds": 1.07
+  },
+  {
+   "seconds": 1.51,
+   "parse_seconds": 1.12
+  },
+  {
+   "seconds": 1.54,
+   "parse_seconds": 1.11
+  },
+  {
+   "seconds": 1.51,
+   "parse_seconds": 1.07
+  }
+ ],
+ "browser": "Chromium 153.0.8010.12 (headless, Playwright)",
+ "cpu": "Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz",
+ "server": "explorer/deploy/serve.py on 127.0.0.1 (no network time)"
+}

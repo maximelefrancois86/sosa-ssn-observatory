@@ -66,7 +66,7 @@ def main():
     rows, outcomes = [], collections.Counter()
     for n, e in enumerate(todo, 1):
         r = located.get(e["openalex"], {})
-        landings = [f"https://doi.org/{e['doi']}"] + [loc["landing_page_url"] for loc in r.get("locations") or []
+        landings = [f"https://doi.org/{e['doi']}"] * bool(e["doi"]) + [loc["landing_page_url"] for loc in r.get("locations") or []
                                                        if loc.get("landing_page_url")]
         seen, entry = set(), {"openalex": e["openalex"], "doi": e["doi"], "stratum": e["stratum"],
                               "oa_status": e["oa_status"], "pages": [], "tried": []}

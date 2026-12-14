@@ -1,0 +1,71 @@
+fact,item,verdict,right_value,comment
+eng-use,openalex:W7118161186,right,,
+eng-use,openalex:W4379800884,right,,
+eng-use,openalex:W4415398051,right,,
+eng-use,openalex:W4407919831,right,,
+eng-use,openalex:W7152004493,right,,
+eng-use,openalex:W3215556764,right,,
+eng-use,openalex:W2898488946,right,,
+eng-use,openalex:W3180800754,right,,
+eng-use,openalex:W3107407414,right,,
+eng-use,openalex:W4210446281,right,,
+eng-use,openalex:W7225347783,right,,
+eng-use,openalex:W7126368824,right,,
+eng-use,openalex:W2868944980,right,,
+eng-use,openalex:W7148867334,right,,
+eng-use,openalex:W4393067627,right,,
+eng-use,openalex:W4411440164,right,,
+eng-no-use,openalex:W4390308294,right,,
+eng-no-use,openalex:W4283580749,right,,
+eng-no-use,openalex:W2971226668,right,,
+eng-no-use,openalex:W3166115777,right,,
+eng-no-use,openalex:W4287147246,right,,
+eng-no-use,openalex:W3108367018,right,,
+eng-no-use,openalex:W7149694424,wrong,E2,"the LLM Agent could not access the document. He would have chosen ""cannot tell"" if the code was available. I could download the document, and find in the SoA:
+
+
+SSN 2
+(Semantic Sensor Network) [Compton et al., 2012] : pour les capteurs et les
+observations. Elle permet de représenter les propriétés et les capacités de mesure
+des capteurs pour fournir une description générique de ces dispositifs. Elle sert
+également à décrire les données collectées par les capteurs et le contexte de leur
+acquisition.
+- SOSA 3
+(Sensor, Observation, Sample, and Actuator) [Janowicz et al., 2019] : une
+nouvelle version de SSN qui enrichie et élargie son domaine d’utilisation en intégrant le concept d’actionneur et d’échantillon.
+
+ "
+eng-no-use,openalex:W7213618986,right,,
+eng-no-use,openalex:W4311040131,right,,reference 14 Compton et al. not even in the text body
+eng-no-use,openalex:W3010198232,right,,
+eng-no-use,openalex:W4318776417,wrong,E1,AIM est critiqué. pas SOSA/SSN.
+eng-no-use,openalex:W4211158916,right,,
+eng-no-use,openalex:W2944355366,right,,
+eng-no-use,openalex:W2906596461,right,,
+eng-no-use,openalex:W4413308703,right,,
+eng-no-use,openalex:W2950330258,right,,
+ver-2017,openalex:W4200036868,right,,
+ver-2017,openalex:W4290786010,right,,
+ver-2017,s2orc:226355839,right,,
+ver-2017,openalex:W4221045461,right,,
+ver-2017,openalex:W7152004493,right,,
+ver-2017,openalex:W4205929117,right,,
+ver-2017,openalex:W7165866707,right,,
+ver-2017,s2orc:244865838,right,,
+ver-xg,openalex:W4404238720,right,,
+ver-xg,openalex:W2857111066,right,,
+ver-xg,openalex:W2062032918,right,,
+ver-xg,s2orc:15910378,right,,
+ver-xg,openalex:W2791696224,right,,
+ver-xg,openalex:W3166368427,wrong,sosa-ssn-2017,"It is a hard one. 
+I guess they picked the wrong reference, and made a namespace error for Platform"
+ver-xg,openalex:W2555963176,right,,
+ver-xg,openalex:W3128701031,right,,
+errors,openalex:W4205494988,right,,
+errors,openalex:W4380481085,right,,
+errors,openalex:W3134860976,right,,
+errors,openalex:W3027760363,right,,
+errors,openalex:W3113081138,partly right,no error,Je **pense** que les auteurs ont voulu gagner de la place. 
+errors,openalex:W4383682001,right,,
+errors,openalex:W3177319477,right,,
+errors,openalex:W3088097563,right,,

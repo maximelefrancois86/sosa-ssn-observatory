@@ -1,0 +1,239 @@
+{
+ "stamp": "2026-11-14T1117",
+ "added": "2026-12-14T0345",
+ "codebook_sha256": "2dbbb484210cf4f41609fbd786de8bb54a644f09dbea22bcb0bf34c2334f4ce7",
+ "window": 300,
+ "cap": 10000,
+ "coder": "claude-opus-5-5 (Claude Code agents)",
+ "works": 51,
+ "batches": [
+  {
+   "batch": 9,
+   "works": [
+    {
+     "item": "openalex:W7158729080",
+     "excerpts_sha256": "6bdd914ba08b62899f4293207215954af53c9e56a2098ce1c42254c119d5024a"
+    },
+    {
+     "item": "openalex:W7223667088",
+     "excerpts_sha256": "71f44af82724cc19ca7ccfff60494e0970fce42273fdfd9e55b0b5e36b8a102a"
+    },
+    {
+     "item": "openalex:W7239535972",
+     "excerpts_sha256": "f14344215bf790c6281cccf6869fe8e21079aa1e04d518bbf51aa3cb49b9bed5"
+    },
+    {
+     "item": "openalex:W2989572172",
+     "excerpts_sha256": "fd86e38389adc0c56bef74db230d8c900d3d10f78b54b8590a3c15381297c90b"
+    },
+    {
+     "item": "openalex:W7239690515",
+     "excerpts_sha256": "730e1f7588bad3140c49d953b6ac7b9ffd05d761fbd4c0b9d495705df289cb04"
+    },
+    {
+     "item": "openalex:W2977865058",
+     "excerpts_sha256": "6ca4b76ff4ca4ed6ffa0be037fab42ffd45b6efe42bd887cdaf1a3add2c6b230"
+    },
+    {
+     "item": "openalex:W7226027974",
+     "excerpts_sha256": "ec96a64b3e622e0c707536e8e5b7385dbb6f95ebf7d2bc351600f776d63a3813"
+    },
+    {
+     "item": "openalex:W7235036865",
+     "excerpts_sha256": "2e90a33388f6d7b450659fb0a827bce2435ce5e4e6f60745bd3a93c5df6729e1"
+    },
+    {
+     "item": "openalex:W7239537677",
+     "excerpts_sha256": "d1185fcfbae52e39172fff07124249eddf24764f5f72dfee02d0c408cdd70b64"
+    },
+    {
+     "item": "openalex:W4409637388",
+     "excerpts_sha256": "58fb076547bd8ac129c9f1af0467bb1e18a8dfd1e3a3f9062014bbbb7a8ebb53"
+    },
+    {
+     "item": "openalex:W7154622804",
+     "excerpts_sha256": "774190ca32d13fc5c2c9122c80a4e58c39ae1aa6f634aeb2871d37c7371da0db"
+    },
+    {
+     "item": "openalex:W4250774485",
+     "excerpts_sha256": "94ab8899d656c34788a2038c3d94f384658308fb4d29fb475c971512b5023c03"
+    },
+    {
+     "item": "openalex:W4226370265",
+     "excerpts_sha256": "75fd2217c9257aa6a2b09cc071579d8e9ffd412274f4d58e3d06717da3667bd6"
+    },
+    {
+     "item": "openalex:W7239494416",
+     "excerpts_sha256": "617dbdb0d996d70c01222c01fd172efa163d964a914abb2c8dfa87953391fbb9"
+    },
+    {
+     "item": "openalex:W7148221653",
+     "excerpts_sha256": "a724edcb31e605754de1244c58e513700baba5b2c1600386bed8b4236910d43f"
+    }
+   ],
+   "characters": 27995
+  },
+  {
+   "batch": 10,
+   "works": [
+    {
+     "item": "openalex:W3013203634",
+     "excerpts_sha256": "55004c2011204a7b57757e9714353a5ce287100303210a3d749cd9d25d0273a5"
+    },
+    {
+     "item": "openalex:W2950174485",
+     "excerpts_sha256": "700e1009c6e29795c90d7ae5c98b1854ce6f586b179f8058149cde34af2dcd88"
+    },
+    {
+     "item": "openalex:W4401363373",
+     "excerpts_sha256": "1a65a3c53f38a3da6a503c4544dbd968d8fdb46b9c113d73a0150a68130b92b5"
+    },
+    {
+     "item": "openalex:W2947919372",
+     "excerpts_sha256": "197e98a6ed3e92699699be7eeee427875a7984f3ef5d253fb88448a2c96c35cb"
+    },
+    {
+     "item": "openalex:W4225832252",
+     "excerpts_sha256": "70cb8fed16e61510a2586c010d66d5fb7979eff67885502288f98645b6c90aef"
+    },
+    {
+     "item": "openalex:W4399151431",
+     "excerpts_sha256": "648348987deede9172d5d92c4b6dd43859fe83abb1e6759cc7b442e252648002"
+    },
+    {
+     "item": "openalex:W7019259560",
+     "excerpts_sha256": "f1eb0ac5e3478f5994a343093ec16c7a51561069bffc64e0abc6c0582c289d6f"
+    },
+    {
+     "item": "openalex:W7131395627",
+     "excerpts_sha256": "f8d662d870bfd31c14adf315d20f45935485335259893de43e08859e68b2a4da"
+    },
+    {
+     "item": "openalex:W7239683263",
+     "excerpts_sha256": "83c9eec9c4cd4f5b5b5e8c15a0da9b8bfcb79f4a15c9a90d1870911966502d1a"
+    },
+    {
+     "item": "openalex:W4392629033",
+     "excerpts_sha256": "cb0e48cd9ab8a7407e8c38c5c3e00268e89ddfea3a28e1ab99118215c3168f2a"
+    },
+    {
+     "item": "openalex:W7160184733",
+     "excerpts_sha256": "f892d051196989b8f85ae2de4123a5312ac64a5a1a2460e3162944da1099887c"
+    },
+    {
+     "item": "openalex:W3100054368",
+     "excerpts_sha256": "5b8d23d844d6d28d597251d8815ca48996f3faa792994deb0b4dd14559141b9a"
+    },
+    {
+     "item": "openalex:W7239693165",
+     "excerpts_sha256": "a2fac9619ab2ee6950ca9802d8d741d762e4d90c9c45ccb51817121da8c4c4cb"
+    },
+    {
+     "item": "openalex:W7225269305",
+     "excerpts_sha256": "ae19fc8f8252937571473e198c123d562e7b0c4d5317ea12b923a616cf029531"
+    },
+    {
+     "item": "openalex:W7237363365",
+     "excerpts_sha256": "9af6310e3f6014c3249264980e5889fa2e531a740f97b2e7698e0d0150d3a3b0"
+    }
+   ],
+   "characters": 37156
+  },
+  {
+   "batch": 11,
+   "works": [
+    {
+     "item": "openalex:W4390308309",
+     "excerpts_sha256": "42ceb84cd174bf5e44b85cf28e399397dc48ead796f31fcb11e552502fc7e0b8"
+    },
+    {
+     "item": "openalex:W4394973068",
+     "excerpts_sha256": "12583409a1d7bda682823d20e2936a2ef68c07b27e621c1cd729cf8bd3c4162a"
+    },
+    {
+     "item": "openalex:W7164620721",
+     "excerpts_sha256": "eca29b5bdbe0cfc175ba44c2ed61355060bce02caab66b480a975d02b8978ce1"
+    },
+    {
+     "item": "openalex:W4304731956",
+     "excerpts_sha256": "d696718fede12512b44df22b3b2e456cf2b41c6eaf23f1cfa3e590b32b5d197b"
+    },
+    {
+     "item": "openalex:W4404087996",
+     "excerpts_sha256": "9a97f0fb6d4deb51367119bb1800d02732d623a17f8b21205fd4ddea50e9d4c6"
+    },
+    {
+     "item": "openalex:W4404087999",
+     "excerpts_sha256": "451937588e6ffdca55d634c2bd34c4cdfd5812cb746aedef204850618105481e"
+    },
+    {
+     "item": "openalex:W7239644249",
+     "excerpts_sha256": "500694b94331df28b7e82a592d688f3f99d24a2606df11076a1bfe2f8ef56b3b"
+    },
+    {
+     "item": "openalex:W7239533087",
+     "excerpts_sha256": "2da38b13ca5bf48b9dcda1f17f8781848b963b6e2605bd3a32a4b6e6822fcdd8"
+    },
+    {
+     "item": "openalex:W7135432687",
+     "excerpts_sha256": "28fc68231050b7664344a841327ef779a7af82895878403792f4cd12e4c84281"
+    },
+    {
+     "item": "openalex:W2992879629",
+     "excerpts_sha256": "72605b85be239ba929e8a3e4e34007af322bed1ab471e5c850e966d967b5ec09"
+    },
+    {
+     "item": "openalex:W7135994103",
+     "excerpts_sha256": "b3737444b04bf683e1a744b4a5dc9fceea4dd791502e33e59c90bc0da1fff110"
+    },
+    {
+     "item": "openalex:W4404088089",
+     "excerpts_sha256": "5305da064f54ccf0cc107ca9c78b08879f1f415378d29cb58d899db8e67f978e"
+    },
+    {
+     "item": "openalex:W7239570612",
+     "excerpts_sha256": "678a1813c0f1f32da8269cd7aea6d4482ea94650ca0c515c7d9f0bb7a56caa49"
+    },
+    {
+     "item": "openalex:W4283445881",
+     "excerpts_sha256": "bc8bac4f924b3d29801de3957919cd220c08a06a8e697d872ee4dd0f68dbb43f"
+    },
+    {
+     "item": "openalex:W4396786115",
+     "excerpts_sha256": "b2a88804f6975533c30781719ef1f00d26328cc91f423ba6ec269dbe4d52c7bf"
+    }
+   ],
+   "characters": 30399
+  },
+  {
+   "batch": 12,
+   "works": [
+    {
+     "item": "openalex:W7239545334",
+     "excerpts_sha256": "a751e5cabbcbdd0dac8cd51c5d82d30cfd646adb82bf57f57e270fb81b6eea97"
+    },
+    {
+     "item": "openalex:W7213988600",
+     "excerpts_sha256": "a21c4221242092d1c268badee0e82fe2ec8ab1bce4936f2052f5352bebc7cc51"
+    },
+    {
+     "item": "openalex:W7239684622",
+     "excerpts_sha256": "e77fa649ca01223002eb46157963e287c64d11f160b8b58b84e3b5bd3100a130"
+    },
+    {
+     "item": "openalex:W3197279399",
+     "excerpts_sha256": "7b1f738efb5ce12b590453c51669ae3d031382a8d40c8213be03518615aaac3c"
+    },
+    {
+     "item": "openalex:W7239621062",
+     "excerpts_sha256": "82f521d18810b50ee33cfda76651c32789560c9a71a09d5c6e3f53da3c62bb37"
+    },
+    {
+     "item": "openalex:W4382765747",
+     "excerpts_sha256": "99f7845d7ff4caffd56f8f80706d96455b770f8ca7b4613f2f1fa656f668a49e"
+    }
+   ],
+   "characters": 18093
+  }
+ ]
+}

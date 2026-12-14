@@ -5,6 +5,9 @@
     python3 -I scripts/harvest_oa_fulltext.py --limit 50 # the first 50, in a seeded order
     python3 -I scripts/harvest_oa_fulltext.py --population d --weak-sample 40
         # stratum D: every strong signal, and a seeded sample of the weak ones
+    python3 -I scripts/harvest_oa_fulltext.py --intake 2026-12-01T0900
+        # the works of strata A and B taken in from that observatory watch (harvest_openalex.py
+        # --take-in), open access, with or without a DOI (Maxime, 2026-12-14)
 
 Follows the pilot of scripts/pilot_oa_fulltext.py (results/oa-pilot.md) on every candidate of
 strata A and B that has a DOI, is open access in OpenAlex, and has no S2ORC full text:
@@ -46,6 +49,7 @@ def main(argv=None):
     ap.add_argument("--pause", type=float, default=1.5)
     ap.add_argument("--population", choices=["ab", "d"], default="ab")
     ap.add_argument("--weak-sample", type=int, default=0, help="stratum D: weak signals drawn at random")
+    ap.add_argument("--intake", metavar="WATCH", help="only the works taken in from this watch run, DOI or not")
     args = ap.parse_args(argv)
     key = api_key()
     role = {s["key"]: s["role"] for s in load_seeds()}
@@ -54,6 +58,10 @@ def main(argv=None):
     pool = sorted((w for w in load_corpus() if stratum(w, role) in ("A", "B") and w["doi"]
                    and w["doi"].lower() not in have and w["oa_status"] not in ("closed", "", None)),
                   key=lambda w: w["openalex"])
+    if args.intake:  # the S2ORC scan kept the candidates of its time, not these works
+        pool = sorted((w for w in load_corpus() if w.get("intake") == args.intake
+                       and stratum(w, role) in ("A", "B") and w["oa_status"] not in ("closed", "", None)),
+                      key=lambda w: w["openalex"])
     if args.population == "d":  # stratum D of the OpenAlex full-text search (scripts/stratum_d.py)
         with gzip.open(ROOT / "corpus/stratum-d-candidates.jsonl.gz", "rt", encoding="utf-8") as f:
             dw = [json.loads(line) for line in f]
@@ -116,7 +124,7 @@ def main(argv=None):
             (ROOT / f"raw/{stamp}-oa-fulltext-manifest.json").write_text(
                 json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     manifest = {"stamp": stamp, "seed": args.seed, "pool": len(pool), "done": len(rows), "complete": True,
-                "population": args.population, "weak_sample": args.weak_sample,
+                "population": args.population, "weak_sample": args.weak_sample, "intake": args.intake,
                 "queries": queries, "api_key_used": bool(key), "works": rows,
                 "outcomes": dict(outcomes),
                 "hosts_failed": dict(collections.Counter(urllib.parse.urlparse(e["tried"][-1]["url"]).netloc

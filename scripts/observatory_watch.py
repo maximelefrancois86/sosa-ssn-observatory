@@ -78,19 +78,38 @@ def main():
                         new.setdefault(oid, {"title": w.get("display_name"), "year": w.get("publication_year"),
                                              "doi": w.get("doi"), "found_by": []})["found_by"].append(s["key"])
     (ROOT / f"raw/{stamp}-observatory-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    # a new work whose title is that of a known work, a year or so apart, is probably another
+    # version of it (the title rule of scripts/dedupe.py): flagged, to be merged, not added
+    from dedupe import norm
+    titles = {}
+    for w in load_corpus():
+        if len(norm(w["title"]).split()) >= 4:
+            titles.setdefault(norm(w["title"]), []).append((w["openalex"], w["year"]))
+    for oid, w in new.items():
+        for k, y in titles.get(norm(w["title"]), []):
+            if not (y and w["year"]) or abs(y - w["year"]) <= 3:
+                w["version_of"] = k
+                break
     rows = sorted(new.items(), key=lambda kv: (-(kv[1]["year"] or 0), kv[0]))
-    (ROOT / "results/observatory-watch.json").write_text(json.dumps(
-        {"stamp": stamp, "known": len(known), "new": len(rows), "works": dict(rows)}, indent=1, ensure_ascii=False) + "\n",
-        encoding="utf-8")
+    # the last run, and a stamped copy of it that a later run leaves as it is (the release that
+    # takes its works in cites its figures: scripts/article_macros.py)
+    text = json.dumps({"stamp": stamp, "known": len(known), "new": len(rows),
+                       "probable_versions": sum(1 for _, w in rows if w.get("version_of")), "works": dict(rows)},
+                      indent=1, ensure_ascii=False) + "\n"
+    for name in ("observatory-watch.json", f"observatory-watch-{stamp}.json"):
+        (ROOT / "results" / name).write_text(text, encoding="utf-8")
     by_year = {}
     for _, w in rows:
         by_year[w["year"]] = by_year.get(w["year"], 0) + 1
     L = ["# Observatory watch: works not yet in the review", "",
          f"Written by `scripts/observatory_watch.py`, run `{stamp}`. Candidates of the review (A to D): "
          f"{len(known)}. Works found now that are not candidates: **{len(rows)}** "
-         f"({', '.join(f'{y}: {n}' for y, n in sorted(by_year.items(), key=lambda kv: -(kv[0] or 0)))}).", "",
-         "| OpenAlex | Year | Found by | Title |", "|---|---|---|---|"]
-    L += [f"| {o} | {w['year']} | {', '.join(sorted(set(w['found_by'])))} | {(w['title'] or '')[:90]} |" for o, w in rows]
+         f"({', '.join(f'{y}: {n}' for y, n in sorted(by_year.items(), key=lambda kv: -(kv[0] or 0)))}); "
+         f"of these, {sum(1 for _, w in rows if w.get('version_of'))} have the title of a candidate (probably "
+         "another version of it: to merge, scripts/dedupe.py).", "",
+         "| OpenAlex | Year | Found by | Version of | Title |", "|---|---|---|---|---|"]
+    L += [f"| {o} | {w['year']} | {', '.join(sorted(set(w['found_by'])))} | {w.get('version_of') or ''} | "
+          f"{(w['title'] or '')[:90]} |" for o, w in rows]
     (ROOT / "results/observatory-watch.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"results/observatory-watch.md: {len(rows)} works not yet in the review (run {stamp})")
     return 0

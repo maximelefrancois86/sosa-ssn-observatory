@@ -1,52 +1,54 @@
 {
  "harvest": "2026-11-07T1337",
- "candidates": 2304,
+ "candidates": 2740,
+ "records": 2765,
+ "records_linked": 25,
  "seed_groups": {
-  "2017+ only": 672,
-  "lineage only": 1418,
-  "lineage and 2017+": 214
+  "2017+ only": 825,
+  "lineage only": 1658,
+  "lineage and 2017+": 257
  },
- "abstracts": 1716,
- "dois": 2190,
+ "abstracts": 2106,
+ "dois": 2441,
  "retracted": 1,
- "named_title": 20,
- "named_title_abstract": 137,
- "secondary_by_title": 114,
- "duplicate_titles": 40,
+ "named_title": 22,
+ "named_title_abstract": 165,
+ "secondary_by_title": 128,
+ "duplicate_titles": 47,
  "strata": {
   "A": {
-   "works": 886,
-   "open_access": 599
+   "works": 1082,
+   "open_access": 774
   },
   "B": {
-   "works": 626,
-   "open_access": 341
+   "works": 747,
+   "open_access": 454
   },
   "C": {
-   "works": 792,
-   "open_access": 343
+   "works": 911,
+   "open_access": 446
   }
  },
  "seeds": {
   "ssn-xg-report-2011": {
    "role": "lineage",
-   "citing": 142,
-   "citing_only": 81
+   "citing": 216,
+   "citing_only": 135
   },
   "sso-2010": {
    "role": "lineage",
-   "citing": 131,
-   "citing_only": 60
+   "citing": 152,
+   "citing_only": 62
   },
   "compton-2012": {
    "role": "lineage",
-   "citing": 1447,
-   "citing_only": 1143
+   "citing": 1660,
+   "citing_only": 1297
   },
   "cox-2017-oosf": {
    "role": "lineage",
-   "citing": 45,
-   "citing_only": 23
+   "citing": 56,
+   "citing_only": 25
   },
   "w3c-rec-2017": {
    "role": "core",
@@ -55,109 +57,114 @@
   },
   "w3c-rec-2017-hal": {
    "role": "variant",
-   "citing": 0,
-   "citing_only": 0
+   "citing": 24,
+   "citing_only": 21
   },
   "janowicz-2019": {
    "role": "core",
-   "citing": 550,
-   "citing_only": 321
+   "citing": 641,
+   "citing_only": 368
   },
   "janowicz-2018-ssrn": {
    "role": "variant",
-   "citing": 37,
+   "citing": 39,
    "citing_only": 14
   },
   "haller-2019": {
    "role": "core",
-   "citing": 282,
-   "citing_only": 148
+   "citing": 374,
+   "citing_only": 205
   },
   "taylor-2019-revamped": {
    "role": "core",
-   "citing": 10,
-   "citing_only": 4
+   "citing": 27,
+   "citing_only": 16
   }
  },
  "by_year_and_stratum": {
+  "2010": {
+   "A": 0,
+   "B": 0,
+   "C": 1
+  },
   "2011": {
    "A": 0,
    "B": 0,
-   "C": 16
+   "C": 22
   },
   "2012": {
-   "A": 0,
+   "A": 1,
    "B": 0,
-   "C": 56
+   "C": 64
   },
   "2013": {
    "A": 2,
    "B": 0,
-   "C": 77
+   "C": 90
   },
   "2014": {
    "A": 2,
    "B": 0,
-   "C": 122
+   "C": 133
   },
   "2015": {
    "A": 2,
    "B": 0,
-   "C": 160
+   "C": 180
   },
   "2016": {
    "A": 5,
    "B": 0,
-   "C": 180
+   "C": 204
   },
   "2017": {
-   "A": 8,
+   "A": 9,
    "B": 0,
-   "C": 181
+   "C": 217
   },
   "2018": {
-   "A": 30,
-   "B": 150,
+   "A": 36,
+   "B": 182,
    "C": 0
   },
   "2019": {
-   "A": 68,
-   "B": 100,
+   "A": 83,
+   "B": 130,
    "C": 0
   },
   "2020": {
-   "A": 97,
-   "B": 79,
+   "A": 107,
+   "B": 92,
    "C": 0
   },
   "2021": {
-   "A": 124,
-   "B": 79,
+   "A": 131,
+   "B": 88,
    "C": 0
   },
   "2022": {
-   "A": 109,
-   "B": 53,
+   "A": 130,
+   "B": 60,
    "C": 0
   },
   "2023": {
-   "A": 108,
-   "B": 48,
+   "A": 124,
+   "B": 55,
    "C": 0
   },
   "2024": {
-   "A": 121,
-   "B": 44,
+   "A": 149,
+   "B": 52,
    "C": 0
   },
   "2025": {
-   "A": 103,
-   "B": 46,
+   "A": 126,
+   "B": 50,
    "C": 0
   },
   "2026": {
-   "A": 105,
-   "B": 27,
+   "A": 173,
+   "B": 38,
    "C": 0
   }
  },
@@ -165,35 +172,35 @@
   "type": [
    [
     "article",
-    1050
+    1161
    ],
    [
     "conference-paper",
-    887
-   ],
-   [
-    "book-chapter",
-    151
+    1055
    ],
    [
     "dissertation",
-    104
+    207
+   ],
+   [
+    "book-chapter",
+    152
    ],
    [
     "preprint",
-    49
+    80
    ],
    [
     "review",
-    25
+    29
    ],
    [
     "book",
-    14
+    28
    ],
    [
     "other",
-    6
+    8
    ],
    [
     "data-paper",
@@ -204,117 +211,117 @@
     3
    ],
    [
-    "reference-entry",
+    "paratext",
     3
    ],
    [
-    "editorial",
-    2
+    "reference-entry",
+    3
    ]
   ],
   "language": [
    [
     "en",
-    2205
+    2572
    ],
    [
     "fr",
-    63
+    99
    ],
    [
     "de",
-    11
+    19
    ],
    [
     "es",
-    8
+    15
    ],
    [
     "pt",
-    6
+    11
+   ],
+   [
+    "el",
+    8
    ],
    [
     "ru",
-    3
+    4
    ],
    [
-    "uk",
-    2
-   ],
-   [
-    "ng",
+    "id",
     2
    ]
   ],
   "domain": [
    [
     "Physical Sciences",
-    2060
+    2433
    ],
    [
     "Social Sciences",
-    151
+    196
    ],
    [
     "Health Sciences",
-    49
+    59
    ],
    [
     "Life Sciences",
-    43
+    49
    ],
    [
     "(none)",
-    1
+    3
    ]
   ],
   "field": [
    [
     "Computer Science",
-    1642
+    1931
    ],
    [
     "Engineering",
-    335
+    409
    ],
    [
     "Social Sciences",
-    92
+    116
    ],
    [
     "Environmental Science",
-    62
-   ],
-   [
-    "Agricultural and Biological Sciences",
-    38
-   ],
-   [
-    "Health Professions",
-    33
+    70
    ],
    [
     "Business, Management and Accounting",
-    33
+    43
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    42
+   ],
+   [
+    "Health Professions",
+    39
    ],
    [
     "Medicine",
-    16
+    20
    ],
    [
     "Decision Sciences",
-    11
+    16
    ],
    [
     "Arts and Humanities",
-    10
-   ],
-   [
-    "Mathematics",
-    5
+    14
    ],
    [
     "Neuroscience",
+    7
+   ],
+   [
+    "Mathematics",
     5
    ],
    [
@@ -323,147 +330,155 @@
    ],
    [
     "Psychology",
-    4
+    5
    ],
    [
-    "Chemistry",
-    3
+    "Physics and Astronomy",
+    4
    ]
   ],
   "subfield": [
    [
     "Artificial Intelligence",
-    1064
+    1256
    ],
    [
     "Information Systems",
-    216
+    242
    ],
    [
     "Computer Networks and Communications",
-    201
+    231
    ],
    [
     "Computer Vision and Pattern Recognition",
-    101
+    125
    ],
    [
     "Industrial and Manufacturing Engineering",
-    101
+    113
    ],
    [
     "Building and Construction",
-    77
+    107
    ],
    [
     "Electrical and Electronic Engineering",
-    66
+    75
    ],
    [
     "Control and Systems Engineering",
-    55
+    68
    ],
    [
     "Urban Studies",
-    37
-   ],
-   [
-    "Management, Monitoring, Policy and Law",
-    36
-   ],
-   [
-    "Health Information Management",
-    32
+    46
    ],
    [
     "Software",
-    30
+    41
    ],
    [
-    "Plant Science",
-    29
+    "Management, Monitoring, Policy and Law",
+    38
+   ],
+   [
+    "Health Information Management",
+    38
    ],
    [
     "Geography, Planning and Development",
-    26
+    33
+   ],
+   [
+    "Plant Science",
+    32
    ],
    [
     "Management Information Systems",
-    25
-   ],
-   [
-    "Sociology and Political Science",
-    13
-   ],
-   [
-    "Environmental Engineering",
-    12
+    31
    ],
    [
     "Civil and Structural Engineering",
-    12
+    16
+   ],
+   [
+    "Sociology and Political Science",
+    16
+   ],
+   [
+    "Environmental Engineering",
+    15
    ],
    [
     "Computer Science Applications",
-    11
+    12
    ],
    [
     "Information Systems and Management",
-    9
+    11
    ]
   ],
   "venue": [
    [
     "Lecture notes in computer science",
-    157
+    163
    ],
    [
     "(none)",
-    86
+    106
    ],
    [
     "Sensors",
-    74
+    75
+   ],
+   [
+    "CEUR Workshop Proceedings",
+    68
    ],
    [
     "theses.fr (ABES)",
-    54
+    67
    ],
    [
-    "Springer eBooks",
-    37
+    "HAL",
+    48
    ],
    [
     "Semantic Web",
-    35
+    36
+   ],
+   [
+    "Springer eBooks",
+    36
    ],
    [
     "Communications in computer and information science",
+    35
+   ],
+   [
+    "arXiv",
     33
    ],
    [
     "Procedia Computer Science",
-    28
+    29
    ],
    [
     "IEEE Access",
-    26
+    27
    ],
    [
     "IEEE Internet of Things Journal",
-    24
+    26
    ],
    [
     "Future Generation Computer Systems",
-    23
-   ],
-   [
-    "arXiv (Cornell University)",
-    21
+    24
    ],
    [
     "Journal of Web Semantics",
-    20
+    22
    ],
    [
     "Advances in intelligent systems and computing",
@@ -474,19 +489,23 @@
     19
    ],
    [
+    "Automation in Construction",
+    19
+   ],
+   [
+    "Applied Sciences",
+    17
+   ],
+   [
+    "arXiv (Cornell University)",
+    16
+   ],
+   [
     "IEEE World Forum on Internet of Things (WF-IoT)",
     16
    ],
    [
-    "Automation in Construction",
-    16
-   ],
-   [
     "Elsevier eBooks",
-    16
-   ],
-   [
-    "Applied Sciences",
     16
    ],
    [
@@ -500,144 +519,132 @@
    [
     "Sensors and Materials",
     15
-   ],
-   [
-    "Internet of Things",
-    15
-   ],
-   [
-    "SSRN Electronic Journal",
-    14
-   ],
-   [
-    "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
-    14
    ]
   ],
   "publisher": [
    [
     "(none)",
-    683
+    756
    ],
    [
     "Elsevier BV",
-    305
+    324
    ],
    [
     "Springer Science+Business Media",
-    304
+    322
    ],
    [
     "Multidisciplinary Digital Publishing Institute",
-    179
+    191
    ],
    [
     "Institute of Electrical and Electronics Engineers",
-    142
+    176
    ],
    [
     "Springer Nature",
-    92
+    95
+   ],
+   [
+    "German Informatics Society",
+    68
    ],
    [
     "IOS Press",
-    63
+    64
+   ],
+   [
+    "Centre pour la Communication Scientifique Directe",
+    48
    ],
    [
     "IGI Global",
-    51
+    46
    ],
    [
     "Association for Computing Machinery",
-    35
+    38
    ],
    [
     "Springer International Publishing",
+    35
+   ],
+   [
+    "arXiv",
+    33
+   ],
+   [
+    "Wiley",
     32
    ],
    [
     "Taylor & Francis",
     30
-   ],
-   [
-    "Wiley",
-    30
-   ],
-   [
-    "Hindawi Publishing Corporation",
-    26
-   ],
-   [
-    "Cornell University",
-    21
-   ],
-   [
-    "MYU K.K.",
-    15
    ]
   ]
  },
  "countries": [
   [
    "DE",
-   301
+   355
   ],
   [
    "FR",
-   277
+   350
   ],
   [
    "US",
-   241
+   278
   ],
   [
    "IT",
-   232
+   264
   ],
   [
    "GB",
-   185
-  ],
-  [
-   "CN",
-   168
+   217
   ],
   [
    "ES",
-   161
+   182
+  ],
+  [
+   "CN",
+   182
   ],
   [
    "AU",
-   125
-  ],
-  [
-   "IN",
-   92
+   130
   ],
   [
    "IE",
-   88
+   102
   ],
   [
    "GR",
-   82
+   98
+  ],
+  [
+   "IN",
+   97
   ],
   [
    "NL",
-   76
+   89
   ],
   [
    "BE",
-   63
-  ],
-  [
-   "KR",
-   58
+   77
   ],
   [
    "AT",
-   56
+   72
+  ],
+  [
+   "KR",
+   61
   ]
  ],
- "with_countries": 2112
+ "with_countries": 2477
 }

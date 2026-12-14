@@ -5,14 +5,14 @@
  "with_terms": 256,
  "by_stratum": {
   "A": {
-   "full_texts": 289,
-   "naming": 261,
-   "with_terms": 123
+   "full_texts": 291,
+   "naming": 263,
+   "with_terms": 124
   },
   "B": {
-   "full_texts": 198,
-   "naming": 171,
-   "with_terms": 41
+   "full_texts": 199,
+   "naming": 172,
+   "with_terms": 43
   },
   "C": {
    "full_texts": 148,
@@ -20,9 +20,9 @@
    "with_terms": 27
   },
   "D": {
-   "full_texts": 65,
-   "naming": 65,
-   "with_terms": 65
+   "full_texts": 62,
+   "naming": 62,
+   "with_terms": 62
   }
  },
  "body_words": {
@@ -38,19 +38,19 @@
   "mean": 602.2727272727273
  },
  "oa_pdf": {
-  "stamp": "2026-11-11T1451, 2026-11-11T1519, 2026-11-11T1531, 2026-11-12T1332, 2026-11-12T1615, 2026-11-12T1633, 2026-11-12T1651, 2026-11-12T1653, 2026-11-12T1654, 2026-11-12T1707, 2026-11-12T1711, 2026-11-12T1733, 2026-11-12T1748, 2026-11-13T1640, 2026-11-13T1707, 2026-11-13T1804, 2026-11-14T1052",
-  "works": 794,
-  "refs_cut": 750,
+  "stamp": "2026-11-11T1451, 2026-11-11T1519, 2026-11-11T1531, 2026-11-12T1332, 2026-11-12T1615, 2026-11-12T1633, 2026-11-12T1651, 2026-11-12T1653, 2026-11-12T1654, 2026-11-12T1707, 2026-11-12T1711, 2026-11-12T1733, 2026-11-12T1748, 2026-11-13T1640, 2026-11-13T1707, 2026-11-13T1804, 2026-11-14T1052, 2026-12-14T0300, 2026-12-14T0314",
+  "works": 972,
+  "refs_cut": 918,
   "by_stratum": {
    "A": {
-    "full_texts": 462,
-    "naming": 424,
-    "with_terms": 216
+    "full_texts": 578,
+    "naming": 528,
+    "with_terms": 261
    },
    "B": {
-    "full_texts": 276,
-    "naming": 242,
-    "with_terms": 75
+    "full_texts": 338,
+    "naming": 295,
+    "with_terms": 94
    },
    "D": {
     "full_texts": 56,
@@ -59,22 +59,22 @@
    }
   },
   "body_words": {
-   "q1": 4468.5,
-   "median": 6699.0,
-   "q3": 11633.5,
-   "mean": 11163.350125944584
+   "q1": 4357.75,
+   "median": 6556.5,
+   "q3": 11953.0,
+   "mean": 12186.612139917695
   },
   "passage_words": {
-   "q1": 379.0,
-   "median": 721.0,
-   "q3": 1418.5,
-   "mean": 1143.7296918767506
+   "q1": 370.0,
+   "median": 703,
+   "q3": 1384.0,
+   "mean": 1108.9793340987371
   },
   "cut_at": {
-   "q1": 0.8087905917722522,
-   "median": 0.8556852584743282,
-   "q3": 0.898198058181715,
-   "mean": 0.8478272081161201
+   "q1": 0.8087121176805717,
+   "median": 0.8567919578395164,
+   "q3": 0.8999934059711434,
+   "mean": 0.8478639440975577
   },
   "stratum_d_by_signal": {
    "strong": {
@@ -88,25 +88,25 @@
     "with terms": 1
    }
   },
-  "cut_before_half": 2
+  "cut_before_half": 5
  },
  "to_retrieve": {
   "A": {
-   "s2orc": 235,
-   "open_access": 352,
-   "oa_pdf_text": 462,
-   "closed": 278,
-   "no_doi": 21
+   "s2orc": 265,
+   "open_access": 440,
+   "oa_pdf_text": 540,
+   "closed": 300,
+   "no_doi": 86
   },
   "B": {
-   "s2orc": 171,
-   "open_access": 160,
-   "oa_pdf_text": 276,
-   "closed": 279,
-   "no_doi": 16
+   "s2orc": 181,
+   "open_access": 209,
+   "oa_pdf_text": 313,
+   "closed": 287,
+   "no_doi": 74
   }
  },
- "stratum_d_named": 65,
- "stratum_d_new": 43,
- "stratum_d_new_with_terms": 43
+ "stratum_d_named": 62,
+ "stratum_d_new": 40,
+ "stratum_d_new_with_terms": 40
 }

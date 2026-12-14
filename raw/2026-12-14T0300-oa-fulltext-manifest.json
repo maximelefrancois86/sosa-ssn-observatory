@@ -1,0 +1,4513 @@
+{
+  "stamp": "2026-12-14T0300",
+  "seed": 20261111,
+  "pool": 297,
+  "done": 297,
+  "complete": true,
+  "population": "ab",
+  "weak_sample": 0,
+  "intake": "2026-12-01T0900",
+  "queries": [
+    "https://api.openalex.org/works?filter=openalex_id:W3013203634|W3172482970|W7170151005|W2954890784|W7239462256|W4399561545|W4399448648|W7154818686|W4399151431|W7239533087|W7239595024|W7151563430|W7135899607|W2963874585|W4390970317|W3160207165|W7214767641|W4407506150|W7160184733|W7161718567|W7239494416|W2805308507|W7223813722|W2902390343|W7225245554|W7143286895|W7164620721|W2949185991|W7135626701|W7239621062|W4404087999|W3098711172|W2992879629|W4310490258|W7237363365|W2934086428|W7165632155|W7171990950|W7127166593|W2919426675|W2991989975|W7223097664|W2899977970|W4291219886|W7202128020|W4294437890|W4384918689|W4401459409|W7115581863|W7200251100&per-page=200&select=id,doi,open_access,best_oa_location,locations",
+    "https://api.openalex.org/works?filter=openalex_id:W2898973842|W3186684939|W4250774485|W2898809395|W7239518481|W6980225445|W7131654869|W3044261260|W4393351999|W7239680252|W4283398549|W4401363373|W7135994103|W2911963029|W4311148875|W2991054687|W7154622804|W4294076808|W7172486464|W4400431942|W3197906568|W7239537677|W4415250635|W7239545334|W4403048311|W2949501946|W3121986036|W4415182944|W4318459619|W4211028193|W7239644249|W4380569152|W7134263043|W7237025848|W7239693165|W7212245583|W7220183674|W2115915072|W7117479906|W7158729080|W7239658900|W7224285015|W2906466447|W3203087196|W7234536431|W4229058306|W4401933811|W7151597457|W7239697517|W4400235824&per-page=200&select=id,doi,open_access,best_oa_location,locations",
+    "https://api.openalex.org/works?filter=openalex_id:W7225269305|W7137727137|W4382765747|W4404166691|W4412691050|W7239535972|W3100054368|W7164045655|W3008923085|W4392012443|W7160430310|W3134510838|W3183692070|W2887941287|W2942990778|W3112686520|W7127338900|W4402705598|W3144585386|W2800705458|W7124727183|W7203843222|W3110324995|W2784666626|W7204908133|W2947919372|W7239712292|W7131395627|W4205108692|W4415025860|W7161737444|W2969163331|W4404162363|W7239690515|W4411143611|W4225832252|W3008719495|W7223667088|W2892553995|W4396566260|W3197279399|W2885673738|W3145367064|W3002654461|W3023680453|W4392629033|W3021566294|W4404088089|W3154716086|W3091436935&per-page=200&select=id,doi,open_access,best_oa_location,locations",
+    "https://api.openalex.org/works?filter=openalex_id:W4404750422|W7239570612|W7132009019|W7239604225|W7239461882|W4289766031|W7217195885|W7148221653|W7239484457|W3092391526|W7148945882|W4200252364|W2981016021|W7235036865|W7202189492|W2902177037|W3038003323|W4392339810|W2972479481|W4317677437|W2987339480|W2941940013|W3092348013|W4408127329|W2945230250|W2802305073|W4392498562|W7115007860|W3173938268|W2931209196|W7134927623|W2903256720|W2899003718|W4283445881|W7223175252|W7239604649|W3039955730|W4396786115|W7203703313|W2943108789|W3120061314|W7202044618|W4402693714|W4390308309|W7239684622|W7135432687|W2977865058|W7234665056|W7239695855|W2964231257&per-page=200&select=id,doi,open_access,best_oa_location,locations",
+    "https://api.openalex.org/works?filter=openalex_id:W4401516348|W2994830123|W4413217953|W2782743160|W7204531055|W4353111375|W7172441864|W7239467836|W3035562374|W7148833646|W2801353967|W7239489726|W4414266724|W7217177120|W4411154506|W7217233431|W4384917497|W3173907323|W4303648854|W2989572172|W4384492675|W2999335778|W4409637388|W7138943740|W7239574599|W7124985587|W7172487015|W7225829222|W2900888567|W7115396973|W7114802657|W4407054577|W3209171994|W7239538397|W2809070348|W7214115984|W2945367763|W7239671336|W7226027974|W4304731956|W3086008622|W4403317254|W2950174485|W2884489647|W7225333956|W3095575591|W4413862977|W4226370265|W7019259560|W2988429021&per-page=200&select=id,doi,open_access,best_oa_location,locations",
+    "https://api.openalex.org/works?filter=openalex_id:W7137727602|W7164997141|W7140131847|W4382997491|W4319054955|W3201094530|W7115011285|W7159857335|W7225992789|W3157373137|W4224327115|W3082300565|W7212294911|W7213988600|W7218211948|W4404087996|W7239611550|W4321383990|W7163564767|W7239598745|W7239683263|W2974436904|W4404432556|W7214232969|W2941199983|W2966786007|W4206857894|W2963607264|W4206687269|W4396684870|W3009650749|W7124255823|W4401432858|W3094716769|W4384917552|W7215114051|W7214586982|W2908641176|W2955795649|W3196808791|W3006432064|W4404355196|W7204171705|W3129698675|W4417413604|W4394973068|W7172511560&per-page=200&select=id,doi,open_access,best_oa_location,locations"
+  ],
+  "api_key_used": true,
+  "works": [
+    {
+      "openalex": "W3013203634",
+      "doi": "10.15488/9754",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://www.repo.uni-hannover.de/bitstream/123456789/9810/3/ThesisFarahKarim.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 15904394,
+          "sha256": "bff492d97cc6bc8356a8862c1a16dc28f7f23db80dd646ff98d9e36d907f4c8e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3172482970",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/20.500.11811/9089/1/6221.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 4414
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7170151005",
+      "doi": "10.1016/j.pdisas.2026.100657",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2590061726001432/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        },
+        {
+          "url": "https://orca.cardiff.ac.uk/id/eprint/188725/1/1-s2.0-S2590061726001432-main.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2954890784",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://scholar.colorado.edu/downloads/vh53ww00p",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 12799901,
+          "sha256": "716df4281a99005eafcde770a30e93c5b2b46b0409a2841066a96bfad8285c59"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239462256",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3882/fomi-8.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2521233,
+          "sha256": "91bcb09462d3e663c9c3b5156c37b0287c216d128c00ef0c587259089d65e5b3"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4399561545",
+      "doi": "10.13052/rp-9788770041683",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://riverpublishers.com/pdf/ebook/RP_E9788770041690.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6140263,
+          "sha256": "af0d741ecfd93095c4063490f047fbc5a515d29aad66884fdd7e33738feaa483"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4399448648",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3824/paper4.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2732974,
+          "sha256": "626e91a87e8e1ec70370f63e0ba8a3096ef17a74ff80235cb10f3085fdd84823"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7154818686",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4113/paper8.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1081013,
+          "sha256": "7550b772803ec25d2d89376feb3861f2a8d079804298e275d29d4f542f181e3d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4399151431",
+      "doi": "10.48550/arxiv.2405.17691",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2405.17691",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 8269461,
+          "sha256": "1734c745cbe7b61d47e21421a17842630a01943867328121b046b1c84892677a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239533087",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4113/paper2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 959640,
+          "sha256": "370baf6264d6fd6fc54422d36a27f9255d3f85ec00682a47a11b39febfac60ef"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239595024",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3412/paper5.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 456555,
+          "sha256": "66361bd6106b67cf76fed70507d48222820b09ce64611af5181bef6cdb67fdf8"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7151563430",
+      "doi": "10.63278/jicrcr.vi.3746",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://jicrcr.com/index.php/jicrcr/article/download/3746/3164",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 330464,
+          "sha256": "5fd9071ff78f80c1bb17892c40d4f8ba324a2441b125a62c13a036a589225448"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7135899607",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ris.utwente.nl/ws/files/369013849/forum_paper_20.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 759259,
+          "sha256": "435c82230ca5b0d8439ca6c03c5e511bba62e3035b7339504fee11167621159b"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2963874585",
+      "doi": "10.1145/3331076.3331102",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-02295950v2/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4390970317",
+      "doi": "10.37099/mtu.dc.etdr/1651",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://digitalcommons.mtu.edu/cgi/viewcontent.cgi?article=2819&context=etdr",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3160207165",
+      "doi": "10.48780/publications.aston.ac.uk.00042599",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://publications.aston.ac.uk/id/eprint/42599/1/HUSSAIN_NAZMUL_129143662_2020.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2402620,
+          "sha256": "68e47a6c6c7d0fd4a37cef5385465ba676c038d969d659b20949e4a2b01d1e41"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7214767641",
+      "doi": "10.1016/j.autcon.2026.107265",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0926580526005066/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4407506150",
+      "doi": "10.1007/978-3-031-80775-6_22",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://pure.rug.nl/ws/files/1235515747/978-3-031-80775-6_22.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2914607,
+          "sha256": "77bbe1d1aeb4133c8e0d06b12363c30893fbd909734d1355596a2ab1a670156e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7160184733",
+      "doi": "10.63317/25xhew5rnydb",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.623.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 721436,
+          "sha256": "64928f5007aa37f687e96d2e178b89d6698a66cd3bb20a2f3c88eb6c8b2238e0"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7161718567",
+      "doi": "10.48550/arxiv.2605.16568",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2605.16568",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 422922,
+          "sha256": "a565d52ad13f0416051b141c6293ce18a412c6fe46f3cf4678c2db313bdd2419"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239494416",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-2112/sweti_paper_1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 446038,
+          "sha256": "39403746108837789ff482f4df5e6f3d3bb6f6cd70a423a64f0ed87d5498435a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2805308507",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://eprints.soton.ac.uk/418468/1/Final_thesis.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 401: 'Unauthorized'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7223813722",
+      "doi": "10.51483/ijaiml.3006",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://www.svedbergopen.com/index.php/ijaiml/article/download/3006/1881",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 480259,
+          "sha256": "8e6a00047cc76bce2cddee86e599081b4830ccdf9e3058c9f5e4958cb3208805"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2902390343",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://pure.hud.ac.uk/ws/files/14433760/ICAC_2018.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1160445,
+          "sha256": "d0aeb2bd848a95c785f6b68e871971ab45c5326ec1da9361f1a2a0ebadce02fe"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7225245554",
+      "doi": "10.48550/arxiv.2611.04301",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2611.04301",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 950379,
+          "sha256": "b0f5b347dc36a6838610a8e6bedaab6d22251040b2c840fa65bb819c4822b27a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7143286895",
+      "doi": "10.26215/heal.uoa.11307",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hellanicus.lib.aegean.gr/bitstreams/0b150a7b-3f62-47fc-b957-ff4a4be7da55/download",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7164620721",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4212/paper2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1234174,
+          "sha256": "c081c6ceb23579c56e39f5f1e89c81cfe64c95c33430d8edf728bbe6953f5dba"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2949185991",
+      "doi": "10.7287/peerj.preprints.27702v1",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://iris.unimore.it/bitstream/11380/1222201/2/peerj-preprints-27702.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7135626701",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3637/paper47.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1380903,
+          "sha256": "852871307a223f6e7ffe2869e630873a0b5e1b5a59d462abba45ab1b6027c340"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239621062",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4313/SPARK-paper8.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 333452,
+          "sha256": "dc8c5d0944d42b0edcf9e72c90ee277a773f9bd5640b4045a7d1eeb5a7800177"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4404087999",
+      "doi": "10.48550/arxiv.2410.14680",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2410.14680",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2872793,
+          "sha256": "366ab6661a1090f5629a8ddd6dcf607e1e22f6f368f4ab5264dc76fa212c9ca2"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3098711172",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-2636/02paper.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1767013,
+          "sha256": "94fd6b3fc37e4832dfdce9a80ef4c445aba58aa200a00b65e9c0ad0976339f2d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2992879629",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://biblio.ugent.be/publication/8634507/file/8634516",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2245765,
+          "sha256": "c8966af670c1011fe8dcdddf3a8102dc2b99f9d364a2cd0dd378bcaacdc89a91"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4310490258",
+      "doi": "10.1049/pbhe044e_ch5",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://univ-pau.hal.science/hal-04267193v1/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7237363365",
+      "doi": "10.1007/978-3-032-36098-4_98",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/978-3-032-36098-4_98.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1134896,
+          "sha256": "878363b78cb60c255107a438cefbb08f778e5fb785a9edb73e727b06ee3e6ca2"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2934086428",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7165632155",
+      "doi": "10.48550/arxiv.2606.22496",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2606.22496",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 14410781,
+          "sha256": "f36f1ac2bea20182c591ee0474b15e48b9eba0b1393e25257d9bf4199c2c2dee"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7171990950",
+      "doi": "10.2139/ssrn.7211771",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7127166593",
+      "doi": "10.3390/computers15020103",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.mdpi.com/2073-431X/15/2/103/pdf?version=1770041200",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 488094,
+          "sha256": "8dceb9eeeb166355f374d28e0c6d8b4710ea4ab00595702e8b7a96ad9a59c511"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2919426675",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W2991989975",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://utoronto.scholaris.ca/bitstreams/63176f7c-4e3b-487e-8cbf-6537fcf99b0f/download",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 6474
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7223097664",
+      "doi": "10.1016/j.rineng.2026.113681",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2590123026046918/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2899977970",
+      "doi": "10.20868/upm.thesis.52305",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://oa.upm.es/52305/1/BORJA_BORDEL_SANCHEZ.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 7085
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4291219886",
+      "doi": "10.48550/arxiv.2208.05627",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3254/paper378.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 672282,
+          "sha256": "269edc58141c2e6fc6a7e0244ed672ed50d4f6bf18facf9205a49720021ec1ac"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7202128020",
+      "doi": "10.48550/arxiv.2608.06695",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2608.06695",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1650107,
+          "sha256": "fdb47fb45bab0d56eb17fb80231a9cdc4046514f2775e16942ffcfacda9f4007"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4294437890",
+      "doi": "10.48550/arxiv.2209.00448",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2209.00448",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1907143,
+          "sha256": "0cdd6342809c56edec10cae20d61cfb961201c4dfbf09a018c018f2270209037"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4384918689",
+      "doi": "10.48550/arxiv.2307.09636",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2307.09636",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1596499,
+          "sha256": "1f75afaf3d09d7fe82b3fc8c9f6dac868da3c0c5a095710fa9b4a210fedd0b5a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4401459409",
+      "doi": "10.35490/ec3.2024.242",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ec-3.org/publications/conferences/EC32024/papers/EC32024_242.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 404: 'Not Found'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7115581863",
+      "doi": "10.2139/ssrn.5928322",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7200251100",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://usherbrooke.scholaris.ca/bitstreams/8c8dd534-2f8a-45ec-a52e-dd6833bf58d8/download",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 6202
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2898973842",
+      "doi": "10.1109/camad.2018.8514952",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://openaccess.city.ac.uk/id/eprint/22112/1/CAMAD2018_Interoperability.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 561070,
+          "sha256": "d535402765fcd152f38a5180e38e9acf101a8789c5ac83ddff1baa4308955cf4"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3186684939",
+      "doi": "10.4230/dagrep.11.1.24",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume11/issue01/21072/DagRep.11.1.24/DagRep.11.1.24.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 8985615,
+          "sha256": "a7a1513dd29bb727e7019f34dc7eff9925fd5ce53d7e82da762ff96bbf0bd396"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4250774485",
+      "doi": "10.3390/books978-3-03921-182-1",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://doi.org/10.3390/books978-3-03921-182-1",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "bytes": 73917
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2898809395",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://biblio.ugent.be/publication/8577848/file/8577850.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 472613,
+          "sha256": "963566c9214b303a848f4b5a314e450f1f561279f752f881d8521224299057f0"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239518481",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3240/paper2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1132427,
+          "sha256": "4cbf506a865df9a68550cccdd3882956efef325f05237207fd8b81d71716afda"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W6980225445",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7131654869",
+      "doi": "10.1016/j.apenergy.2026.127611",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W3044261260",
+      "doi": "10.1109/jiot.2020.3011029",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4393351999",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/tel-01727776/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239680252",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4279/Paper-167.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 547948,
+          "sha256": "72b0e778bda3f0ee342802ef0d150b41cb957b5309d02902cc1c18259a226ff8"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4283398549",
+      "doi": "10.7146/aul.455",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://openbooks.kb.dk/au/catalog/download/455/311/1837",
+          "outcome": "error",
+          "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4401363373",
+      "doi": "10.3233/sw-243570",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://biblio.ugent.be/publication/01JDVS9Y7GY07GWPNV59EQGYH3/file/01JJRKBP8G2N420ZHS1TWW2BFP.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 817858,
+          "sha256": "3a41f3c050ee59625b2133fabbc23c6ce911788a3242fadce2d2285e9fd16d63"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7135994103",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3637/paper46.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 267673,
+          "sha256": "8f6cbfdc1171c8c0f96921225c17408997e69f4af4b0ba76638568f97f87d2ee"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2911963029",
+      "doi": "10.12681/eadd/44043",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4311148875",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3253/paper5.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2771102,
+          "sha256": "5d045065df0abf98d93d42543ddc4f93e797637cea9d46ac924f1550e85855b4"
+        }
+      ],
+      "outcome": "pdf without text"
+    },
+    {
+      "openalex": "W2991054687",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://www.ifaamas.org/Proceedings/aamas2019/pdfs/p1664.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 821309,
+          "sha256": "5fc6d6d581eda6c93ae8a952bd8b1df69d6d233bdc147f932e14b8c6b510e470"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7154622804",
+      "doi": "10.48550/arxiv.2604.13042",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2604.13042",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6670011,
+          "sha256": "9f0d45f3db3065e263dfd3090882ad642f345d0add8857be8471a23033c0556c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4294076808",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal-imt-atlantique.archives-ouvertes.fr/hal-03632557v3/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7172486464",
+      "doi": "10.48550/arxiv.2608.03413",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2608.03413",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2138094,
+          "sha256": "029ef49c0b96cb26481e0d66343d6e88af6f57cffca57d11c60659f7b01b7ecb"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4400431942",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04638014v1/file/Actes_IC_PFIA2024.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3197906568",
+      "doi": "10.7488/era/1242",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://era.ed.ac.uk/bitstream/1842/37971/1/LiX_2021.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3099620,
+          "sha256": "35e49defc3e22cb1faa35514c3abbe8e71a40f768dc9c903f96aef7f2211ca0c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239537677",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4313/dds-paper3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2188455,
+          "sha256": "a8fd9a0e56c769d21124460361598117b059a58103967fa35483485291c202ac"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4415250635",
+      "doi": "10.48550/arxiv.2509.16259",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2509.16259",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 863113,
+          "sha256": "8b526186f202b206024d344402a1b984f70e8f08b54e6ff4d6eed2d7c2f5fe8d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239545334",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3111/short1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 485124,
+          "sha256": "cb92dba6f552b187128e99efb67dfddab1f201a3586a4d9f6665265bdc9b0b19"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4403048311",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04715207/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2949501946",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://www.utupub.fi/bitstreams/979ac256-5257-46b8-b99f-0d937f888a5b/download",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3121986036",
+      "doi": "10.1007/978-3-030-33220-4",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4415182944",
+      "doi": "10.48550/arxiv.2506.21300",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://biblio.ugent.be/publication/01K2C884W6CT2T9AJYD2SYKNKS/file/01K2CMQ65KEWA5XXX2A570ZT47.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2028719,
+          "sha256": "765a3796adbcc94165162ee994320fd573d78bf62437f1645358a5ceaa1cb434"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4318459619",
+      "doi": "10.1145/3550356.3561577",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-03912273/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4211028193",
+      "doi": "10.1016/j.jksuci.2022.02.003",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1319157822000362/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239644249",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3882/showcase-1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1489175,
+          "sha256": "e836acccf681f9987bec81ce96cdae110affcb7267c8b4994f59923c29b30fda"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4380569152",
+      "doi": "10.1201/9781003408253",
+      "stratum": "B",
+      "oa_status": "bronze",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7134263043",
+      "doi": "10.70401/jbde.2026.0033",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://oss.sciexplor.com/manuscript/702/publish/JBDE_2025120.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 10755740,
+          "sha256": "f9eabbb96d935a17d3abcde9d711efb5a484342429540c1157deff48f40f7087"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7237025848",
+      "doi": "10.1016/j.procs.2026.10.540",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7239693165",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3081/05paper.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1719671,
+          "sha256": "9809cb80042c02a2eba2712e369d9de12df2d6e106f4b07834d25645d234a117"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7212245583",
+      "doi": "10.1177/29498732261469329",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://inria.hal.science/hal-04852953/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7220183674",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://fsrap.com/index.php/NJUCIE/article/download/357/543",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1066205,
+          "sha256": "b2daeb29669f387c0f2d6692a2fb0fd8e3ec6b138c3b4826b44ed6b133d361a8"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2115915072",
+      "doi": "10.1109/isic.2012.6398273",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7117479906",
+      "doi": "10.35429/jter.2025.11.26.3.1.8",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://doi.org/10.35429/jter.2025.11.26.3.1.8",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 354677,
+          "sha256": "edc2316af3d7802c74b460f5607d31920d9bdda9ebede72b0edfef2a2555a676"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7158729080",
+      "doi": "10.70675/0529d300z0057z4062z832cz9fb81f1174eb",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.fr/2026LORR0015/document",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 10444258,
+          "sha256": "7aae50fccfb9ff74b7448417927d9d204a17ee18c245d04dd5740cc602f03f0e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239658900",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3743/paper5.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1339298,
+          "sha256": "96a5862a19c69cbfb3bdf75b8b5b70f567ca59cdfd6e4227cad2f1975cff732e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7224285015",
+      "doi": "10.18653/2026.akbc-1.20",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://aclanthology.org/2026.akbc-1.20.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 164888,
+          "sha256": "5df6cc36510fd205d1bc4632ba2a1ecb1838a8d2b33c3e8ff85e0234d3e759a4"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2906466447",
+      "doi": "10.4233/uuid:a0bd364d-f101-4337-91c5-92038b2a6d56",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://repository.tudelft.nl/file/File_b112326d-6161-4177-8d9b-648166bee8d6",
+          "outcome": "error",
+          "error": "<HTTPError 404: 'Not Found'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3203087196",
+      "doi": "10.14569/ijacsa.2021.0120969",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://thesai.org/Downloads/Volume12No9/Paper_69-Internet_of_Things_Multi_protocol_Interoperability.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 939285,
+          "sha256": "0e0cd99bf07c3ef6cf9c7c0425ab6f0d83303f5e1552dabc6670fee0661c87f3"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7234536431",
+      "doi": "10.48550/arxiv.2611.17466",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2611.17466",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2352820,
+          "sha256": "32ca777ea854d38e5c5b401cc1c1f3550f9547387f3b181ace860cb77c6fc8e5"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4229058306",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal-imt-atlantique.archives-ouvertes.fr/hal-03632557v2/file/Efficient_emission_scheduling_for_dynamic_Massive_IoT_monitoring_20_04.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4401933811",
+      "doi": "10.70675/a7ae19c1z4037z4435za703zb37e6e84473a",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-04678913/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://theses.hal.science/tel-04678913v1/file/MERCIER_CHLOE_2024.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7151597457",
+      "doi": "10.70675/a2c0f997za8abz4379z9411z4f87217d737b",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-04603372v1/file/2023_arch_zouari_f_1.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239697517",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4111/ECS_Paper_4.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 792590,
+          "sha256": "81a20c882297045c99ff49a96d3ce882e83040f635fa4449b2a6145ab0c1cd17"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4400235824",
+      "doi": "10.3390/books978-3-7258-1324-7",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7225269305",
+      "doi": "10.48550/arxiv.2611.05179",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2611.05179",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 817414,
+          "sha256": "3eff8ff4e1d2558331dc5fae40f276a84efdff106b0debc62ea192fbb7bb0345"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7137727137",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://library.oapen.org/bitstream/20.500.12657/47872/1/9781680836837.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3068346,
+          "sha256": "861672336b87050996afbf7405c30cb31e6ec1e702edc4a43b0b3427986be688"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4382765747",
+      "doi": "10.48550/arxiv.2306.16728",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2306.16728",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6529746,
+          "sha256": "47797bed92884feaa2802d25c69bff77412f18dfc75e16c02180fabed9b4fa67"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4404166691",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3809/paper3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 980216,
+          "sha256": "89e66a9c8f3979b4cb0bd38b668c735531c8ea6211b25fec32fa286bcdc642ac"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4412691050",
+      "doi": "10.22260/isarc2025/0137",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-05302903v1/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239535972",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4169/paper6.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 240820,
+          "sha256": "bf4324e0acd67d26c521a1beb625f6423f3bd4f1396ec9da82c7a8f98fd200ed"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3100054368",
+      "doi": "10.5220/0010111000640075",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://repo.uni-hannover.de/bitstreams/8547e6f5-5897-4a92-9d7d-efe3b93bccbd/download",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 720974,
+          "sha256": "10a571ecc85b23aecc866cbd3b81f4109c2456479ece4825edf0c77c44e89ae3"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7164045655",
+      "doi": "10.24425/ijet.2026.157939",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://wydawnictwo.pan.pl/index.php/ijet/article/download/1130/907",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 302375,
+          "sha256": "74101088466088203051cf634f5f93b5420a488ae4e0dad65a7fabc2d33b578a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3008923085",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "http://usir.salford.ac.uk/id/eprint/56220/1/Thesis%20PHD%20Amer%20Lahham.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4392012443",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3637/paper41.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2195995,
+          "sha256": "607837687853f37517feccaf43da85e64c28aece33184df2bba05d6c9b6d9502"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7160430310",
+      "doi": "10.3390/ijgi15050194",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W3134510838",
+      "doi": "10.1007/978-3-030-62476-7_3",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-62476-7_3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 691742,
+          "sha256": "ba514933e4eb934b6ce3274f650679ee7397011db6e743358f2da9027566fef9"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3183692070",
+      "doi": "10.15167/sanchez-odnan-ref_phd2019-05-29",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://unige.iris.cineca.it/bitstream/11567/945921/1/phdunige_3870682.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2887941287",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-01839545v1/file/actes_IC2018_RousseyEtAl.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2942990778",
+      "doi": "10.26240/heal.ntua.2925",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://dspace.lib.ntua.gr/xmlui/bitstream/123456789/46852/1/Panagiotis%20Kasnesis.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 8094886,
+          "sha256": "bc975137275c1343abf9fd1c496559c813bb8541bb39812c9cbb328b61cdd14b"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3112686520",
+      "doi": "10.1016/j.icte.2020.12.002",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2405959520304902/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7127338900",
+      "doi": "10.48550/arxiv.2602.01910",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2602.01910",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 10860782,
+          "sha256": "cd87a9cea2bf2b096ba83427bc2df91f3bc2509302174ac876499cef64de770f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4402705598",
+      "doi": "10.1145/3627673.3679175",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2408.14895",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 587103,
+          "sha256": "ae8a7c333365aa25e7c5a219a4bfe0d6b3e2c3142039d2a8da34960f6e264b00"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3144585386",
+      "doi": "10.13130/ferrari-luca_phd2018-04-05",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://air.unimi.it/bitstream/2434/566454/2/phd_unimi_R10964.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2800705458",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138982740002346/13140235330002346",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3338339,
+          "sha256": "6fc0cac6e2aca6a1db747a122ea543db6ab89e63be27ea8dd70b571247599555"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7124727183",
+      "doi": "10.21014/tc6-2025.029",
+      "stratum": "B",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://www.imeko.org/publications/tc6-2025/IMEKO-TC6-2025-029.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 451820,
+          "sha256": "58e3667a02d5fe9b376b31e15864778e465b9b5afa778c5808c32933d4147e37"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7203843222",
+      "doi": "10.48676/unibo/amsdottorato/12920",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://amsdottorato.unibo.it/id/eprint/12920/1/AnnaSofiaLippolisPhDtesiDefinitiva.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 5984126,
+          "sha256": "ca2a6f761a9bf2caf3cc88958dcf25c9a0ed74bce0f3e84d3ec527d2516e5a1f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3110324995",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W2784666626",
+      "doi": "10.48550/arxiv.1801.07947",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/1801.07947",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1268148,
+          "sha256": "7fdc9aeb76b4732fb440c7ebdf6a39b5bd1f7d3190d3b4c6b90cd8ea31e8c672"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7204908133",
+      "doi": "10.24405/24275",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://d-nb.info/1419367382/34",
+          "outcome": "error",
+          "error": "<HTTPError 404: 'Not Found'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2947919372",
+      "doi": "10.1186/s13174-019-0109-8",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://jisajournal.springeropen.com/track/pdf/10.1186/s13174-019-0109-8",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1907303,
+          "sha256": "1a09ad44d527cfa92cca9b6f398d6dc401200c63336250f7c3b8431f90bbe71d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239712292",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3055/paper3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 487226,
+          "sha256": "24d65ad5083bb61e76fed31df6bfd48685a4d038b802db5ce5036c1001d1c469"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7131395627",
+      "doi": "10.48550/arxiv.2602.19990",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2602.19990",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 5738821,
+          "sha256": "dbd010d8a22d24252b001aaad27b07e45c1d6b46d24e019c6482dd03702f435e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4205108692",
+      "doi": "10.1007/978-3-030-77558-2_1",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://doras.dcu.ie/27034/1/EAI_ICT_Healthcare_IISArcDAS_Hussey-2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1700219,
+          "sha256": "a049cf9cf6a47f826adf02dc9cd162762952fc13195562283c360aab1fe8135c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4415025860",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-05300087v1/file/IACD_at_EGC2025_Antoine_final.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7161737444",
+      "doi": "10.1609/aaaiss.v8i1.42580",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/42580/50140",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 7049
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2969163331",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4404162363",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04765079v1/file/2024WopSubmission%20%285%29.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239690515",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3999/short1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 289529,
+          "sha256": "cf59f7b4bc65e39fe4878a74fe187323ea92fb1a04d543b2d58ef239218d80ea"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4411143611",
+      "doi": "10.1109/jiot.2025.3577776",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4225832252",
+      "doi": "10.48550/arxiv.2202.09113",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2202.09113",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 801511,
+          "sha256": "9ee7b4c51574e0d8ba204c16c26006c135b04231667e98eb5fb3652d32ee1f0c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3008719495",
+      "doi": "10.1109/globecom38437.2019.9013147",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7223667088",
+      "doi": "10.1109/access.2026.3746882",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11753531.pdf?arnumber=11753531",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 5755023,
+          "sha256": "0259ace48716ad75cf62ded3aae48bb83f1b69c83128a3bfdef7a8af6a1f4dc0"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2892553995",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.archives-ouvertes.fr/hal-02042584/document",
+          "outcome": "error",
+          "error": "<HTTPError 500: 'Internal Server Error'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4396566260",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04564657/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://ut3-toulouseinp.hal.science/hal-04566129",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3197279399",
+      "doi": "10.48550/arxiv.2405.10713",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2405.10713",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 14238910,
+          "sha256": "51e2f0432b001d6b7faeb6e56a744d02435918604e6c7f81ca7673b90496ccae"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2885673738",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.archives-ouvertes.fr/hal-01841316/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3145367064",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ruja.ujaen.es/jspui/bitstream/10953/1059/1/Tesis_MDPA.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 5089977,
+          "sha256": "e9f95a666648560fd492ae13b245efd728d359d85ede90c878c9a41d7af7b50b"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3002654461",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://univ-pau.hal.science/hal-02416464v1/file/CAL_2019_paper_9.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12545
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3023680453",
+      "doi": "10.26226/morressier.5e4fe9c06bc493207536f645",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2203.14568",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 725621,
+          "sha256": "8785ae09c2558a7b022edd9c64961df98a1f826c36cf12de7620fec23cfbc035"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4392629033",
+      "doi": "10.26868/25222708.2023.1611",
+      "stratum": "A",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://publications.ibpsa.org/proceedings/bs/2023/papers/bs2023_1611.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        },
+        {
+          "url": "https://pure.tue.nl/ws/files/304591332/BS2023_1611_Wan_Lu_Camera_Ready.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1153515,
+          "sha256": "6edfcf1682cd95d3546f1954abec35b658028021aba9d8c4aefd0758383dfa1a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3021566294",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/269806/1/article-03.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2260787,
+          "sha256": "5749347bf223f18bb041f5567302ca54c2de99ebaf0456397400210c3b872114"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4404088089",
+      "doi": "10.48550/arxiv.2410.14808",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2410.14808",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6351937,
+          "sha256": "073495388e6a6782f78762d37b8e198e783e511fecbcbf446045b92f6d1f3778"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3154716086",
+      "doi": "10.1007/978-3-030-64619-6_13",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-03334677v1/file/Book_chapter_Semantic_Interoperability___Knowledge_extraction_for_smart_cars_using_WoT___Mahda_Benjamin_Raphael_Soumya_Amelie.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3091436935",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4404750422",
+      "doi": "10.4230/tgdk.2.1.2",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://drops.dagstuhl.de/storage/08tgdk/tgdk-vol002/tgdk-vol002-issue001/TGDK.2.1.2/TGDK.2.1.2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1221987,
+          "sha256": "9685eb016b48f61a617d3d3d9856ec589e5f8934c64335ea2112deb514395ef2"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239570612",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4313/kgmdse-paper9.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1988616,
+          "sha256": "0699a8a441229b6954dabad778fc006a3c5932fe1a2fbf78755c60b27e054981"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7132009019",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3882/showcase-5.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1667308,
+          "sha256": "24deed26ab8dfd7f048dff017c5365edf87d8b9325fb2780bd94da726086729c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239604225",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3240/paper4.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 516279,
+          "sha256": "87e34dbb89f3230cd345f36e7accd864199759f7d71d27400e71e1f253789a2c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239461882",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3952/MSW-2024_Paper4.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 541310,
+          "sha256": "99f68aba153a7016dbdf93ab513b4af4def5928b369de0bdbbbacee118a230d5"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4289766031",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7217195885",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://ijarcse.org/index.php/ijarcse/article/download/91/125",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 602454,
+          "sha256": "7243cf96ea987f966798dd4da59c031de400c4beba9700d38124c0dce58bdab2"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7148221653",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4182/paper30.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1356333,
+          "sha256": "245da724336f5baabdb41f6ea5e25324f8e34942f78ab25a6b5f12a1db4a43f5"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239484457",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3123/paper1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 605664,
+          "sha256": "5b999ec3c2176a386e57c45d071acb4d6bbcf12935cf26a3368528b016bc5d9d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3092391526",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://cigrjournal.org/index.php/Ejounral/article/download/5319/3409",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 157930,
+          "sha256": "d4c6de4a05004bc572208a25469d3ea53d03b91d2737cbc7a368dbaa3403c89e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7148945882",
+      "doi": "10.70675/1d37e995z2342z4218zb572z24a714df3a60",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://laas.hal.science/tel-02093952/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12545
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4200252364",
+      "doi": "10.4314/ijest.v13i3.5",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://www.ajol.info/index.php/ijest/article/download/217350/204982",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 200112,
+          "sha256": "ecdb40742a458cd5c71f1ddac026ca4b03c589f09c677fdab60f2874b9acefac"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2981016021",
+      "doi": "10.2172/1570596",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://www.osti.gov/servlets/purl/1570596",
+          "outcome": "error",
+          "error": "URLError(TimeoutError('timed out'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7235036865",
+      "doi": "10.3390/app162211390",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7202189492",
+      "doi": "10.48550/arxiv.2608.08618",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2608.08618",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 286189,
+          "sha256": "5eedd7bf3b0d768ed1c3851895e140370cd19074a032f84917fc9a06a293ec2b"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2902177037",
+      "doi": "10.70675/eabac99ez4576z4c35zbbbez527d40a6e265",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://pastel.archives-ouvertes.fr/tel-02084022",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3038003323",
+      "doi": "10.1007/978-3-030-51517-1_17",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-51517-1_17.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 930622,
+          "sha256": "ab2674e29e532f2498663ee425798c56bd765c2e3cf799d4df697d3b90c106bf"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4392339810",
+      "doi": "10.70675/35d7a3efz5c3az4413z8031zdd0c5a66bd19",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-04300740/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2972479481",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4317677437",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-01841365/file/actes_IC2018.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://ut3-toulouseinp.hal.science/hal-04593137",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2987339480",
+      "doi": "10.3384/diss.diva-157633",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://liu.diva-portal.org/smash/get/diva2:1367625/FULLTEXT01",
+          "outcome": "error",
+          "error": "URLError(TimeoutError('timed out'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2941940013",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "http://nbn-resolving.de/urn/resolver.pl?urn:nbn:de:bvb:91-diss-20190121-1453082-1-2",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 4414
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3092348013",
+      "doi": "10.1016/j.future.2020.09.029",
+      "stratum": "A",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0167739X20311961",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4408127329",
+      "doi": "10.1016/j.ecoser.2025.101705",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://edepot.wur.nl/689442",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3329693,
+          "sha256": "9e45775999ad7b6fed0b3f738d3807378979605b3615ff92bafaddb91ef4f809"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2945230250",
+      "doi": "10.1145/3308560.3316520",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3308560.3316520",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2802305073",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://addi.ehu.eus/bitstream/10810/26649/1/TESIS_GARCIA_SANCHEZ_MARCELO%20VLADIMIR.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 404: 'Not Found'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4392498562",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-04463401v1/file/noureddine-hdr.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7115007860",
+      "doi": "10.24405/21760",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4085/paper22.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 406096,
+          "sha256": "2cf17099696bb0ad156e032f57621dcebacb2c7b8d9aded40619ee18c46ae81d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3173938268",
+      "doi": "10.34726/hss.2021.61781",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://repositum.tuwien.at/bitstream/20.500.12708/17582/1/Wechselauer%20Josef%20-%202021%20-%20Towards%20an%20automatic%20configuration%20process%20for...pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6545087,
+          "sha256": "d30f3cfb40c1af1e1a269f1188555f2130ac08205ffd3aade8c61d2a38439213"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2931209196",
+      "doi": "10.70675/6fc32944zf8f5z4079za75azfd0df1caf8e3",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-03548217v2/file/ALBERT_2019_archivage.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7134927623",
+      "doi": "10.13052/jwe1540-9589.2522",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://journals.riverpublishers.com/index.php/JWE/article/download/30927/23583",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2647626,
+          "sha256": "0f37c70be41b679d44c95d832fecac549097bab031ab5c36540759aa20e3a7c4"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2903256720",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W2899003718",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4283445881",
+      "doi": "10.48550/arxiv.2206.11392",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2206.11392",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 10315814,
+          "sha256": "50580581244357b7f8ae95d2e8f49c5906e2d7fd60db90ffd3f3b5e6510f7805"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7223175252",
+      "doi": "10.12688/openresafrica.17037.1",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://openresearchafrica.org/articles/9-77/v1/pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3963861,
+          "sha256": "de1d13deaff9547b716e2d69c4eee13f7b39eaecdc6a26e95ad0dfd602d4a12b"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239604649",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_475.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1358555,
+          "sha256": "6849e64e3386989fa0a2a7011a16ffa01b5295f1f13b26076bb9eda1c7c65835"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3039955730",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4396786115",
+      "doi": "10.48550/arxiv.2405.02327",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2405.02327",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3169048,
+          "sha256": "4d699d69166ca0aff7976bc17df1f56119712115c485d17d67b50a675a141337"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7203703313",
+      "doi": "10.1016/j.rineng.2026.114139",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2590123026051467/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2943108789",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://henry.baw.de/server/api/core/bitstreams/bcfba859-b528-4e82-9b1c-dd14263c4c41/content",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 850745,
+          "sha256": "2fc6c32764845f6475d24bc0f86f7ea3abdfdbe4a77add292ed822529a7cb757"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3120061314",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/tel-02919961/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7202044618",
+      "doi": "10.1016/j.ecoinf.2026.103983",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1574954126003900/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4402693714",
+      "doi": "10.3389/ffgc.2024.1329812",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://public-pages-files-2025.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2024.1329812/pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3367516,
+          "sha256": "6af1cb35583597aae5f1b5f51aa7ec1fac74cef6459334eb3d64e334883d7bb9"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4390308309",
+      "doi": "10.5281/zenodo.4770827",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://zenodo.org/records/4770828/files/CUsersRussiaFRUCTprocessing3.Zenodo_DOI..2.FRUCT_PublicationFRUCT29papersPet.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 888763,
+          "sha256": "e6a3d3679b7306ad525b62517d22a747a895adaa835314cf42d2d3e6bef4ceaa"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239684622",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4007/10short.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1007007,
+          "sha256": "d41ec38ae5ee9eff926dc98af1a7493909f5123c78d059b4670ecbd228244b41"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7135432687",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3637/paper48.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1462861,
+          "sha256": "ec41ac0d092edcdbe6d418a04e771162fcc13eddda2377e689b44c99f39351cb"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2977865058",
+      "doi": "10.13025/17869",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7234665056",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://sol.sbc.org.br/index.php/erbd/article/download/2838/2800",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 16421
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239695855",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4113/paper10.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3100118,
+          "sha256": "ada7307cd6b8c174705dd020c228a19f1046fe0607d10e360f41d510be3a1e30"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2964231257",
+      "doi": "10.12681/eadd/45943",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4401516348",
+      "doi": "10.1201/9781003498346",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://api.taylorfrancis.com/content/books/oa-mono/download?identifierName=doi&identifierValue=10.1201/9781003498346&type=webpdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 7686041,
+          "sha256": "325b1d665af3cbeaf4a72cd36c6a1fc561ad996b040a4f00e256386bb70f579c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2994830123",
+      "doi": "10.1017/s0269888919000237",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://myresearchspace.uws.ac.uk/ws/files/53268007/2019_11_19_Olivares-Alarcos_et_al_Ontology_accepted.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 448416,
+          "sha256": "d091385b0264f640002070a465832e107cc71041b2ee9ed7c96007cc2ebf62a4"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4413217953",
+      "doi": "10.25368/2025.008",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://tud.qucosa.de/api/qucosa%3A95880/attachment/ATT-0/",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 9912339,
+          "sha256": "58540ab786d0e95f3c55bf44ee7a92278408f86857ca486661ae233f9dc4ffbc"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2782743160",
+      "doi": "10.1201/9781003337447-12",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.1201/9781003337447-12&type=chapterpdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2008656,
+          "sha256": "1a8391f4be6851a350688199f92fb60d06ce248ff4041f1375ae1e504a760d88"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7204531055",
+      "doi": "10.1007/978-3-032-41867-8_11",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2608.26754",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 815114,
+          "sha256": "86c0e50c245ce67c344b803daf9cc2e018e6c5dc47fc8ccf5263188f3fff7b15"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4353111375",
+      "doi": "10.5281/zenodo.7756178",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://zenodo.org/records/7756179/files/Ontology-based%20technologies%20for%20disaster%20preparedness,%20response%20and%20recovery.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 457355,
+          "sha256": "9bebdbd37bd46795a79da9f109143ffc9722c502838a3055118f3c8c6823f8b7"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7172441864",
+      "doi": "10.2139/ssrn.7158238",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://doi.org/10.2139/ssrn.7158238",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239467836",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3352/pattern4.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1358684,
+          "sha256": "dc8ff7647e8ceaf5ad40915ad1faac6ef30da2389f1526ed99b90ba95664e9c9"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3035562374",
+      "doi": "10.3389/fmars.2020.00397",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmars.2020.00397/pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1439205,
+          "sha256": "31c31f636bbbdfd8cf53d1754967b32a2838adddf2bc71d76548adac80bc8693"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7148833646",
+      "doi": "10.70675/daca777czaf21z4a09z8e39z15323f4d932e",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://theses.hal.science/tel-02285909v1/file/2019IMTA0129_Sagar-Samya.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2801353967",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://flore.unifi.it/bitstream/2158/1126141/1/ImadZazaXXXPhd-thesis-B5.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239489726",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3905/master7.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 835270,
+          "sha256": "5a971992c6521bf2e6d939e1d037be8befcdc107350f455e26aaa8ae30a25699"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4414266724",
+      "doi": "10.63125/kbqs6122",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://ijbei-journal.org/index.php/ijbei/article/download/3/3",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 814864,
+          "sha256": "9e50184a8dc3c1336c4500a9afffffc2ca5e456f485e8c11f025f5b64106ff56"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7217177120",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://iris.unito.it/bitstream/2318/1685427/1/JOWO_2018.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4411154506",
+      "doi": "10.5194/agile-giss-6-16-2025",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://agile-giss.copernicus.org/articles/6/16/2025/agile-giss-6-16-2025.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2114114,
+          "sha256": "7766b9d856b9f9854d1e6aa3ee2568248250674f1273f512c0cca74257dcc266"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7217233431",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://propulsiontechjournal.com/index.php/journal/article/download/4135/2810",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 298049,
+          "sha256": "c8d1316c926ed15782499af0774a29b88a619dc783fab37f1613e6beee155725"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4384917497",
+      "doi": "10.57041/pjs.v72i4.279",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://pjosr.com/index.php/pjs/article/download/279/261",
+          "outcome": "error",
+          "error": "URLError(gaierror(-2, 'Name or service not known'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3173907323",
+      "doi": "10.1016/j.websem.2021.100655",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1570826821000305/pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4303648854",
+      "doi": "10.48550/arxiv.2210.02640",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3254/paper341.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1153280,
+          "sha256": "67cdd44166d1313f052cf10fc645ecfb61ae9dddc0cb34669112a96a23499a48"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2989572172",
+      "doi": "10.20381/ruor-22814",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ruor.uottawa.ca/bitstreams/c4e6167e-22fa-4b99-8bf7-9013fa404fcb/download",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3980489,
+          "sha256": "ebc61fdfe6eacca8930732c0857d0d3931170b6236ab329ca23cca0985c1a1f7"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4384492675",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04162861/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2999335778",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.archives-ouvertes.fr/hal-02284538/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4409637388",
+      "doi": "10.3390/bdcc9040108",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.mdpi.com/2504-2289/9/4/108/pdf?version=1745306365",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1566137,
+          "sha256": "6fca7b3fd111ecd49acbbbee0a917160ebac8476c76320a0d700f96da3b1119c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7138943740",
+      "doi": "10.1609/aaai.v40i48.42367",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/42367/46328",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 7049
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239574599",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-2518/paper-FOUST6.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 251510,
+          "sha256": "a6d3dcc7e4d5e2869c8ebf5deaff42566d796f17a16712aee398e22fcea88d4c"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7124985587",
+      "doi": "10.1007/s11280-026-01403-0",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s11280-026-01403-0.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3789332,
+          "sha256": "4330b214cde1ec8dd189bc93214f0e7ac4bf4fde123a258b6dff3c86c7afe493"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7172487015",
+      "doi": "10.48550/arxiv.2608.02630",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2608.02630",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 288912,
+          "sha256": "fa149a8aff3a0ffde47e505d7d6723ab9b27c14ea11b42deae2580bb81de3121"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7225829222",
+      "doi": "10.1145/3845965.3845981",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3845965.3845981?download=true",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2900888567",
+      "doi": "10.2139/ssrn.3281719",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7115396973",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://aaltodoc.aalto.fi/bitstreams/2b14ce46-05b6-43b3-a8d0-f1ae1fbf781f/download",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 7479
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7114802657",
+      "doi": "10.1016/j.aei.2025.104109",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4407054577",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-04908666/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3209171994",
+      "doi": "10.21427/92j5-q204",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arrow.tudublin.ie/cgi/viewcontent.cgi?article=1133&context=engdoc",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239538397",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3824/paper10.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3102159,
+          "sha256": "a5c75761c09cea44249e782c152b9f57b671c331585e4fe84cb03acd1886d87e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2809070348",
+      "doi": "10.1109/compsac.2018.10322",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.archives-ouvertes.fr/hal-01825750",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7214115984",
+      "doi": "10.13154/294-14900",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hss-opus.ub.ruhr-uni-bochum.de/opus4/files/14900/diss.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6363046,
+          "sha256": "f47a8f85f4595bf758e08851e9cb3e2b37dd48004e776df99e0607fc382d8119"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2945367763",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://repositorio.bc.ufg.br/tede/handle/tede/9323",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 426231
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7239671336",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3678/paper3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 549774,
+          "sha256": "a874419c5d3b812683ddaf95b47030e1a68ba13bce248dffba18b1f75e576369"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7226027974",
+      "doi": "10.48550/arxiv.2611.15904",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2611.15904",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 14402527,
+          "sha256": "d54280ca23a71907d9cc7b1bbe50c85f861ddeab68c389c6b5b5db393ad0415d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4304731956",
+      "doi": "10.48550/arxiv.2210.04772",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2210.04772",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1006202,
+          "sha256": "273059fa15a5ec5566d3e552d735cd15291e6c4d8e28ef6987e7e44d805ad9d2"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3086008622",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/155281/Documento_completo.pdf?sequence=1",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3469231,
+          "sha256": "696df0ac6fb397bb38c42700c244a2e626986e0f74e1aa2a2caf93b195ac079f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4403317254",
+      "doi": "10.20868/upm.thesis.83151",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W2950174485",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://kluedo.ub.uni-kl.de/files/5678/Assessment%2C%20Semantification%20and%20Applications%20of%20Sensor%20Data.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 9112195,
+          "sha256": "9fcf9d456c7b289ea945ee0ae9afb717f4cd91bfa6ce71b4d5283d0d6be77fdd"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2884489647",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-01825250v1/document",
+          "outcome": "error",
+          "error": "<HTTPError 500: 'Internal Server Error'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7225333956",
+      "doi": "10.48550/arxiv.2611.06628",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2611.06628",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 736451,
+          "sha256": "e14d9195eac19ba0339d8dc7cbed9a7bba806fe6fa8e5902d68867fe0f807c5e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3095575591",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4413862977",
+      "doi": "10.35490/ec3.2025.186",
+      "stratum": "A",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://ec-3.org/publications/conferences/EC32025/papers/EC32025_186.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 404: 'Not Found'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4226370265",
+      "doi": "10.48550/arxiv.2201.11625",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2201.11625",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2303613,
+          "sha256": "b04eba94d27355d968c42f63260e3c91d49a15100b549a91216179cb6f52f64f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7019259560",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ora.ox.ac.uk/objects/uuid:55f17ff6-7f82-42ab-bbe8-ec2dbac8b74e/files/sqr46r3217",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1396463,
+          "sha256": "d9f07b3b2cf59fe44667c1341a21af7c5d4e35c97cd2cae950c81a038558231f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2988429021",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://orca.cardiff.ac.uk/126015/1/2019KusterCPhD.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7137727602",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://intech-files.s3.amazonaws.com/a04Tc00000BcX3eIAF/0016678_Authors_Book%20%282025-11-26%2009%3A02%3A26%29.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6300870,
+          "sha256": "6ea6f411ed76bcb2b7681187716099dd5a60440830e7f66ce081c87c22ac5909"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7164997141",
+      "doi": "10.22214/ijraset.2026.83632",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://doi.org/10.22214/ijraset.2026.83632",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2546357,
+          "sha256": "c1f20761295e07336416edc2222c4bf88ca07b6fa06c2b9322c556bf2f30cbed"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7140131847",
+      "doi": "10.1109/tia.2026.3676970",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4382997491",
+      "doi": "10.1561/9781638282297",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://nowpublishers.com/article/DownloadEBook/9781638282280?format=pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4319054955",
+      "doi": "10.13140/rg.2.2.10392.67846",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://zenodo.org/records/7602010/files/Making_Sense_of_Consent_with_Knowledge_Graphs_AneliaKurteva.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 19554666,
+          "sha256": "84caee973a5477cc04a0834b974c485ac713bf0cc0dc7cbe7e394818e4823eb7"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3201094530",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.archives-ouvertes.fr/tel-03347626/file/DTIS21151.1625671082.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7115011285",
+      "doi": "10.13140/rg.2.2.31881.20328",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4093/paper2.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1389207,
+          "sha256": "f5e28ae85c17a1d08640ed7009e600dc09edb7fbf8fe005822c386442db5e75f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7159857335",
+      "doi": "10.3390/smartcities9050077",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://www.preprints.org/frontend/manuscript/e3956f6fa854bd023a1606224376769d/download_pub",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2035783,
+          "sha256": "3cba1d17832e15cc352ea1a44acc6868ef2accc99975a866b66b9f5863c77c98"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7225992789",
+      "doi": "10.56975/ijcrt.v14i10.400929",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://ijcrt.org/papers/IJCRT2610360.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1009887,
+          "sha256": "0acb34550d8067c4dfcd5f00e06563ac42b1afa44ca0e93d36df693a86198274"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3157373137",
+      "doi": "10.22032/dbt.40396",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://nbn-resolving.org/urn:nbn:de:gbv:27-dbt-20200109-163548-006",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 4414
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4224327115",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://imt-atlantique.hal.science/hal-03632557v4/file/Energy_Efficient_Message_Scheduling_for_Massive_IoT_Monitoring_over_LPWANs.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3082300565",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://orbilu.uni.lu/bitstream/10993/43756/1/20200702_Kolbe_Thesis_compressed.pdf",
+          "outcome": "error",
+          "error": "URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7212294911",
+      "doi": "10.3390/ijgi15090418",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7213988600",
+      "doi": "10.1109/escience70237.2026.00189",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2609.21110",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 512714,
+          "sha256": "4e555bf791e1c4143b731a5ce229d3835553e02c1a6dc81d3e9a644d9cbf38fa"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7218211948",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://journal.unj.ac.id/unj/index.php/snppm/article/download/25686/12281",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 334877,
+          "sha256": "d49ad0e7b7ae8f5e4294814a080c2dc43ab8060d4fabfde346535ccd6e91262f"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4404087996",
+      "doi": "10.48550/arxiv.2410.14679",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2410.14679",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1450631,
+          "sha256": "540e4ed16dca85f5b608b49c1b2ec3a3f4e9fd6fd70f2b6a3f3afd74bef0198e"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239611550",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3882/semantic-shields-1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1145379,
+          "sha256": "75961ded98acd72800559002e34dc9b3f354004e2f60af1dee53945940e15b9a"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4321383990",
+      "doi": "10.26868/29761662.2022.58",
+      "stratum": "A",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://publications.ibpsa.org/proceedings/bausim/2022/papers/bausim2022_Miehlich_Alexander.pdf",
+          "outcome": "error",
+          "error": "<HTTPError 403: 'Forbidden'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7163564767",
+      "doi": "10.2139/ssrn.6879765",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W7239598745",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-3213/paper01.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 415351,
+          "sha256": "630cc8b44d95c3d69eb54c069c5654534b1862e5724312c0db5bcf9615aec09d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7239683263",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ceur-ws.org/Vol-4176/phases-3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1404304,
+          "sha256": "6986ea82be0724446318dd636015c4791d6a21a90d7704b1ecf8a85d265ce6bb"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2974436904",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://uwo.scholaris.ca/bitstreams/1fca616e-8767-4d9a-96ad-6379c9274f51/download",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 6201
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4404432556",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal-emse.ccsd.cnrs.fr/emse-04636364/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://hal.science/hal-04765063/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7214232969",
+      "doi": "10.1109/lsmc.2026.3733742",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://ieeexplore.ieee.org/ielx8/10167709/10339918/11690922.pdf?arnumber=11690922",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1028049,
+          "sha256": "b904fac541d8dd88f2b7899901fd6cfef5927cc6522f6a0b2cac8b2331a2aa39"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2941199983",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W2966786007",
+      "doi": "10.35424/rcarto.i91.458",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://revistasipgh.org/index.php/rcar/article/download/458/479",
+          "outcome": "error",
+          "error": "<HTTPError 429: 'Too Many Requests'>"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4206857894",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://agroparistech.hal.science/hal-03013147/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W2963607264",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal.science/hal-02189744/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://hal.science/hal-02458049/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://hal.science/hal-02964840v1/file/OUN015%20-%20CNIA%202020%20V2.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12545
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4206687269",
+      "doi": "10.1007/978-3-030-88662-2",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4396684870",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://ut3-toulouseinp.hal.science/hal-04569421/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        },
+        {
+          "url": "https://ut3-toulouseinp.hal.science/hal-04571425",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3009650749",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://hal-cnam.archives-ouvertes.fr/hal-02476433/document",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 12546
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7124255823",
+      "doi": "10.31144/si.2307-6410.2025.n29.p137-158",
+      "stratum": "B",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://system-informatics.ru/files/article/anureev2025_1_0.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 414734,
+          "sha256": "4673285762da767e22183164b6e480961b3823742b2c042e005d0916087c1a83"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4401432858",
+      "doi": "10.1007/s42979-024-03071-1",
+      "stratum": "A",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s42979-024-03071-1.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 3312641,
+          "sha256": "267424bac434785618e156f1d3636c8f40f6fc67131888a84d7c6df8f70888dc"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3094716769",
+      "doi": "",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [],
+      "outcome": "no PDF URL"
+    },
+    {
+      "openalex": "W4384917552",
+      "doi": "10.57041/pjs.v73i2.667",
+      "stratum": "B",
+      "oa_status": "hybrid",
+      "tried": [
+        {
+          "url": "https://pjosr.com/index.php/pjs/article/download/667/182",
+          "outcome": "error",
+          "error": "URLError(gaierror(-2, 'Name or service not known'))"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7215114051",
+      "doi": "10.3837/tiis.2026.09.014",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://itiis.org/digital-library/manuscript/file/108190/TIIS Vol 20, No 9-14.pdf",
+          "outcome": "error",
+          "error": "InvalidURL(\"URL can't contain control characters. '/digital-library/manuscript/file/108190/TIIS Vol 20, No 9-14.pdf' (found at least ' ')\")"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W7214586982",
+      "doi": "10.3390/environments13100536",
+      "stratum": "A",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://elib.dlr.de/227505/1/environments-13-00536.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 6459620,
+          "sha256": "58b48e367deb7f7960ebd96f918b988dee32c71af9a472a8b147887ff504b845"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2908641176",
+      "doi": "10.29007/l2vs",
+      "stratum": "B",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://easychair.org/publications/open/nkMz",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 769005,
+          "sha256": "bb8f533856ec13ca6ce3f0ea7ea89d8ff5e0860794898aa73934db4cb0362243"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W2955795649",
+      "doi": "",
+      "stratum": "B",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://biblio.ugent.be/publication/8589307/file/8589308.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 9400119,
+          "sha256": "91b1120e300bf8d5317db101878ca69c6ef4313abaeee459e8909b58e675ffca"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3196808791",
+      "doi": "10.36897/jme/141834",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "http://jmacheng.not.pl/pdf-141834-68821?filename=Towards the 5th.pdf",
+          "outcome": "error",
+          "error": "InvalidURL(\"URL can't contain control characters. '/pdf-141834-68821?filename=Towards the 5th.pdf' (found at least ' ')\")"
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W3006432064",
+      "doi": "10.20868/upm.thesis.57776",
+      "stratum": "B",
+      "oa_status": "gold",
+      "tried": [
+        {
+          "url": "https://oa.upm.es/57776/1/ALEJANDRO_MARTIN_MEDRANO_GIL.pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "bytes": 7085
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4404355196",
+      "doi": "10.48550/arxiv.2411.02309",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2411.02309",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 2027746,
+          "sha256": "7c17c1eb490d2a935ae517b76236e39689ab2ef6aca50ac14c0ae05cd39a667d"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7204171705",
+      "doi": "10.21927/ijnd.2026.14(4).314-323",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://ejournal.almaata.ac.id/IJND/article/download/5657/3761",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 684328,
+          "sha256": "0829087ffc83c9e93c2bb7551ef0cfc6dbbe291711365ee0828b44b1bccef869"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W3129698675",
+      "doi": "10.3390/books978-3-03921-037-4",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://doi.org/10.3390/books978-3-03921-037-4",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "bytes": 77824
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "openalex": "W4417413604",
+      "doi": "10.4230/tgdk.4.1.3",
+      "stratum": "A",
+      "oa_status": "diamond",
+      "tried": [
+        {
+          "url": "https://drops.dagstuhl.de/storage/08tgdk/tgdk-vol004/tgdk-vol004-issue001/TGDK.4.1.3/TGDK.4.1.3.pdf",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1403204,
+          "sha256": "c81c22ccbf59031a3ecbfb5c959a4bc3d7976c70e46aeaf2ac74f0bfc48827bd"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W4394973068",
+      "doi": "10.48550/arxiv.2404.11716",
+      "stratum": "A",
+      "oa_status": "green",
+      "tried": [
+        {
+          "url": "https://arxiv.org/pdf/2404.11716",
+          "outcome": "pdf",
+          "status": 200,
+          "bytes": 1901326,
+          "sha256": "6c1e798995db453d32b78eff76b2f589a5e3642ae7ba6a447e4148143cecad92"
+        }
+      ],
+      "outcome": "text"
+    },
+    {
+      "openalex": "W7172511560",
+      "doi": "10.1088/1361-6501/ae957d",
+      "stratum": "A",
+      "oa_status": "bronze",
+      "tried": [
+        {
+          "url": "https://iopscience.iop.org/article/10.1088/1361-6501/ae957d/pdf",
+          "outcome": "not a PDF",
+          "status": 200,
+          "content_type": "text/html;charset=UTF-8",
+          "bytes": 187049
+        }
+      ],
+      "outcome": "failed"
+    }
+  ],
+  "outcomes": {
+    "text": 163,
+    "failed": 96,
+    "no PDF URL": 37,
+    "pdf without text": 1
+  },
+  "hosts_failed": {
+    "bonndoc.ulb.uni-bonn.de": 1,
+    "orca.cardiff.ac.uk": 2,
+    "hal.science": 16,
+    "digitalcommons.mtu.edu": 1,
+    "www.sciencedirect.com": 8,
+    "eprints.soton.ac.uk": 1,
+    "hellanicus.lib.aegean.gr": 1,
+    "iris.unimore.it": 1,
+    "univ-pau.hal.science": 2,
+    "utoronto.scholaris.ca": 1,
+    "oa.upm.es": 2,
+    "ec-3.org": 2,
+    "usherbrooke.scholaris.ca": 1,
+    "doi.org": 3,
+    "openbooks.kb.dk": 1,
+    "hal-imt-atlantique.archives-ouvertes.fr": 2,
+    "www.utupub.fi": 1,
+    "inria.hal.science": 1,
+    "repository.tudelft.nl": 1,
+    "theses.hal.science": 6,
+    "usir.salford.ac.uk": 1,
+    "unige.iris.cineca.it": 1,
+    "air.unimi.it": 1,
+    "d-nb.info": 1,
+    "ojs.aaai.org": 2,
+    "hal.archives-ouvertes.fr": 5,
+    "ut3-toulouseinp.hal.science": 3,
+    "laas.hal.science": 1,
+    "www.osti.gov": 1,
+    "pastel.archives-ouvertes.fr": 1,
+    "liu.diva-portal.org": 1,
+    "nbn-resolving.de": 1,
+    "dl.acm.org": 2,
+    "addi.ehu.eus": 1,
+    "sol.sbc.org.br": 1,
+    "flore.unifi.it": 1,
+    "iris.unito.it": 1,
+    "pjosr.com": 2,
+    "aaltodoc.aalto.fi": 1,
+    "arrow.tudublin.ie": 1,
+    "repositorio.bc.ufg.br": 1,
+    "nowpublishers.com": 1,
+    "nbn-resolving.org": 1,
+    "imt-atlantique.hal.science": 1,
+    "orbilu.uni.lu": 1,
+    "publications.ibpsa.org": 1,
+    "uwo.scholaris.ca": 1,
+    "revistasipgh.org": 1,
+    "agroparistech.hal.science": 1,
+    "hal-cnam.archives-ouvertes.fr": 1,
+    "itiis.org": 1,
+    "jmacheng.not.pl": 1,
+    "iopscience.iop.org": 1
+  }
+}

@@ -1,43 +1,48 @@
 {
  "snapshot": "2026-11-07T1342",
- "candidates": 2304,
- "flagged": 286,
+ "candidates": 2740,
+ "flagged": 296,
+ "candidates_by_stratum": {
+  "A": 1082,
+  "C": 911,
+  "B": 747
+ },
+ "candidate_records": 2765,
  "flagged_by_stratum": {
-  "C": 84,
-  "A": 106,
-  "B": 96
+  "C": 83,
+  "A": 115,
+  "B": 98
  },
  "by_publisher": {
-  "Multidisciplinary Digital Publishing Institute (MDPI)": 182,
-  "IGI Global": 51,
+  "Multidisciplinary Digital Publishing Institute (MDPI)": 194,
+  "IGI Global": 46,
   "Hindawi": 26,
+  "Frontiers": 9,
   "Inderscience Publishers (also here)": 7,
-  "Frontiers": 7,
   "Global Vision Press": 3,
-  "Science & Engineering Research Support soCiety (SERSC)": 2,
+  "Science & Engineering Research Support soCiety (SERSC)": 3,
   "The World Academy of Research in Science and Engineering (WARSE)": 2,
   "Scientific Research Publishing (SCIRP)": 1,
   "Canadian Center of Science and Education": 1,
   "Science Publishing Group (spg.ltd)": 1,
   "International Research Publication House (IRPH)": 1,
-  "AME Publishing Company (new website here)": 1,
-  "OPAST": 1
+  "AME Publishing Company (new website here)": 1
  },
  "register": {
   "snapshot": "2026-11-07T1858",
   "levels": {
-   "no ISSN": 767,
-   "no level that year": 73,
+   "no ISSN": 1215,
+   "no level that year": 72,
    "1": 1120,
-   "not in the register": 140,
+   "not in the register": 133,
    "2": 159,
-   "0": 45
+   "0": 41
   },
-  "low": 45,
+  "low": 41,
   "low_by_stratum": {
    "C": 8,
-   "B": 12,
-   "A": 25
+   "B": 11,
+   "A": 22
   },
   "low_and_flagged": 5,
   "low_and_flagged_works": [
@@ -62,9 +67,7 @@
    "W3010198232": "0",
    "W3031446951": "0",
    "W3138997164": "0",
-   "W3169145163": "0",
    "W3203151633": "0",
-   "W3208720461": "0",
    "W4205262939": "0",
    "W4365514644": "0",
    "W4384695933": "0",
@@ -81,9 +84,7 @@
    "W4403119967": "0",
    "W4403242615": "0",
    "W4406396774": "0",
-   "W4407082150": "0",
    "W4409720656": "0",
-   "W4412609842": "0",
    "W4414854058": "0",
    "W4415443436": "0",
    "W7138876966": "0",

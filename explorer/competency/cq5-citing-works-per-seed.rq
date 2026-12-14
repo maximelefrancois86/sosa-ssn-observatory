@@ -1,0 +1,11 @@
+# question: Which works cite each publication on SOSA/SSN (each seed of the review, and each specification found by its name in the full texts)?
+# group: seed
+# cito:cites links a work to the seeds that a citation index says it cites, and to the text
+# seeds (W3C documents) that its full text names.
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+PREFIX cito: <http://purl.org/spar/cito/>
+SELECT ?work ?seed WHERE {
+  ?work cito:cites ?s .
+  ?s slr:seedKey ?seed .
+}
+ORDER BY ?seed

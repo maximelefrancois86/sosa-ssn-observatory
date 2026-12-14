@@ -110,6 +110,22 @@
    ]
   },
   {
+   "id": "venue",
+   "title": "Venue flag (predatoryjournals.org)",
+   "source": "protocol/venue-risk.toml",
+   "intro": "Whether the publisher or the journal of a work is on the lists of predatoryjournals.org (snapshot of 2026-11-07), matched on the publisher OpenAlex gives (or the DOI prefix) and on the journal name. The lists name whole publishers: every journal of a listed publisher is flagged. The flag is the opinion of that list, not of the observatory, and flagged works are kept and counted like the others; the Norwegian Register for Scientific Journals, a second signal, is reported apart (results/venue-risk.md).",
+   "entries": [
+    {
+     "code": "yes",
+     "def": "The publisher (all its journals) or the journal is on the predatoryjournals.org lists, snapshot of 2026-11-07: the opinion of that list, not of the observatory. The work is kept."
+    },
+    {
+     "code": "no",
+     "def": "Neither the publisher nor the journal is on the predatoryjournals.org lists of 2026-11-07, or OpenAlex names neither."
+    }
+   ]
+  },
+  {
    "id": "engagement",
    "title": "Engagement",
    "intro": "How deeply a work engages with SOSA/SSN: one value, the deepest that applies.",
@@ -916,13 +932,37 @@
  ],
  "facts": {
   "decision_all_terms_in_sosa": "2023-09-21",
+  "venue_flag": {
+   "list": "predatoryjournals.org",
+   "url": "https://www.predatoryjournals.org/the-list",
+   "snapshot": "2026-11-07"
+  },
+  "duplicates": {
+   "clusters": 280,
+   "linked": 313,
+   "aliases": 1799,
+   "linked_by_kind": {
+    "Semantic Scholar and OpenAlex": 258,
+    "within OpenAlex": 31,
+    "within Semantic Scholar": 24
+   },
+   "linked_by_rule": {
+    "doi": 7,
+    "arxiv": 4,
+    "title": 300,
+    "preprint": 2
+   },
+   "linked_preprint_published": 35,
+   "items": 1672,
+   "items_works": 1611
+  },
   "patterns": {
-   "coded": 481,
-   "quotes": 1539,
-   "quotes_found": 1539,
-   "second_coder_works": 60,
-   "kappa_min": 0.7,
-   "kappa_max": 0.96,
+   "coded": 510,
+   "quotes": 1699,
+   "quotes_found": 1699,
+   "second_coder_works": 210,
+   "kappa_min": 0.71,
+   "kappa_max": 0.93,
    "questions": 11
   }
  }

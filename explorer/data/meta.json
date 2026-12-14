@@ -1,17 +1,27 @@
 {
  "title": "SOSA/SSN Usage Observatory",
- "generated": "2026-11-14T16:22",
- "date": "2026-11-14",
+ "generated": "2026-12-14T04:01",
+ "date": "2026-12-14",
  "quotations": false,
- "works": 3067,
- "triples": 205715,
+ "works": 3426,
+ "triples": 368394,
+ "quotation_anchors": {
+  "anchors": 13251,
+  "located": 13116,
+  "normalisation": "NFKC, lowercase, only a-z and 0-9 kept",
+  "hash": "SHA-256",
+  "check": "scripts/verify_quote.py"
+ },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "license_name": "CC BY 4.0",
- "base": "https://ci.mines-stetienne.fr/sosa-ssn-observatory/kg/",
- "dataset": "https://ci.mines-stetienne.fr/sosa-ssn-observatory/kg/dataset",
+ "site": "https://w3id.org/sosa-ssn-observatory/",
+ "base": "https://w3id.org/sosa-ssn-observatory/kg/",
+ "dataset": "https://w3id.org/sosa-ssn-observatory/kg/dataset",
+ "vocab": "https://w3id.org/sosa-ssn-observatory/vocab",
+ "vocab_version": "1.1",
  "prefixes": {
-  "slr": "https://ci.mines-stetienne.fr/sosa-ssn-observatory/kg/vocab#",
-  "kg": "https://ci.mines-stetienne.fr/sosa-ssn-observatory/kg/",
+  "slr": "https://w3id.org/sosa-ssn-observatory/vocab#",
+  "kg": "https://w3id.org/sosa-ssn-observatory/kg/",
   "fabio": "http://purl.org/spar/fabio/",
   "cito": "http://purl.org/spar/cito/",
   "prism": "http://prismstandard.org/namespaces/basic/2.0/",
@@ -30,6 +40,340 @@
   "ssn-system": "http://www.w3.org/ns/ssn/systems/",
   "ssnx": "http://purl.oclc.org/NET/ssnx/ssn#",
   "dcat": "http://www.w3.org/ns/dcat#",
-  "schema": "https://schema.org/"
- }
+  "schema": "https://schema.org/",
+  "vann": "http://purl.org/vocab/vann/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "bibo": "http://purl.org/ontology/bibo/"
+ },
+ "code_lists": [
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-study_type",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-study_type-primary",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-study_type-secondary",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-study_type-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-engagement",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#E0",
+    "https://w3id.org/sosa-ssn-observatory/vocab#E1",
+    "https://w3id.org/sosa-ssn-observatory/vocab#E2",
+    "https://w3id.org/sosa-ssn-observatory/vocab#E3",
+    "https://w3id.org/sosa-ssn-observatory/vocab#E4",
+    "https://w3id.org/sosa-ssn-observatory/vocab#E5",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-engagement-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-version_used",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-version_used-ssn-xg",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-version_used-sosa-ssn-2017",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-version_used-ssn-2023",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-version_used-mixed",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-version_used-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-modules",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-sosa-observation",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-sosa-actuation",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-sosa-sampling",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-ssn",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-ssn-system",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-2023-execution",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-2023-collections",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-2023-sample-relations",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-2023-oms",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-2023-systems",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-modules-alignments"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-extensions",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-subClassOf",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-subPropertyOf",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-instanceOf",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-equivalentTo",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-alignment",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-extensions-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-result_pattern",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-simple-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-quantity-value",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-custom-result-class",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-structured",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-by-reference",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-time-series",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-coverage",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-nested",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-none",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-result_pattern-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-value_properties",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-unit",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-uncertainty",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-quality",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-time",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-none",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-value_properties-unknown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-errors",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-S1",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-S2",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-S3",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-M1",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-M2",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-M3",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-M4",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-G1",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-G2",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-errors-G3"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-domain",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-environment-and-earth-observation",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-agriculture-and-food",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-buildings",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-cities-and-mobility",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-energy",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-manufacturing-and-industry",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-health",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-water-and-oceans",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-robotics-and-autonomous-systems",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-generic-IoT-and-Web-of-Things",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-science-and-laboratories",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-domain-other"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-q-artefacts",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-ontology",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-dataset",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-alignment",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-shacl-shapes",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-jsonld-context",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-json-schema",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-sparql-queries",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-mapping",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-design-pattern",
+    "https://w3id.org/sosa-ssn-observatory/vocab#q-artefacts-software"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-property_individuals",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_individuals-generic",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_individuals-specific",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_individuals-both",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_individuals-class",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_individuals-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-property_source",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_source-own-classes",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_source-own-individuals",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_source-catalogue",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-property_source-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-punning",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-punning-yes",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-punning-no",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-punning-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-system_individuals",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-system_individuals-individual-devices",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-system_individuals-generic-individuals",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-system_individuals-types-and-instances",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-system_individuals-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-result_form",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-simple-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-qudt",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-om",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-schema-org",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-own-result-node",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-own-value-property",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-structured",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-by-reference",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-nested",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-result_form-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-unit_placement",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-in-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-on-result-node",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-on-observation",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-on-property",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-on-sensor-or-collection",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-none",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-unit_placement-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-time",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-resultTime-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-phenomenonTime-owl-time",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-phenomenonTime-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-own-time-property",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-forecast",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-none",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-time-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-hosting",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-hosting-platform",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-hosting-deployment",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-hosting-subsystem",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-hosting-none",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-hosting-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-location",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-on-system",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-on-platform",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-on-feature",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-on-observation",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-geosparql",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-wgs84",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-schema-org",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-own-property",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-location-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-grouping",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-one-by-one",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-collection-ssn-ext",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-collection-sosa",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-own-collection",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-series-literal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-stream",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-grouping-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-p-feature_typing",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-feature_typing-explicit",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-feature_typing-subclass",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-feature_typing-domain-only",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-feature_typing-both",
+    "https://w3id.org/sosa-ssn-observatory/vocab#p-feature_typing-not-shown"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-names",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ok-2017",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ok-xg",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ok-xg-no-namespace-shown",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-new-2023",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-new-2023-year-it-entered-sosa",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-new-2023-before-it-existed-in-sosa",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-ssn-term-as-sosa-before-the-decision",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-ssn-term-as-sosa-year-of-the-decision",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-ssn-term-as-sosa-after-the-decision",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-system-term-as-sosa-never-in-sosa",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-sosa-term-as-ssn",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-system-term-as-ssn",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-sosa-term-as-system",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-xg-term-as-sosa",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-ns-ssn-ext-prefix",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-case",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-plural",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-misspelt",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-undeclared",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-individual-minted-in-the-namespace",
+    "https://w3id.org/sosa-ssn-observatory/vocab#name-namespace-written-with-for"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-forms",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-bare-number",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-cdt-other",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-cdt-ucum",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-cdt-ucum-IRI-cut",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-plain-string",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-plain-string-unit-inside",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-query-variable",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-rdfs-Literal-unit-inside",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-xsd-decimal",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-xsd-float",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-xsd-int",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-xsd-integer",
+    "https://w3id.org/sosa-ssn-observatory/vocab#form-xsd-string"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-strata",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#stratum-A",
+    "https://w3id.org/sosa-ssn-observatory/vocab#stratum-B",
+    "https://w3id.org/sosa-ssn-observatory/vocab#stratum-C",
+    "https://w3id.org/sosa-ssn-observatory/vocab#stratum-D"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-basis",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#basis-full-text",
+    "https://w3id.org/sosa-ssn-observatory/vocab#basis-abstract"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-seed-roles",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#seed-role-core",
+    "https://w3id.org/sosa-ssn-observatory/vocab#seed-role-lineage",
+    "https://w3id.org/sosa-ssn-observatory/vocab#seed-role-variant"
+   ]
+  },
+  {
+   "scheme": "https://w3id.org/sosa-ssn-observatory/vocab#codes-duplicate-rules",
+   "concepts": [
+    "https://w3id.org/sosa-ssn-observatory/vocab#duplicate-rule-doi",
+    "https://w3id.org/sosa-ssn-observatory/vocab#duplicate-rule-arxiv",
+    "https://w3id.org/sosa-ssn-observatory/vocab#duplicate-rule-title",
+    "https://w3id.org/sosa-ssn-observatory/vocab#duplicate-rule-preprint",
+    "https://w3id.org/sosa-ssn-observatory/vocab#duplicate-rule-kept"
+   ]
+  }
+ ]
 }

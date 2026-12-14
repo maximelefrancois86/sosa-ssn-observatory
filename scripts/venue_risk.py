@@ -5,7 +5,9 @@ the Norwegian Register for Scientific Journals.
     python3 -I scripts/venue_risk.py          # writes results/venue-risk.md
 
 Reads protocol/venue-risk.toml (which snapshots, which aliases and DOI prefixes), the
-snapshots in raw/, the candidate corpus, and the ISSNs of the works in the raw harvest. Flagged works stay in the corpus; the figures say how many there are.
+snapshots in raw/, the candidate corpus, and the ISSNs of the works in the raw harvest. Flagged works stay in the corpus; the figures say how many there are. They count works,
+one per kept record (scripts/dedupe.py): a candidate linked to another OpenAlex record is
+counted under it, with the stratum of the merged work.
 Standard library only; the lists are downloaded data, parsed as CSV and nothing else.
 """
 import collections
@@ -19,7 +21,18 @@ import tomllib
 import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from strata import ROOT, load_corpus, load_seeds, stratum  # noqa: E402
+from strata import ROOT, canonical, load_corpus, load_seeds, merged_stratum, stratum as stratum_alone  # noqa: E402
+
+
+def stratum(w, role):
+    """The stratum of the merged work of a candidate (scripts/dedupe.py)."""
+    return merged_stratum(f"openalex:{w['openalex']}", stratum_alone(w, role))
+
+
+def distinct_works():
+    """The candidates less those linked to another OpenAlex record: one per work."""
+    return [w for w in load_corpus() if not (canonical(f"openalex:{w['openalex']}").startswith("openalex:")
+                                             and canonical(f"openalex:{w['openalex']}") != f"openalex:{w['openalex']}")]
 
 
 def norm(s):
@@ -129,7 +142,7 @@ def main():
             return prefixes[prefix], "DOI prefix"
         return None, None
 
-    works = load_corpus()
+    works = distinct_works()
     role = {s["key"]: s["role"] for s in load_seeds()}
     flag, by_pub, journal_only, to_check = {}, collections.Counter(), collections.Counter(), collections.Counter()
     for w in works:
@@ -171,6 +184,7 @@ def main():
               table([(v, p, c) for (v, p), c in to_check.most_common()], ["venue", "publisher", "works"]) + "\n"]
 
     F = {"snapshot": stamp, "candidates": n, "flagged": len(flag),  # results/venue-risk.json
+         "candidates_by_stratum": dict(st), "candidate_records": len(load_corpus()),
          "flagged_by_stratum": dict(fst), "by_publisher": dict(by_pub.most_common())}
     L += register_section(cfg, works, role, flag, st, F)
 

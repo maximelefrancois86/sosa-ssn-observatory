@@ -3,6 +3,7 @@
 
     python3 -I scripts/harvest_openalex.py            # harvest, then merge
     python3 -I scripts/harvest_openalex.py --merge-only raw/2026-11-07T1030
+    python3 -I scripts/harvest_openalex.py --merge-only 2026-11-07T1337 --take-in 2026-12-01T0900
 
 Writes, for one run stamped T (local time, YYYY-MM-DDTHHMM):
 
@@ -10,6 +11,14 @@ Writes, for one run stamped T (local time, YYYY-MM-DDTHHMM):
     raw/T-openalex-manifest.json           seeds, query URLs (without key), counts
     corpus/openalex-candidates.jsonl.gz    one line per distinct work, with the seeds it cites
     corpus/openalex-candidates.csv         the same, flat, for screening
+
+`--take-in W` adds to the corpus the works of the observatory watch run W
+(scripts/observatory_watch.py, raw/W-observatory-cites.jsonl.gz) that cite a seed and that
+are new: not in the harvest merged, not in stratum D (corpus/stratum-d-candidates.jsonl.gz),
+and not a probable version of a candidate (the title rule of the watch). The harvest merged
+keeps its records as they are; a work taken in carries `"intake": W`. Maxime, 2026-12-14:
+the 466 works of the watch of 2026-12-01 taken in (461 cite a seed; the 5 found only by the
+text of a specification stay out, as the works of that channel always have).
 
 The API key, if any, is read from $OPENALEX_API_KEY or from the line
 `OpenAlex_API_Key: …` of ~/.secrets/keys.md. It is never written anywhere.
@@ -115,7 +124,40 @@ def flatten(w, seeds):
     }
 
 
-def merge(stamp):
+def take_in(watch, rows):
+    """Rows of the works of watch run `watch` that cite a seed and are new (see the docstring)."""
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from dedupe import norm
+    known = {r["openalex"] for r in rows}
+    with gzip.open(ROOT / "corpus/stratum-d-candidates.jsonl.gz", "rt", encoding="utf-8") as f:
+        known |= {w["openalex"] for w in map(json.loads, f)}
+    titles = {}
+    for r in rows:
+        if len(norm(r["title"]).split()) >= 4:
+            titles.setdefault(norm(r["title"]), []).append(r["year"])
+    seeds = {s["key"] for s in tomllib.loads((ROOT / "protocol/seeds.toml").read_text(encoding="utf-8"))["seed"]}
+    by_id, seeds_of = {}, {}
+    with gzip.open(ROOT / f"raw/{watch}-observatory-cites.jsonl.gz", "rt", encoding="utf-8") as f:
+        for line in f:
+            page = json.loads(line)
+            if page["query"] not in seeds:
+                continue
+            for w in page["results"]:
+                oid = w["id"].rsplit("/", 1)[-1]
+                if oid in known:
+                    continue
+                by_id.setdefault(oid, w)
+                seeds_of.setdefault(oid, set()).add(page["query"])
+    out = []
+    for oid, w in by_id.items():
+        y = w.get("publication_year")
+        if any(not (y and y2) or abs(y - y2) <= 3 for y2 in titles.get(norm(w.get("display_name")), [])):
+            continue  # a probable version of a candidate: for scripts/dedupe.py, not a new work
+        out.append({**flatten(w, seeds_of[oid]), "intake": watch})
+    return out
+
+
+def merge(stamp, watches=()):
     by_id, seeds_of = {}, {}
     for path in sorted(ROOT.glob(f"raw/{stamp}-openalex-cites-*.jsonl.gz")):
         seed = path.name[len(f"{stamp}-openalex-cites-"):-len(".jsonl.gz")]
@@ -125,6 +167,8 @@ def merge(stamp):
                 by_id.setdefault(w["id"], w)
                 seeds_of.setdefault(w["id"], set()).add(seed)
     rows = [flatten(w, seeds_of[i]) for i, w in by_id.items()]
+    for watch in watches:
+        rows += take_in(watch, rows)
     rows.sort(key=lambda r: (r["year"] or 0, r["openalex"]))
     out = ROOT / "corpus"
     out.mkdir(exist_ok=True)
@@ -145,10 +189,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--merge-only", metavar="STAMP", help="merge an earlier run, e.g. 2026-11-07T1030")
     ap.add_argument("--seed", action="append", help="harvest only this seed key (repeatable)")
+    ap.add_argument("--take-in", action="append", default=[], metavar="WATCH",
+                    help="with --merge-only: add the new works of this observatory watch run (repeatable)")
     args = ap.parse_args(argv)
 
     if args.merge_only:
-        print(f"{merge(args.merge_only)} distinct works")
+        print(f"{merge(args.merge_only, args.take_in)} distinct works")
         return 0
 
     seeds = tomllib.loads((ROOT / "protocol" / "seeds.toml").read_text(encoding="utf-8"))["seed"]

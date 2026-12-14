@@ -1,0 +1,11 @@
+{
+ "macro_prefix": "hvplan",
+ "macros": {
+  "names": "305",
+  "names-counted": "290",
+  "name-work-rows": "399",
+  "facts": "20",
+  "checks": "136",
+  "date": "14 December 2026"
+ }
+}

@@ -18,6 +18,10 @@ Each work of stratum D gets a signal, a rule to be checked against that sample:
              which the search also finds as the phrase "SSN system"
     early    published before 2009, when the SSN Incubator Group started: an
              occurrence cannot be a use of SSN
+
+The corpus files keep every work found; the distinct works after duplicate resolution
+(scripts/dedupe.py, corpus/duplicate-of.csv, which reads these files: run this script again
+after dedupe.py) are counted apart.
 """
 import collections
 import csv
@@ -31,7 +35,7 @@ import unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from harvest_openalex import flatten  # noqa: E402
 from search_strings import COMPOUND  # noqa: E402
-from strata import ROOT, load_corpus, load_seeds, stratum  # noqa: E402
+from strata import ROOT, canonical, load_corpus, load_seeds, merged_stratum, stratum  # noqa: E402
 
 SSN_START = 2009
 SEMWEB = re.compile(r"\b(ontolog\w*|semantic\w*|rdf|owl|linked data|knowledge graph\w*|sparql)\b", re.I)
@@ -112,6 +116,13 @@ def main():
         return "strong" if COMPOUND.match(local) else "weak"
 
     sig = collections.Counter(signal(i) for i in d)
+    # the distinct works of stratum D (scripts/dedupe.py, which reads the corpus files this
+    # script writes: run this script again after it): a work linked to another record, or
+    # whose merged work cites a seed, is counted there
+    def own(i):
+        return f"openalex:{i.rsplit('/', 1)[-1]}"
+    d_works = [i for i in d if canonical(own(i)) == own(i) and merged_stratum(own(i), "D") == "D"]
+    sig_works = collections.Counter(signal(i) for i in d_works)
 
     def kind(i):
         k = kinds_of[i]
@@ -130,7 +141,10 @@ def main():
          f"- Not OpenAlex candidates but citing a seed according to Semantic Scholar: {len(s2_only)}",
          f"- **Stratum D (cites no seed in either source): {len(d)}**, by signal (rule in the "
          f"script, precision to measure): strong {sig['strong']}, weak {sig['weak']}, "
-         f"early {sig['early']}\n",
+         f"early {sig['early']}",
+         f"- Distinct works of stratum D after duplicate resolution (scripts/dedupe.py): {len(d_works)} "
+         f"(strong {sig_works['strong']}, weak {sig_works['weak']}, early {sig_works['early']}); "
+         f"{len(d) - len(d_works)} are another record of a work counted elsewhere\n",
          "## Stratum D by what was found\n",
          table([(k, v) for k, v in collections.Counter(kind(i) for i in d).most_common()],
                ["found by", "works"]) + "\n",
@@ -183,6 +197,7 @@ def main():
          "in_corpus": len(in_corpus), "in_corpus_by_stratum": {k: st[k] for k in sorted(all_st)},
          "corpus_by_stratum": {k: all_st[k] for k in sorted(all_st)}, "s2_only": len(s2_only),
          "stratum_d": len(d), "signal": {k: sig[k] for k in ("strong", "weak", "early")},
+         "stratum_d_works": len(d_works), "signal_works": {k: sig_works[k] for k in ("strong", "weak", "early")},
          "semweb_term": {k: {"with": cross[(k, True)], "without": cross[(k, False)]}
                          for k in ("strong", "weak", "early")}}
     (out / "stratum-d.json").write_text(json.dumps(F, indent=1) + "\n", encoding="utf-8")

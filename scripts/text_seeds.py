@@ -20,7 +20,8 @@ by text, in two ways:
    it finds that are not candidates yet are new candidates, whose full text is to be found.
 
 Writes results/text-seeds.md and .json: for each seed, the works held that cite it (by
-stratum), the works that use its namespace, and, after a search, the new candidates.
+stratum), the works that use its namespace, and, after a search, the new candidates. A work
+counts once, whatever the number of its texts held (scripts/dedupe.py).
 Standard library only.
 """
 import argparse
@@ -38,7 +39,7 @@ import urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_items import REFS  # noqa: E402
 from harvest_openalex import API, FIELDS, api_key, get  # noqa: E402
-from strata import ROOT, load_corpus, wrong_texts  # noqa: E402
+from strata import ROOT, canonical, load_corpus, merged_stratum, one_per_work, wrong_texts  # noqa: E402
 
 
 def text_seeds():
@@ -160,8 +161,20 @@ def main(argv=None):
             for m in rx.finditer(text):
                 where.add("references" if ref_start is not None and m.start() >= ref_start else "body")
             if where:
-                hits[key][item] = {"where": sorted(where), "stratum": items[item]["stratum"],
+                hits[key][item] = {"where": sorted(where), "stratum": merged_stratum(item, items[item]["stratum"]),
                                    "title": items[item]["title"], "doi": items[item].get("doi")}
+    # one work, one hit (scripts/dedupe.py): the texts of one work merged, under the text of the
+    # kept record (else the first), with the places of all of them
+    for key in list(hits):
+        h = hits[key]
+        chosen = one_per_work(h)
+        merged = {}
+        for c, i in chosen.items():
+            v = dict(h[i])
+            v["where"] = sorted({w for j in h if canonical(j) == c for w in h[j]["where"]})
+            merged[i] = v
+        hits[key] = merged
+    held_works = {canonical(i) for i in items}
     out = {"held_texts": held, "search_stamp": stamp, "seeds": {}}
     L = ["# Seeds found by text: works that cite the Extensions and the 2023 drafts", "",
          "Written by `scripts/text_seeds.py`; seeds of `[[text_seed]]` in `protocol/seeds.toml`.", "",
@@ -174,7 +187,7 @@ def main(argv=None):
         new = {}
         for oid, w in found.get(s["key"], {}).items():
             doi = (w.get("doi") or "").replace("https://doi.org/", "").lower() or None
-            if f"openalex:{oid}" in items or (doi and doi in by_doi):
+            if f"openalex:{oid}" in items or (doi and doi in by_doi) or canonical(f"openalex:{oid}") in held_works:
                 continue
             new[oid] = {"title": w.get("display_name"), "year": w.get("publication_year"), "doi": doi,
                         "in_corpus": oid in corpus, "in_stratum_d": oid in dcands}

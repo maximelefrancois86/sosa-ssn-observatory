@@ -1,0 +1,1168 @@
+{
+ "generated_by": "slr/scripts/vocabulary_quality.py",
+ "date": "2026-11-18",
+ "macro_prefix": "vq",
+ "macros": {
+  "foops-score-before": "0.85",
+  "foops-checks-passed-before": "12",
+  "foops-checks-before": "15",
+  "foops-failed-before": "OM2, OM3, OM5\\_2",
+  "foops-uri-score-before": "0.59",
+  "foops-uri-checks-passed-before": "14",
+  "foops-uri-checks-before": "24",
+  "foops-uri-failed-before": "URI1, DOC1, OM2, OM3, OM5\\_2, FIND2, FIND3, FIND\\_3\\_BIS, VER2, URI2",
+  "date-before": "15 November 2026",
+  "oops-critical-before": "0",
+  "oops-important-before": "3",
+  "oops-minor-before": "1",
+  "foops-score-after": "0.94",
+  "foops-checks-passed-after": "13",
+  "foops-checks-after": "15",
+  "foops-failed-after": "OM3, OM5\\_2",
+  "date-after": "15 November 2026",
+  "oops-critical-after": "0",
+  "oops-important-after": "0",
+  "oops-minor-after": "2",
+  "foops-score-deployed": "0.94",
+  "foops-checks-passed-deployed": "13",
+  "foops-checks-deployed": "15",
+  "foops-failed-deployed": "OM3, OM5\\_2",
+  "foops-uri-score-deployed": "0.80",
+  "foops-uri-checks-passed-deployed": "18",
+  "foops-uri-checks-deployed": "24",
+  "foops-uri-failed-deployed": "OM3, OM5\\_2, FIND2, FIND3, FIND\\_3\\_BIS, URI2",
+  "date-deployed": "18 November 2026",
+  "oops-critical-deployed": "0",
+  "oops-important-deployed": "0",
+  "oops-minor-deployed": "2"
+ },
+ "runs": {
+  "before": {
+   "stamp": "2026-11-15T1543",
+   "foops_file": {
+    "file": "2026-11-15T1543-foops-before-file.json",
+    "score": 0.85,
+    "checks": [
+     {
+      "id": "PURL1",
+      "title": "Ontology has a persistent URL",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/sosa-ssn-observatory/vocab )"
+     },
+     {
+      "id": "RDF1",
+      "title": "Ontology is available in RDF (TTL, N3, RDF/XML or JSON-LD)",
+      "principle": "I1",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in RDF"
+     },
+     {
+      "id": "OM1",
+      "title": "Ontology minimum metadata is declared",
+      "principle": "F2",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 6,
+      "run": 6,
+      "explanation": "All the minimum metadata were found!"
+     },
+     {
+      "id": "OM2",
+      "title": "Ontology declares recommended metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 3,
+      "run": 4,
+      "explanation": "The following metadata was not found: citation. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM3",
+      "title": "Ontology declares detailed metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 0,
+      "run": 6,
+      "explanation": "The following metadata was not found: doi, publisher, logo, status, source, issued. Warning: The following OPTIONAL detailed metadata could not be found: previous version, backwards compatibility. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM4_1",
+      "title": "Ontology has a license available",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "A license was found https://creativecommons.org/licenses/by/4.0/"
+     },
+     {
+      "id": "OM4_2",
+      "title": "Ontology license is resolvable",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "License could be resolved"
+     },
+     {
+      "id": "OM5_1",
+      "title": "Ontology declares basic provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "All basic provenance metadata found!. Warning: The following OPTIONAL provenance metadata could not be found: contributor, previous version. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM5_2",
+      "title": "Ontology declares detailed provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 0,
+      "run": 2,
+      "explanation": "The following provenance information was not found: issued, publisher"
+     },
+     {
+      "id": "FIND1",
+      "title": "Ontology prefix is declared",
+      "principle": "F3",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Prefix declaration found in the ontology: slr"
+     },
+     {
+      "id": "VOC1",
+      "title": "Ontology reuses existing vocabularies for metadata annotations",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology reuses existing vocabularies for declaring metadata."
+     },
+     {
+      "id": "VOC2",
+      "title": "Ontology imports or reuses well established vocabularies",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology reuses/extends existing vocabularies."
+     },
+     {
+      "id": "VOC3",
+      "title": "Ontology documentation: all terms have labels",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 20,
+      "run": 20,
+      "explanation": "Labels found for all ontology terms (20 terms found)"
+     },
+     {
+      "id": "VOC4",
+      "title": "Ontology documentation: all terms have definitions",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 20,
+      "run": 20,
+      "explanation": "Descriptions found for all ontology terms (20 terms found)"
+     },
+     {
+      "id": "VER1",
+      "title": "A version IRI is declared in the ontology metadata",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Version IRI defined, IRI is different from ontology URI. Version info found (1.0)."
+     }
+    ],
+    "passed": 12,
+    "n": 15
+   },
+   "foops_uri": {
+    "file": "2026-11-15T1543-foops-before-uri.json",
+    "score": 0.59375,
+    "checks": [
+     {
+      "id": "PURL1",
+      "title": "Ontology has a persistent URL",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/sosa-ssn-observatory/vocab )"
+     },
+     {
+      "id": "URI1",
+      "title": "Ontology URI is resolvable",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology URL is not resolvable"
+     },
+     {
+      "id": "CN1",
+      "title": "Ontology has content negotiation for RDF in RDF/XML, TTL, NTriples or JSON-LD serializations",
+      "principle": "A1",
+      "category": "Accessible",
+      "status": "ok",
+      "passed": 1,
+      "run": 2,
+      "explanation": "Ontology available in: RDF"
+     },
+     {
+      "id": "DOC1",
+      "title": "Ontology has HTML documentation",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology not available in HTML"
+     },
+     {
+      "id": "RDF1",
+      "title": "Ontology is available in RDF (TTL, N3, RDF/XML or JSON-LD)",
+      "principle": "I1",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in RDF"
+     },
+     {
+      "id": "OM1",
+      "title": "Ontology minimum metadata is declared",
+      "principle": "F2",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 6,
+      "run": 6,
+      "explanation": "All the minimum metadata were found!"
+     },
+     {
+      "id": "OM2",
+      "title": "Ontology declares recommended metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 3,
+      "run": 4,
+      "explanation": "The following metadata was not found: citation. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM3",
+      "title": "Ontology declares detailed metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 0,
+      "run": 6,
+      "explanation": "The following metadata was not found: doi, publisher, logo, status, source, issued. Warning: The following OPTIONAL detailed metadata could not be found: previous version, backwards compatibility. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM4_1",
+      "title": "Ontology has a license available",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "A license was found https://creativecommons.org/licenses/by/4.0/"
+     },
+     {
+      "id": "OM4_2",
+      "title": "Ontology license is resolvable",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "License could be resolved"
+     },
+     {
+      "id": "OM5_1",
+      "title": "Ontology declares basic provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "All basic provenance metadata found!. Warning: The following OPTIONAL provenance metadata could not be found: contributor, previous version. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM5_2",
+      "title": "Ontology declares detailed provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 0,
+      "run": 2,
+      "explanation": "The following provenance information was not found: issued, publisher"
+     },
+     {
+      "id": "FIND1",
+      "title": "Ontology prefix is declared",
+      "principle": "F3",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Prefix declaration found in the ontology: slr"
+     },
+     {
+      "id": "FIND2",
+      "title": "Ontology prefix is found in prefix.cc or LOV",
+      "principle": "F4",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 2,
+      "explanation": "Error when retrieving prefix"
+     },
+     {
+      "id": "FIND3",
+      "title": "Ontology found in community registry",
+      "principle": "F4",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology not found in a public registry"
+     },
+     {
+      "id": "FIND_3_BIS",
+      "title": "Ontology metadata are accessible, even when the ontology is not",
+      "principle": "A2",
+      "category": "Accessible",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology not found in a public registry"
+     },
+     {
+      "id": "HTTP1",
+      "title": "Ontology uses an open protocol",
+      "principle": "A1.1",
+      "category": "Accessible",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology uses an open protocol"
+     },
+     {
+      "id": "VOC1",
+      "title": "Ontology reuses existing vocabularies for metadata annotations",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology reuses existing vocabularies for declaring metadata."
+     },
+     {
+      "id": "VOC2",
+      "title": "Ontology imports or reuses well established vocabularies",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology reuses/extends existing vocabularies."
+     },
+     {
+      "id": "VOC3",
+      "title": "Ontology documentation: all terms have labels",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 20,
+      "run": 20,
+      "explanation": "Labels found for all ontology terms (20 terms found)"
+     },
+     {
+      "id": "VOC4",
+      "title": "Ontology documentation: all terms have definitions",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 20,
+      "run": 20,
+      "explanation": "Descriptions found for all ontology terms (20 terms found)"
+     },
+     {
+      "id": "VER1",
+      "title": "A version IRI is declared in the ontology metadata",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Version IRI defined, IRI is different from ontology URI. Version info found (1.0)."
+     },
+     {
+      "id": "VER2",
+      "title": "Ontology version IRI resolves",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Version IRI could not be resolved"
+     },
+     {
+      "id": "URI2",
+      "title": "Consistent ontology IDs are employed",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology URI is different from ontology ID. Your ontologyURI (e.g., its w3id) should be the same as the one used within the ontology itself. Ontology URI: https://w3id.org/sosa-ssn-observatory/vocab. Provided URI: https://ci.mines-stetienne.fr/sosa-ssn-observatory/vocab"
+     }
+    ],
+    "passed": 14,
+    "n": 24
+   },
+   "oops": {
+    "file": "2026-11-15T1543-oops-before.xml",
+    "pitfalls": [
+     {
+      "code": "P10",
+      "name": "Missing disjointness",
+      "importance": "Important",
+      "affected": []
+     },
+     {
+      "code": "P11",
+      "name": "Missing domain or range in properties",
+      "importance": "Important",
+      "affected": [
+       "https://w3id.org/sosa-ssn-observatory/vocab#artefactKind",
+       "https://w3id.org/sosa-ssn-observatory/vocab#publishes",
+       "https://w3id.org/sosa-ssn-observatory/vocab#usesTerm"
+      ]
+     },
+     {
+      "code": "P13",
+      "name": "Inverse relationships not explicitly declared",
+      "importance": "Minor",
+      "affected": [
+       "https://w3id.org/sosa-ssn-observatory/vocab#about",
+       "https://w3id.org/sosa-ssn-observatory/vocab#engagement",
+       "https://w3id.org/sosa-ssn-observatory/vocab#evidence",
+       "https://w3id.org/sosa-ssn-observatory/vocab#publishes",
+       "https://w3id.org/sosa-ssn-observatory/vocab#question",
+       "https://w3id.org/sosa-ssn-observatory/vocab#usesTerm"
+      ]
+     },
+     {
+      "code": "P34",
+      "name": "Untyped class",
+      "importance": "Important",
+      "affected": [
+       "http://purl.org/spar/cito/Citation",
+       "http://purl.org/spar/fabio/Expression",
+       "http://www.w3.org/ns/oa#TextQuoteSelector"
+      ]
+     }
+    ],
+    "by_importance": {
+     "Critical": 0,
+     "Important": 3,
+     "Minor": 1
+    }
+   }
+  },
+  "after": {
+   "stamp": "2026-11-15T1607",
+   "foops_file": {
+    "file": "2026-11-15T1607-foops-after-file.json",
+    "score": 0.9444444,
+    "checks": [
+     {
+      "id": "PURL1",
+      "title": "Ontology has a persistent URL",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/sosa-ssn-observatory/vocab )"
+     },
+     {
+      "id": "RDF1",
+      "title": "Ontology is available in RDF (TTL, N3, RDF/XML or JSON-LD)",
+      "principle": "I1",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in RDF"
+     },
+     {
+      "id": "OM1",
+      "title": "Ontology minimum metadata is declared",
+      "principle": "F2",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 6,
+      "run": 6,
+      "explanation": "All the minimum metadata were found!"
+     },
+     {
+      "id": "OM2",
+      "title": "Ontology declares recommended metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 4,
+      "run": 4,
+      "explanation": "All recommended metadata found!. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM3",
+      "title": "Ontology declares detailed metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 4,
+      "run": 6,
+      "explanation": "The following metadata was not found: publisher, logo. Warning: The following OPTIONAL detailed metadata could not be found: backwards compatibility. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM4_1",
+      "title": "Ontology has a license available",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "A license was found https://creativecommons.org/licenses/by/4.0/"
+     },
+     {
+      "id": "OM4_2",
+      "title": "Ontology license is resolvable",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "License could be resolved"
+     },
+     {
+      "id": "OM5_1",
+      "title": "Ontology declares basic provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "All basic provenance metadata found!. Warning: The following OPTIONAL provenance metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM5_2",
+      "title": "Ontology declares detailed provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 1,
+      "run": 2,
+      "explanation": "The following provenance information was not found: publisher"
+     },
+     {
+      "id": "FIND1",
+      "title": "Ontology prefix is declared",
+      "principle": "F3",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Prefix declaration found in the ontology: slr"
+     },
+     {
+      "id": "VOC1",
+      "title": "Ontology reuses existing vocabularies for metadata annotations",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology reuses existing vocabularies for declaring metadata."
+     },
+     {
+      "id": "VOC2",
+      "title": "Ontology imports or reuses well established vocabularies",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology reuses/extends existing vocabularies."
+     },
+     {
+      "id": "VOC3",
+      "title": "Ontology documentation: all terms have labels",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 22,
+      "run": 22,
+      "explanation": "Labels found for all ontology terms (22 terms found)"
+     },
+     {
+      "id": "VOC4",
+      "title": "Ontology documentation: all terms have definitions",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 22,
+      "run": 22,
+      "explanation": "Descriptions found for all ontology terms (22 terms found)"
+     },
+     {
+      "id": "VER1",
+      "title": "A version IRI is declared in the ontology metadata",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Version IRI defined, IRI is different from ontology URI. Version info found (1.1)."
+     }
+    ],
+    "passed": 13,
+    "n": 15
+   },
+   "foops_uri": null,
+   "oops": {
+    "file": "2026-11-15T1607-oops-after.xml",
+    "pitfalls": [
+     {
+      "code": "P04",
+      "name": "Creating unconnected ontology elements",
+      "importance": "Minor",
+      "affected": [
+       "http://xmlns.com/foaf/0.1/Organization",
+       "http://xmlns.com/foaf/0.1/Person"
+      ]
+     },
+     {
+      "code": "P13",
+      "name": "Inverse relationships not explicitly declared",
+      "importance": "Minor",
+      "affected": [
+       "https://w3id.org/sosa-ssn-observatory/vocab#about",
+       "https://w3id.org/sosa-ssn-observatory/vocab#artefactKind",
+       "https://w3id.org/sosa-ssn-observatory/vocab#basis",
+       "https://w3id.org/sosa-ssn-observatory/vocab#code",
+       "https://w3id.org/sosa-ssn-observatory/vocab#codeList",
+       "https://w3id.org/sosa-ssn-observatory/vocab#duplicateRule",
+       "https://w3id.org/sosa-ssn-observatory/vocab#engagement",
+       "https://w3id.org/sosa-ssn-observatory/vocab#evidence",
+       "https://w3id.org/sosa-ssn-observatory/vocab#nameClass",
+       "https://w3id.org/sosa-ssn-observatory/vocab#publishes",
+       "https://w3id.org/sosa-ssn-observatory/vocab#question",
+       "https://w3id.org/sosa-ssn-observatory/vocab#seedRole",
+       "https://w3id.org/sosa-ssn-observatory/vocab#simpleResultForm",
+       "https://w3id.org/sosa-ssn-observatory/vocab#stratum",
+       "https://w3id.org/sosa-ssn-observatory/vocab#usesTerm"
+      ]
+     }
+    ],
+    "by_importance": {
+     "Critical": 0,
+     "Important": 0,
+     "Minor": 2
+    }
+   }
+  },
+  "deployed": {
+   "stamp": "2026-11-18T2154",
+   "foops_file": {
+    "file": "2026-11-18T2154-foops-deployed-file.json",
+    "score": 0.9444444,
+    "checks": [
+     {
+      "id": "PURL1",
+      "title": "Ontology has a persistent URL",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/sosa-ssn-observatory/vocab )"
+     },
+     {
+      "id": "RDF1",
+      "title": "Ontology is available in RDF (TTL, N3, RDF/XML or JSON-LD)",
+      "principle": "I1",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in RDF"
+     },
+     {
+      "id": "OM1",
+      "title": "Ontology minimum metadata is declared",
+      "principle": "F2",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 6,
+      "run": 6,
+      "explanation": "All the minimum metadata were found!"
+     },
+     {
+      "id": "OM2",
+      "title": "Ontology declares recommended metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 4,
+      "run": 4,
+      "explanation": "All recommended metadata found!. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM3",
+      "title": "Ontology declares detailed metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 4,
+      "run": 6,
+      "explanation": "The following metadata was not found: publisher, logo. Warning: The following OPTIONAL detailed metadata could not be found: backwards compatibility. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM4_1",
+      "title": "Ontology has a license available",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "A license was found https://creativecommons.org/licenses/by/4.0/"
+     },
+     {
+      "id": "OM4_2",
+      "title": "Ontology license is resolvable",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "License could be resolved"
+     },
+     {
+      "id": "OM5_1",
+      "title": "Ontology declares basic provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "All basic provenance metadata found!. Warning: The following OPTIONAL provenance metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM5_2",
+      "title": "Ontology declares detailed provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 1,
+      "run": 2,
+      "explanation": "The following provenance information was not found: publisher"
+     },
+     {
+      "id": "FIND1",
+      "title": "Ontology prefix is declared",
+      "principle": "F3",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Prefix declaration found in the ontology: slr"
+     },
+     {
+      "id": "VOC1",
+      "title": "Ontology reuses existing vocabularies for metadata annotations",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology reuses existing vocabularies for declaring metadata."
+     },
+     {
+      "id": "VOC2",
+      "title": "Ontology imports or reuses well established vocabularies",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology reuses/extends existing vocabularies."
+     },
+     {
+      "id": "VOC3",
+      "title": "Ontology documentation: all terms have labels",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 25,
+      "run": 25,
+      "explanation": "Labels found for all ontology terms (25 terms found)"
+     },
+     {
+      "id": "VOC4",
+      "title": "Ontology documentation: all terms have definitions",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 25,
+      "run": 25,
+      "explanation": "Descriptions found for all ontology terms (25 terms found)"
+     },
+     {
+      "id": "VER1",
+      "title": "A version IRI is declared in the ontology metadata",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Version IRI defined, IRI is different from ontology URI. Version info found (1.1)."
+     }
+    ],
+    "passed": 13,
+    "n": 15
+   },
+   "foops_uri": {
+    "file": "2026-11-18T2154-foops-deployed-uri.json",
+    "score": 0.7986111,
+    "checks": [
+     {
+      "id": "PURL1",
+      "title": "Ontology has a persistent URL",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/sosa-ssn-observatory/vocab )"
+     },
+     {
+      "id": "URI1",
+      "title": "Ontology URI is resolvable",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology URL is resolvable in application/rdf+xml"
+     },
+     {
+      "id": "CN1",
+      "title": "Ontology has content negotiation for RDF in RDF/XML, TTL, NTriples or JSON-LD serializations",
+      "principle": "A1",
+      "category": "Accessible",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Ontology available in: HTML, RDF"
+     },
+     {
+      "id": "DOC1",
+      "title": "Ontology has HTML documentation",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in HTML"
+     },
+     {
+      "id": "RDF1",
+      "title": "Ontology is available in RDF (TTL, N3, RDF/XML or JSON-LD)",
+      "principle": "I1",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology available in RDF"
+     },
+     {
+      "id": "OM1",
+      "title": "Ontology minimum metadata is declared",
+      "principle": "F2",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 6,
+      "run": 6,
+      "explanation": "All the minimum metadata were found!"
+     },
+     {
+      "id": "OM2",
+      "title": "Ontology declares recommended metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 4,
+      "run": 4,
+      "explanation": "All recommended metadata found!. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM3",
+      "title": "Ontology declares detailed metadata",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 4,
+      "run": 6,
+      "explanation": "The following metadata was not found: publisher, logo. Warning: The following OPTIONAL detailed metadata could not be found: backwards compatibility. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM4_1",
+      "title": "Ontology has a license available",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "A license was found https://creativecommons.org/licenses/by/4.0/"
+     },
+     {
+      "id": "OM4_2",
+      "title": "Ontology license is resolvable",
+      "principle": "R1.1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "License could be resolved"
+     },
+     {
+      "id": "OM5_1",
+      "title": "Ontology declares basic provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "All basic provenance metadata found!. Warning: The following OPTIONAL provenance metadata could not be found: contributor. Please consider adding them if appropriate."
+     },
+     {
+      "id": "OM5_2",
+      "title": "Ontology declares detailed provenance metadata",
+      "principle": "R1.2",
+      "category": "Reusable",
+      "status": "error",
+      "passed": 1,
+      "run": 2,
+      "explanation": "The following provenance information was not found: publisher"
+     },
+     {
+      "id": "FIND1",
+      "title": "Ontology prefix is declared",
+      "principle": "F3",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Prefix declaration found in the ontology: slr"
+     },
+     {
+      "id": "FIND2",
+      "title": "Ontology prefix is found in prefix.cc or LOV",
+      "principle": "F4",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 2,
+      "explanation": "Error when retrieving prefix"
+     },
+     {
+      "id": "FIND3",
+      "title": "Ontology found in community registry",
+      "principle": "F4",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology not found in a public registry"
+     },
+     {
+      "id": "FIND_3_BIS",
+      "title": "Ontology metadata are accessible, even when the ontology is not",
+      "principle": "A2",
+      "category": "Accessible",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology not found in a public registry"
+     },
+     {
+      "id": "HTTP1",
+      "title": "Ontology uses an open protocol",
+      "principle": "A1.1",
+      "category": "Accessible",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology uses an open protocol"
+     },
+     {
+      "id": "VOC1",
+      "title": "Ontology reuses existing vocabularies for metadata annotations",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Ontology reuses existing vocabularies for declaring metadata."
+     },
+     {
+      "id": "VOC2",
+      "title": "Ontology imports or reuses well established vocabularies",
+      "principle": "I2",
+      "category": "Interoperable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "The ontology reuses/extends existing vocabularies."
+     },
+     {
+      "id": "VOC3",
+      "title": "Ontology documentation: all terms have labels",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 25,
+      "run": 25,
+      "explanation": "Labels found for all ontology terms (25 terms found)"
+     },
+     {
+      "id": "VOC4",
+      "title": "Ontology documentation: all terms have definitions",
+      "principle": "R1",
+      "category": "Reusable",
+      "status": "ok",
+      "passed": 25,
+      "run": 25,
+      "explanation": "Descriptions found for all ontology terms (25 terms found)"
+     },
+     {
+      "id": "VER1",
+      "title": "A version IRI is declared in the ontology metadata",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 2,
+      "run": 2,
+      "explanation": "Version IRI defined, IRI is different from ontology URI. Version info found (1.1)."
+     },
+     {
+      "id": "VER2",
+      "title": "Ontology version IRI resolves",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "ok",
+      "passed": 1,
+      "run": 1,
+      "explanation": "Version IRI resolves"
+     },
+     {
+      "id": "URI2",
+      "title": "Consistent ontology IDs are employed",
+      "principle": "F1",
+      "category": "Findable",
+      "status": "error",
+      "passed": 0,
+      "run": 1,
+      "explanation": "Ontology URI is different from ontology ID. Your ontologyURI (e.g., its w3id) should be the same as the one used within the ontology itself. Ontology URI: https://w3id.org/sosa-ssn-observatory/vocab. Provided URI: https://ci.mines-stetienne.fr/sosa-ssn-observatory/vocab"
+     }
+    ],
+    "passed": 18,
+    "n": 24
+   },
+   "oops": {
+    "file": "2026-11-18T2154-oops-deployed.xml",
+    "pitfalls": [
+     {
+      "code": "P04",
+      "name": "Creating unconnected ontology elements",
+      "importance": "Minor",
+      "affected": [
+       "http://www.w3.org/ns/oa#SpecificResource",
+       "http://xmlns.com/foaf/0.1/Organization",
+       "http://xmlns.com/foaf/0.1/Person"
+      ]
+     },
+     {
+      "code": "P13",
+      "name": "Inverse relationships not explicitly declared",
+      "importance": "Minor",
+      "affected": [
+       "https://w3id.org/sosa-ssn-observatory/vocab#about",
+       "https://w3id.org/sosa-ssn-observatory/vocab#artefactKind",
+       "https://w3id.org/sosa-ssn-observatory/vocab#basis",
+       "https://w3id.org/sosa-ssn-observatory/vocab#code",
+       "https://w3id.org/sosa-ssn-observatory/vocab#codeList",
+       "https://w3id.org/sosa-ssn-observatory/vocab#duplicateRule",
+       "https://w3id.org/sosa-ssn-observatory/vocab#engagement",
+       "https://w3id.org/sosa-ssn-observatory/vocab#evidence",
+       "https://w3id.org/sosa-ssn-observatory/vocab#nameClass",
+       "https://w3id.org/sosa-ssn-observatory/vocab#publishes",
+       "https://w3id.org/sosa-ssn-observatory/vocab#question",
+       "https://w3id.org/sosa-ssn-observatory/vocab#seedRole",
+       "https://w3id.org/sosa-ssn-observatory/vocab#simpleResultForm",
+       "https://w3id.org/sosa-ssn-observatory/vocab#stratum",
+       "https://w3id.org/sosa-ssn-observatory/vocab#usesTerm"
+      ]
+     }
+    ],
+    "by_importance": {
+     "Critical": 0,
+     "Important": 0,
+     "Minor": 2
+    }
+   }
+  }
+ },
+ "not_fixed": {
+  "URI1": "the ontology IRI, https://w3id.org/sosa-ssn-observatory/vocab, does not resolve until the w3id pull request (perma-id/w3id.org#7186) is merged; the server already answers it at the address it will redirect to",
+  "URI2": "submitted by its address on the site, whereas its IRI is the w3id one: passes once w3id redirects",
+  "VER2": "the version IRI .../vocab/1.1 resolves through w3id only (the site redirects it to /vocab)",
+  "DOC1": "the HTML documentation exists (vocab.html, by content negotiation on /vocab); FOOPS! asks the w3id IRI for it, which does not resolve yet",
+  "CN1": "content negotiation is served by the site (Turtle, RDF/XML, JSON-LD, N-Triples, HTML); FOOPS! tries the w3id IRI, which does not resolve yet",
+  "FIND2": "the prefix slr is not registered in prefix.cc or LOV: registering it is a public action, for Maxime to decide",
+  "FIND3": "the vocabulary is in no public registry (LOV…): a public action, for Maxime to decide",
+  "FIND_3_BIS": "as FIND3: metadata in a registry need the vocabulary registered",
+  "OM3": "publisher and logo: the vocabulary has no logo, and who publishes it (an institution?) is Maxime's to decide; the DOI given is that of the observatory's Zenodo record, which holds the code that defines the vocabulary",
+  "OM5_2": "publisher: as OM3",
+  "P04": "foaf:Person and foaf:Organization are declared (P34) for the creators and their organisations, and no term of the vocabulary refers to them: minor",
+  "P08": "the classes of other vocabularies are declared with a label and a comment; OOPS! may still want annotations the vocabulary cannot give them (they are not its terms): minor",
+  "P13": "no inverse properties, by choice: the graph does not materialise inverses, and declaring inverses no triple uses would make the documentation promise links the data lack; SPARQL reads each property both ways: minor"
+ }
+}

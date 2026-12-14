@@ -2,12 +2,12 @@
  "by_stratum": {
   "engagement": {
    "A": {
-    "E0": 66,
-    "E1": 16
+    "E0": 78,
+    "E1": 17
    },
    "B": {
-    "E0": 61,
-    "E1": 27
+    "E0": 70,
+    "E1": 26
    },
    "C": {
     "E0": 29,
@@ -19,30 +19,30 @@
   },
   "version_used": {
    "A": {
-    "mixed": 1,
-    "sosa-ssn-2017": 213,
-    "ssn-2023": 28,
+    "mixed": 3,
+    "sosa-ssn-2017": 235,
+    "ssn-2023": 34,
     "ssn-xg": 3,
-    "unknown": 440
+    "unknown": 516
    },
    "B": {
-    "sosa-ssn-2017": 29,
+    "sosa-ssn-2017": 36,
     "ssn-2023": 1,
     "ssn-xg": 7,
-    "unknown": 376
+    "unknown": 423
    },
    "C": {
     "ssn-xg": 2,
     "unknown": 117
    },
    "D": {
-    "sosa-ssn-2017": 63,
+    "sosa-ssn-2017": 62,
     "ssn-2023": 2,
     "ssn-xg": 9,
-    "unknown": 39
+    "unknown": 37
    }
   }
  },
- "items": 1494,
+ "items": 1672,
  "version": "recommend_script.py 2"
 }

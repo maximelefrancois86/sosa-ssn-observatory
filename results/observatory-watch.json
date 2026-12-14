@@ -1,14 +1,48 @@
 {
- "stamp": "2026-11-14T1254",
+ "stamp": "2026-12-01T0900",
  "known": 2919,
- "new": 40,
+ "new": 481,
+ "probable_versions": 15,
  "works": {
+  "W7124985587": {
+   "title": "OntoSage: Intelligent Human-Building Smartbot for Semantic Smart Building Question Answering",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s11280-026-01403-0",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
   "W7127166593": {
    "title": "Sem4EDA: A Knowledge-Graph and Rule-Based Framework for Automated Fault Detection and Energy Optimization in EDA-IoT Systems",
    "year": 2026,
    "doi": "https://doi.org/10.3390/computers15020103",
    "found_by": [
     "compton-2012"
+   ]
+  },
+  "W7127338900": {
+   "title": "DomusFM: A Foundation Model for Event-Based Behavioral Monitoring in Smart-Homes",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2602.01910",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7131395627": {
+   "title": "A Context-Aware Knowledge Graph Platform for Stream Processing in Industrial IoT",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2602.19990",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W7131654869": {
+   "title": "IoT-enabled interoperability for energy-mobility integration: A systematic review of protocols, platforms, and standards",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.apenergy.2026.127611",
+   "found_by": [
+    "haller-2019"
    ]
   },
   "W7134263043": {
@@ -27,12 +61,44 @@
     "w3c-ssn-2023"
    ]
   },
+  "W7134927623": {
+   "title": "A Metadata-Driven Architecture for Federated Data Asset Management and Visualization in Energy Monitoring Networks",
+   "year": 2026,
+   "doi": "https://doi.org/10.13052/jwe1540-9589.2522",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7138943740": {
+   "title": "OMEGA: An Ontology-Driven Tool for Explaining Multi-Agent Path Finding",
+   "year": 2026,
+   "doi": "https://doi.org/10.1609/aaai.v40i48.42367",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7140131847": {
+   "title": "Resilience Analysis of Electricity Networks to Compound Hazards Using GIS and Semantic Tools",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/tia.2026.3676970",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
   "W7148326618": {
    "title": "The AgriTrust Framework: Federated Semantic Governance for Trusted and Interoperable Agricultural Data Sharing",
    "year": 2026,
    "doi": "https://doi.org/10.3390/automation7020057",
    "found_by": [
     "w3c-ssn-2023"
+   ]
+  },
+  "W7151563430": {
+   "title": "Designing Ai-Ready Enterprise Platforms Under Regulatory And Governance Constraints",
+   "year": 2026,
+   "doi": "https://doi.org/10.63278/jicrcr.vi.3746",
+   "found_by": [
+    "haller-2019"
    ]
   },
   "W7153120683": {
@@ -43,12 +109,183 @@
     "w3c-ssn-2023"
    ]
   },
+  "W7154622804": {
+   "title": "A Pythonic Functional Approach for Semantic Data Harmonisation in the ILIAD Project",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2604.13042",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7158729080": {
+   "title": "Towards cognitive interoperability : cognitive digital twin and cognitive architecture for Human-CPS collaboration",
+   "year": 2026,
+   "doi": "https://doi.org/10.70675/0529d300z0057z4062z832cz9fb81f1174eb",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7159857335": {
+   "title": "Semantic Core for Sensor Telemetry Ingestion for Digital Twins",
+   "year": 2026,
+   "doi": "https://doi.org/10.3390/smartcities9050077",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7160184733": {
+   "title": "HOME-KGQA: A Benchmark Dataset for Multimodal Knowledge Graph Question Answering on Household Daily Activities",
+   "year": 2026,
+   "doi": "https://doi.org/10.63317/25xhew5rnydb",
+   "found_by": [
+    "janowicz-2019",
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7160430310": {
+   "title": "Monitoring Spatiotemporal Evolution of Dynamic Fields via Sensor Network Datastream: A Decentralized Event-Driven Approach",
+   "year": 2026,
+   "doi": "https://doi.org/10.3390/ijgi15050194",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7161405084": {
+   "title": "Semantic Digital Thread framework for explainable lifecycle carbon management: An ontology-driven and auditable automation backbone",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.autcon.2026.107026",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7161699490": {
+   "title": "Management of the Intelligent Building Using Model Predictive Control for a Green and Sustainable Urban",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-031-99001-4_15",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7161718567": {
+   "title": "Scalable Uncertainty Reasoning in Knowledge Graphs",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2605.16568",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7161737444": {
+   "title": "maPO: An Ontology for Multi-Agent Path Finding and Its Usage for Explaining Planner Behaviour",
+   "year": 2026,
+   "doi": "https://doi.org/10.1609/aaaiss.v8i1.42580",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7163564767": {
+   "title": "Building Smarter IoT Systems: A Neuro-Symbolic Approach for Data Federation and Real-Time Processing",
+   "year": 2026,
+   "doi": "https://doi.org/10.2139/ssrn.6879765",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7164045655": {
+   "title": "The Internet of Things as a semantic infrastructure – integration of sensor data with distributed knowledge systems in Edge – cloud environments",
+   "year": 2026,
+   "doi": "https://doi.org/10.24425/ijet.2026.157939",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2018-ssrn"
+   ]
+  },
+  "W7164558769": {
+   "title": "AI-Integrated Digital Twin Framework for Quality and Performance Management in Sustainable Buildings",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/icetsis68266.2026.11549378",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7164620721": {
+   "title": "Museum Monitoring: an environmental monitoring dataspace using The Things Network, Solid, and LDES",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7164997141": {
+   "title": "SemOwn: Context-Aware Ownership Inference for IoT Data Streams via Knowledge Graph Reasoning and Shapley Attribution",
+   "year": 2026,
+   "doi": "https://doi.org/10.22214/ijraset.2026.83632",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7165632155": {
+   "title": "Enabling Cloud-Level Accuracy in Edge AI through IoT Data Preprocessing",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2606.22496",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7168173944": {
+   "title": "Architecture of Semantic Multiprotocol Translator",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/blackseacom69760.2026.11598175",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
   "W7170151005": {
    "title": "Software requirements for semantic-based antifragile urban mobility decision-support systems under disruption",
    "year": 2026,
    "doi": "https://doi.org/10.1016/j.pdisas.2026.100657",
    "found_by": [
     "haller-2019"
+   ]
+  },
+  "W7171357278": {
+   "title": "Closed-loop semantic digital twin for real-time thermal comfort management during heatwaves",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.enbuild.2026.117996",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7171990950": {
+   "title": "Towards Automated Generation of Diagnostic Bayesian Networks for HVAC Systems Using Large Language Models: A Feasibility Study",
+   "year": 2026,
+   "doi": "https://doi.org/10.2139/ssrn.7211771",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7172441864": {
+   "title": "Enactive AI: A Decision-Centric World-Model Architecture for Enterprises",
+   "year": 2026,
+   "doi": "https://doi.org/10.2139/ssrn.7158238",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7172486464": {
+   "title": "Enactive Artificial Intelligence: A Decision-Centric Architecture for Complex Systems",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2608.03413",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7172487015": {
+   "title": "PULSE: An Executable Contract Language for Spatiotemporal Knowledge Graph Engineering",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2608.02630",
+   "found_by": [
+    "w3c-rec-2017-hal"
    ]
   },
   "W7172511560": {
@@ -64,7 +301,99 @@
    "year": 2026,
    "doi": "https://doi.org/10.1016/j.ecoinf.2026.103983",
    "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7202128020": {
+   "title": "A Transferable Autologistic Model for Predicting Rare Failures in Heterogeneous Equipment",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2608.06695",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7202189492": {
+   "title": "RAG-Based Auto-Configuration for Industrial Fieldbus Devices",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2608.08618",
+   "found_by": [
     "janowicz-2019"
+   ]
+  },
+  "W7203703313": {
+   "title": "Integrating ontology, rule-based reasoning, and IFC parametric components for railway infrastructure design",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.rineng.2026.114139",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7203843222": {
+   "title": "Interworlds: studying metaphor using neurosymbolic AI",
+   "year": 2026,
+   "doi": "https://doi.org/10.48676/unibo/amsdottorato/12920",
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W7204171705": {
+   "title": "A too sweet environment? An analysis of the energy and sugar content of beverages in urban schools setting in Surabaya",
+   "year": 2026,
+   "doi": "https://doi.org/10.21927/ijnd.2026.14(4).314-323",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2018-ssrn"
+   ]
+  },
+  "W7204531055": {
+   "title": "STREAM: An Objective-Driven and Uncertainty-Aware Framework for Industrial Energy Data Acquisition",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-032-41867-8_11",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7204908133": {
+   "title": "Decentralized context models for cooperative and autonomous mobile robots",
+   "year": 2026,
+   "doi": "https://doi.org/10.24405/24275",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7211923623": {
+   "title": "Advances and Challenges in Software Architecture for IoT-based Smart Computing in Environmental Applications: A Review",
+   "year": 2026,
+   "doi": "https://doi.org/10.46610/jibdsn.2026.v03i02.004",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7212245583": {
+   "title": "Algorithmic Ersatz for VSA: Towards Macroscopic Simulation of Vector Symbolic Architecture",
+   "year": 2026,
+   "doi": "https://doi.org/10.1177/29498732261469329",
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W7212294911": {
+   "title": "A Spatio-Temporal Conceptual Model for Sound Representation in Geographic Information Systems",
+   "year": 2026,
+   "doi": "https://doi.org/10.3390/ijgi15090418",
+   "found_by": [
+    "cox-2017-oosf",
+    "haller-2019"
+   ]
+  },
+  "W7213988600": {
+   "title": "SensorWF: A FAIR Generalizable Workflow Framework for Scientific Time-Series Analysis",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/escience70237.2026.00189",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
    ]
   },
   "W7214115984": {
@@ -75,10 +404,123 @@
     "compton-2012"
    ]
   },
+  "W7214219780": {
+   "title": "Automated openBIM-enabled semantic interoperability framework for arch dam digital twins in safety monitoring",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.autcon.2026.107279",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7214232969": {
+   "title": "AI4U: Metadata-Driven Modular Design for Cyber-Physical Autonomous Systems",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/lsmc.2026.3733742",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7214586982": {
+   "title": "A Trait-Based Framework for Monitoring Forest Land Use Intensity with Remote Sensing: A Conceptual Review",
+   "year": 2026,
+   "doi": "https://doi.org/10.3390/environments13100536",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7214767641": {
+   "title": "Beyond interoperability: a systematic review of semantic web technologies for BIM-enabled facility management (2019–2025)",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.autcon.2026.107265",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7215114051": {
+   "title": "Dynamic Semantic Negotiation and Auto-Configuration for Large-Scale Heterogeneous IoT Interoperability",
+   "year": 2026,
+   "doi": "https://doi.org/10.3837/tiis.2026.09.014",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7218759974": {
+   "title": "SPASE 3.0 Data Model Development Status",
+   "year": 2026,
+   "doi": "https://doi.org/10.13016/m28txi-naf8",
+   "found_by": [
+    "w3c-ssn-2023"
+   ]
+  },
+  "W7220183674": {
+   "title": "Affordance-Learning Middleware For Zero-Configuration Interaction With Everyday Objects",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7221227506": {
+   "title": "Toward Wellbeing–Aware Business Process Management: A Conceptual Data Model for IoT–Driven Dynamic Resource Allocation",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-032-45753-0_7",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W7223097664": {
+   "title": "Discrepancies in indoor air-cleaner performance reporting for air pollutants: implications and a standardized framework",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.rineng.2026.113681",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
   "W7223175252": {
    "title": "AI-Enabled Smart and Precision Agriculture: Smart Sensors, IoT, Deep Learning, Computer Vision, and Decision Support: A Comprehensive Survey",
    "year": 2026,
    "doi": "https://doi.org/10.12688/openresafrica.17037.1",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7223667088": {
+   "title": "HydroGraphRAG: An Executable Ontology- Grounded Graph Retrieval-Augmented Generation Framework for Explainable Hydrological Analysis in the Ile–Balkhash Basin",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/access.2026.3746882",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7223813722": {
+   "title": "An Explainable Semantic Web and Machine Learning Framework For Intrusion Prediction in Internet of Vehicles",
+   "year": 2026,
+   "doi": "https://doi.org/10.51483/ijaiml.3006",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7224285015": {
+   "title": "Operationalization Is Part of the Claim: Operationalization-Aware Knowledge in the Era of Generated Answers",
+   "year": 2026,
+   "doi": "https://doi.org/10.18653/2026.akbc-1.20",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7225245554": {
+   "title": "OSGR: Observation-Support Graph Reasoning for Earth Observation Question Answering",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.04301",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7225269305": {
+   "title": "OperAItor: An Agentic Framework for Fault-Tolerant Operation of Chemical Processes",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.05179",
    "found_by": [
     "janowicz-2019"
    ]
@@ -109,6 +551,497 @@
     "haller-2019"
    ]
   },
+  "W7225992789": {
+   "title": "Cross-Protocol Middleware and Interoperability in Heterogeneous Computing Environments: Architectures, Protocols, and Future Horizons",
+   "year": 2026,
+   "doi": "https://doi.org/10.56975/ijcrt.v14i10.400929",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W7226027974": {
+   "title": "HeriKGQA: Grounded Knowledge-Graph Question Answering over Cultural Heritage Sensor Data",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.15904",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7226031654": {
+   "title": "Scene Annotation for Scientific Visualization with Spatiotemporal Knowledge Graphs",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/escience70237.2026.00073",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7233744137": {
+   "title": "A Design Methodology for Hybrid Semantic and Cognitive Digital Twins: Integrating Semantics, Simulation, Reasoning, and Explainable Decision Support",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/itms71583.2026.11777883",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7234536431": {
+   "title": "Use-case-driven ontology modeling with the NeOn methodology for ambient assisted living",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.17466",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7235036865": {
+   "title": "An OWL 2 Ontology for Condition Assessment of Water and Wastewater Pipeline Networks: Integrating Inspection Data, Defect Classification and Provenance-Aware Condition Indices",
+   "year": 2026,
+   "doi": "https://doi.org/10.3390/app162211390",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7236231590": {
+   "title": "Ontology-Driven Semantic Modeling for Multi-Symbiotic Wastewater Treatment Plants",
+   "year": 2026,
+   "doi": "https://doi.org/10.1109/controlo67943.2026.11771738",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7237025848": {
+   "title": "IPCamOnt: Ontology-driven IP-based Cameras System",
+   "year": 2026,
+   "doi": "https://doi.org/10.1016/j.procs.2026.10.540",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7237363365": {
+   "title": "Semantic Low-Code Data Fusion on the Edge to Support Intelligent Traffic Management",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-032-36098-4_98",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7238794465": {
+   "title": "Extendable and Interoperable IoT Architecture for Monitoring of Air Quality and its Dynamics",
+   "year": 2026,
+   "doi": "https://doi.org/10.23919/fruct72713.2026.11787771",
+   "found_by": [
+    "w3c-rec-2017-hal",
+    "janowicz-2019"
+   ]
+  },
+  "W7239535972": {
+   "title": "INTERO: A Model of Robotic Interoceptive Sensing",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W7239537677": {
+   "title": "From Sensor Streams to Health Narratives: Semantic Data Storytelling Using Wearable Knowledge Graphs",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W7239570612": {
+   "title": "From user intents to context graphs: Ontology-mediated intent-based data operations in the computing continuum",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239621062": {
+   "title": "SOGO: A Scaling Ontology for Geospatial Observations in Knowledge Graphs",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239680252": {
+   "title": "A Conceptual Meta-Model for Representing Proxy-Based Measurement in Information Systems Research",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239683263": {
+   "title": "Towards an Ontology-based System to Foster Older Adults’ Mental Health via Indoor Comfort Management",
+   "year": 2026,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7240097751": {
+   "title": "A MERODE Domain Model for Smart Irrigation Experiments: Addressing Sensor Data Collection and Integration",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-032-45753-0_24",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W4407506150": {
+   "title": "An Ontology Framework for Human-Robot Interoperability in Dynamic Construction Environments",
+   "year": 2025,
+   "doi": "https://doi.org/10.1007/978-3-031-80775-6_22",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4408127329": {
+   "title": "Interoperability for ecosystem service assessments: Why, how, who, and for whom?",
+   "year": 2025,
+   "doi": "https://doi.org/10.1016/j.ecoser.2025.101705",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4409637388": {
+   "title": "Semantic-Driven Approach for Validation of IoT Streaming Data in Trustable Smart City Decision-Making and Monitoring Systems",
+   "year": 2025,
+   "doi": "https://doi.org/10.3390/bdcc9040108",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4411143611": {
+   "title": "SISS: Semantic Interoperability Support System for the Internet of Things",
+   "year": 2025,
+   "doi": "https://doi.org/10.1109/jiot.2025.3577776",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4411154506": {
+   "title": "Reviewing 10 years of openSenseMap - the open environmental data platform for (GI)Science, Education and Participation",
+   "year": 2025,
+   "doi": "https://doi.org/10.5194/agile-giss-6-16-2025",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4412691050": {
+   "title": "Ontology-driven LLM framework for knowledge graph in smart buildings",
+   "year": 2025,
+   "doi": "https://doi.org/10.22260/isarc2025/0137",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4413217953": {
+   "title": "Simulation von Gebäude-Anlagentechnik in der BIM-basierten Planung energieeffizienter Gebäude",
+   "year": 2025,
+   "doi": "https://doi.org/10.25368/2025.008",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W4413862977": {
+   "title": "An Ontology for Standardizing Organizational Information and Knowledge in Industrialized Construction",
+   "year": 2025,
+   "doi": "https://doi.org/10.35490/ec3.2025.186",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4415025860": {
+   "title": "Pipeline d'Aide à la Découverte et l'Utilisation de Données Ouvertes basées sur les LLM",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4415182944": {
+   "title": "An object-centric core metamodel for IoT-enhanced event logs",
+   "year": 2025,
+   "doi": "https://doi.org/10.48550/arxiv.2506.21300",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4415250635": {
+   "title": "A Scalable and Interoperable Platform for Transforming Building Information with Brick Ontology",
+   "year": 2025,
+   "doi": "https://doi.org/10.48550/arxiv.2509.16259",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W4417413604": {
+   "title": "Semantically Reflected Programs",
+   "year": 2025,
+   "doi": "https://doi.org/10.4230/tgdk.4.1.3",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7114802657": {
+   "title": "WAM-ONTO: A semantic framework for water infrastructure asset management",
+   "year": 2025,
+   "doi": "https://doi.org/10.1016/j.aei.2025.104109",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7115007860": {
+   "title": "A knowledge-guided hybrid learning framework for semantic constraint integration in time series models",
+   "year": 2025,
+   "doi": "https://doi.org/10.24405/21760",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7115011285": {
+   "title": "AISHIP: An Ontology for Extended Vessel Representation and Multimodal Data Integration",
+   "year": 2025,
+   "doi": "https://doi.org/10.13140/rg.2.2.31881.20328",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7115396973": {
+   "title": "Towards cognitive manufacturing: Integrating ontologies, digital twins, and large language models for industrial systems",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7115581863": {
+   "title": "An Ontology-Based Intelligent Design Framework for Railway Infrastructure",
+   "year": 2025,
+   "doi": "https://doi.org/10.2139/ssrn.5928322",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7117479906": {
+   "title": "Towards an intelligent model for sensor information enrichment: An interoperable and semantic approach for IoT systems",
+   "year": 2025,
+   "doi": "https://doi.org/10.35429/jter.2025.11.26.3.1.8",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7124255823": {
+   "title": "ЯЗЫК СПЕЦИФИКАЦИИ ДИСКРЕТНЫХ ДИНАМИЧЕСКИХ СИСТЕМ, ОРИЕНТИРОВАННЫХ НА ЗНАНИЯ, СТРУКТУРИРОВАННЫЕ В ОНТОЛОГИЯХ",
+   "year": 2025,
+   "doi": "https://doi.org/10.31144/si.2307-6410.2025.n29.p137-158",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7124727183": {
+   "title": "Supporting Medicines Manufacturing through Semantic Technologies",
+   "year": 2025,
+   "doi": "https://doi.org/10.21014/tc6-2025.029",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7133954745": {
+   "title": "From Spectra to Semantics: An ontology-based Model of Spectral Observations Results",
+   "year": 2025,
+   "doi": "https://doi.org/10.1109/lagirs68367.2025.11414769",
+   "found_by": [
+    "sso-2010",
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7137727602": {
+   "title": "Smart Cities",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7148221653": {
+   "title": "A Process-Aware Model for Industrial IoT Integration and Analytics based on Knowledge Graphs",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W7154818686": {
+   "title": "Continuous Calculation of Key Performance Indicators for Buildings through an Application Layer Connected to a Knowledge Graph",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7217195885": {
+   "title": "Middleware Framework for Interoperability in Heterogeneous IoT Networks",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W7239489726": {
+   "title": "Uma abordagem ontológica para dados de sensores e informacionais em plantas de produção (An ontological approach to sensor and information data in production plants)",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019",
+    "haller-2019",
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7239533087": {
+   "title": "A Modular Ontology Stack for Integrating OpenBIM and Bayesian Structural Health Monitoring and Prediction",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239684622": {
+   "title": "Towards Semantics and Protocols for Contract Conclusion via the Web Architecture - A Gap Analysis",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239690515": {
+   "title": "typhon-rml: Modularised Declarative Knowledge Graph Construction for Flexible Integrations and Performance Optimisation",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239695855": {
+   "title": "Linked Data for Structural Diagnostics: A Semantic Framework for Sustainable Infrastructure Management",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239697517": {
+   "title": "Leveraging Ontologies for Entity Subgraph Extraction",
+   "year": 2025,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3197279399": {
+   "title": "Development of Semantics-Based Distributed Middleware for Heterogeneous Data Integration and its Application for Drought",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2405.10713",
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W4392498562": {
+   "title": "Observing and Understanding Green Software Ecosystems",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4394973068": {
+   "title": "A Survey on Semantic Modeling for Building Energy Management",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2404.11716",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4396786115": {
+   "title": "CausalLP: Learning causal relations with weighted knowledge graph link prediction",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2405.02327",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4399151431": {
+   "title": "Ontology-Enhanced Decision-Making for Autonomous Agents in Dynamic and Partially Observable Environments",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2405.17691",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4399448648": {
+   "title": "Web of Simulation Ontology (WoSO): Integration of Building Performance Simulations in IoT Systems",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4399561545": {
+   "title": "Concepts and Design Innovations addressing the Digital Transformation of Data Spaces and Marketplaces",
+   "year": 2024,
+   "doi": "https://doi.org/10.13052/rp-9788770041683",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4400235824": {
+   "title": "Advances in Intelligent Sensors and IoT Solutions",
+   "year": 2024,
+   "doi": "https://doi.org/10.3390/books978-3-7258-1324-7",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W4400431942": {
+   "title": "Actes des 35es journées francophones d’Ingénierie des Connaissances: IC 2024",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "janowicz-2019"
+   ]
+  },
+  "W4401363373": {
+   "title": "A holistic view over ontologies for Streaming Linked Data",
+   "year": 2024,
+   "doi": "https://doi.org/10.3233/sw-243570",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4401432858": {
+   "title": "»Relationships are Key« A Semantic Relationship Awareness Framework for Operational Technology Monitoring",
+   "year": 2024,
+   "doi": "https://doi.org/10.1007/s42979-024-03071-1",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
   "W4401459409": {
    "title": "Graph-Based Digital Decision Support Systems: Introducing BTwin, a Toolkit for Building Performance Management",
    "year": 2024,
@@ -118,12 +1051,121 @@
     "janowicz-2019"
    ]
   },
+  "W4401516348": {
+   "title": "Concepts and Design Innovations addressing the Digital Transformation of Data Spaces and Marketplaces: i3-MARKET Book Series - Part I: A Vision to the future of Data-Driven Economy",
+   "year": 2024,
+   "doi": "https://doi.org/10.1201/9781003498346",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4401933811": {
+   "title": "Modeling cognitive processes within a creative problem-solving task : from symbolic to neuro-symbolic approaches in computational learning sciences",
+   "year": 2024,
+   "doi": "https://doi.org/10.70675/a7ae19c1z4037z4435za703zb37e6e84473a",
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W4402693714": {
+   "title": "Improving availability and utilization of forest inventory and land use map data using Linked Open Data",
+   "year": 2024,
+   "doi": "https://doi.org/10.3389/ffgc.2024.1329812",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W4402705598": {
+   "title": "VHAKG: A Multi-modal Knowledge Graph Based on Synchronized Multi-view Videos of Daily Activities",
+   "year": 2024,
+   "doi": "https://doi.org/10.1145/3627673.3679175",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4403048311": {
+   "title": "A New Approach to Enhance Geospatial Data Selection in Geoportals: First Phase in Having an Ontology-Based Framework Applied for Supporting Natural Hazard Early Warning Systems in Nunavik, Québec",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4403317254": {
+   "title": "Contributions to Data Engineering in Spatio-Temporal Semantic Data Management for IoT",
+   "year": 2024,
+   "doi": "https://doi.org/10.20868/upm.thesis.83151",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W4404087996": {
+   "title": "HyperCausalLP: Causal Link Prediction using Hyper-Relational Knowledge Graph",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2410.14679",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4404087999": {
+   "title": "Influence of Backdoor Paths on Causal Link Prediction",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2410.14680",
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4404088089": {
+   "title": "The S2 Hierarchical Discrete Global Grid as a Nexus for Data Representation, Integration, and Querying Across Geospatial Knowledge Graphs",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2410.14808",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
   "W4404162363": {
    "title": "Kind of X and X of Interest: An Ontology Design Pattern to Reconcile Web of Thing Ontologies",
    "year": 2024,
    "doi": null,
    "found_by": [
+    "ssn-xg-report-2011",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4404166691": {
+   "title": "Operationalizing Scholarly Observations in OWL",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
     "janowicz-2019"
+   ]
+  },
+  "W4404355196": {
+   "title": "Grid-Based Projection of Spatial Data into Knowledge Graphs",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2411.02309",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4404432556": {
+   "title": "Intégration de SOSA/SSN, SAREF, et TD dans l'ontologie CoSWoT",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "janowicz-2019"
+   ]
+  },
+  "W4404750422": {
+   "title": "Grounding Stream Reasoning Research",
+   "year": 2024,
+   "doi": "https://doi.org/10.4230/tgdk.2.1.2",
+   "found_by": [
+    "compton-2012"
    ]
   },
   "W4414266724": {
@@ -135,13 +1177,198 @@
     "haller-2019"
    ]
   },
+  "W7019259560": {
+   "title": "Farm Explorer : A Tool for Calculating Transparent Greenhouse Gas Emissions",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W7132009019": {
+   "title": "Extending the Common Greenhouse Ontology with Incident Reporting from Autonomous Systems",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239461882": {
+   "title": "An Ontology-Based Framework for Climate Sensor Data",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W7239462256": {
+   "title": "Patent analysis using an ontology of qualities of inorganic materials based on context-dependency",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239538397": {
+   "title": "Defining Semantics for Digital Twins of Façade Component Testing Facilities",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239576984": {
+   "title": "The landscape of ontologies in materials science and engineering: a survey and evaluation",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W4402387255"
+  },
+  "W7239604649": {
+   "title": "Earthquake Ontology and LOD",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239611550": {
+   "title": "Conceptual modeling to advance agrifood cybersecurity ontologies",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239644249": {
+   "title": "The HIP ontology: A formal framework to support disaster risk reduction and management",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239658900": {
+   "title": "GeoWebAnnotations: Extending the W3C Web Annotation Data Model for geospatial data",
+   "year": 2024,
+   "doi": null,
+   "found_by": [
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4319054955": {
+   "title": "Making Sense of Consent with Knowledge Graphs",
+   "year": 2023,
+   "doi": "https://doi.org/10.13140/rg.2.2.10392.67846",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
   "W4377192427": {
    "title": "The Water Health Open Knowledge Graph",
    "year": 2023,
    "doi": "https://doi.org/10.48550/arxiv.2305.11051",
    "found_by": [
+    "sso-2010",
     "compton-2012",
     "haller-2019"
+   ],
+   "version_of": "W4407593558"
+  },
+  "W4379877677": {
+   "title": "A Decision-Making Model Based on a High-Level Ontology in Context of a Smart Home",
+   "year": 2023,
+   "doi": "https://doi.org/10.1007/978-3-031-35251-5_20",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4380569152": {
+   "title": "Decision Support System and Automated Negotiations",
+   "year": 2023,
+   "doi": "https://doi.org/10.1201/9781003408253",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4382765747": {
+   "title": "IoT Data Processing for Smart City and Semantic Web Applications",
+   "year": 2023,
+   "doi": "https://doi.org/10.48550/arxiv.2306.16728",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4382997491": {
+   "title": "Concepts and Design Thinking Innovation Addressing the Global Financial Needs: The INFINITECH Way Foundations",
+   "year": 2023,
+   "doi": "https://doi.org/10.1561/9781638282297",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4384492675": {
+   "title": "Actes des 34es journées francophones d'Ingénierie des Connaissances: IC 2023",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "cox-2017-oosf",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4384918689": {
+   "title": "Traffic-Domain Video Question Answering with Automatic Captioning",
+   "year": 2023,
+   "doi": "https://doi.org/10.48550/arxiv.2307.09636",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4385236250": {
+   "title": "Ontology-based reasoning to reconFigure industrial processes for energy efficiency",
+   "year": 2023,
+   "doi": "https://doi.org/10.1109/med59994.2023.10185805",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W4387412795": {
+   "title": "Semantic digital twin for interoperability and Comprehensive Management of Data Assets",
+   "year": 2023,
+   "doi": "https://doi.org/10.1109/metacom57706.2023.00049",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4388745393": {
+   "title": "Towards Automating Semantic Relationship Awareness in Operational Technology Monitoring",
+   "year": 2023,
+   "doi": "https://doi.org/10.1007/978-981-99-8296-7_39",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4390970317": {
+   "title": "DESIGN AND IMPLEMENTATION OF A GRAPHQL MESH GATEWAY: FEDERATING API ENDPOINTS BASED ON A DEFINED DATA MODEL",
+   "year": 2023,
+   "doi": "https://doi.org/10.37099/mtu.dc.etdr/1651",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4392012443": {
+   "title": "Grid2Onto: An Application Ontology for Knowledge Capitalisation to Assist Power Grid Operators",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
    ]
   },
   "W4392339810": {
@@ -152,17 +1379,125 @@
     "haller-2019"
    ]
   },
-  "W4404750422": {
-   "title": "Grounding Stream Reasoning Research",
+  "W4392629033": {
+   "title": "Semi-automated thermal envelope model setup for adaptive model predictive control with event-triggered system identification",
    "year": 2023,
-   "doi": "https://doi.org/10.4230/tgdk.2.1.2",
+   "doi": "https://doi.org/10.26868/25222708.2023.1611",
    "found_by": [
-    "compton-2012"
+    "compton-2012",
+    "janowicz-2019"
    ]
   },
   "W4407054577": {
    "title": "The EarthPortal, towards an ontology repository for the Earth System semantic artefacts",
    "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W6980225445": {
+   "title": "Besoins Ontologiques Pour La Transformation Des Aliments",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7135432687": {
+   "title": "A Formal Framework for Disaster Risk Properties",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7135626701": {
+   "title": "The Expertise Ontology: Modeling Expertise in the Context of Emergency Management",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7135899607": {
+   "title": "Exploring system behavior in a system ontology",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7135994103": {
+   "title": "The KnowWhereGraph Ontology: A Showcase",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7151597457": {
+   "title": "Service-Based Approach and Intelligent Agents for Recommendation and Crisis Management : Application to the Analysis and Management of Emerging Diseases",
+   "year": 2023,
+   "doi": "https://doi.org/10.70675/a2c0f997za8abz4379z9411z4f87217d737b",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7217233431": {
+   "title": "Semantic Search for IoT Based Object Recognition Using Clustering and Classification Techniques",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239467836": {
+   "title": "An Ontology Design Pattern for Spatial and Temporal Aggregate Data (STAD)",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf",
+    "janowicz-2019"
+   ]
+  },
+  "W7239595024": {
+   "title": "Evaluating the Effect of Semantic Enrichment on Entity Embeddings of IoT Knowledge Graphs",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239671336": {
+   "title": "Decentralized Digital Twins of Circular Value Networks",
+   "year": 2023,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W2782743160": {
+   "title": "Cross-Domain Interoperability Using Federated Interoperable Semantic IoT/Cloud Testbeds and Applications: The FIESTA-IoT Approach",
+   "year": 2022,
+   "doi": "https://doi.org/10.1201/9781003337447-12",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4211028193": {
+   "title": "A hybrid IoT services recommender system using social IoT",
+   "year": 2022,
+   "doi": "https://doi.org/10.1016/j.jksuci.2022.02.003",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W4224327115": {
+   "title": "Using binary tree structure for efficient monitoring strategies in a dynamic set of sensors environment for Massiv IoT paradigm",
+   "year": 2022,
    "doi": null,
    "found_by": [
     "janowicz-2019"
@@ -176,6 +1511,39 @@
     "janowicz-2019"
    ]
   },
+  "W4226370265": {
+   "title": "SemRob: Towards Semantic Stream Reasoning for Robotic Operating Systems",
+   "year": 2022,
+   "doi": "https://doi.org/10.48550/arxiv.2201.11625",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4229058306": {
+   "title": "Efficient Emission Scheduling for Dynamic Massive IoT Monitoring",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4283398549": {
+   "title": "Proceedings of the 29th EG-ICE International Workshop on Intelligent Computing in Engineering",
+   "year": 2022,
+   "doi": "https://doi.org/10.7146/aul.455",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4283445881": {
+   "title": "SensorStream: An XES Extension for Enriching Event Logs with IoT-Sensor Data",
+   "year": 2022,
+   "doi": "https://doi.org/10.48550/arxiv.2206.11392",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
   "W4291219886": {
    "title": "SignalKG: Towards Reasoning about the Underlying Causes of Sensor Observations",
    "year": 2022,
@@ -184,12 +1552,403 @@
     "haller-2019"
    ]
   },
+  "W4294076808": {
+   "title": "Efficient Message Scheduling for Dynamic Massive IoT Monitoring",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W4294437890": {
+   "title": "Intelligent Traffic Monitoring with Hybrid AI",
+   "year": 2022,
+   "doi": "https://doi.org/10.48550/arxiv.2209.00448",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4295997665": {
+   "title": "A Systematic Review of Ontologies for the Water Domain",
+   "year": 2022,
+   "doi": "https://doi.org/10.1002/9781394171460.ch2",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4303648854": {
+   "title": "ForestQB: An Adaptive Query Builder to Support Wildlife Research",
+   "year": 2022,
+   "doi": "https://doi.org/10.48550/arxiv.2210.02640",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
   "W4304731956": {
    "title": "An Ontology for Defect Detection in Metal Additive Manufacturing",
    "year": 2022,
    "doi": "https://doi.org/10.48550/arxiv.2210.04772",
    "found_by": [
     "haller-2019"
+   ]
+  },
+  "W4310490258": {
+   "title": "The current state of summarization and visualization in Electronic Health Record (EHR) based on EHR interoperability",
+   "year": 2022,
+   "doi": "https://doi.org/10.1049/pbhe044e_ch5",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4311148875": {
+   "title": "Multi-Level Visual Tours of Weather Linked Data",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4318459619": {
+   "title": "Scalable Ontology-Based V&V Process for Heterogeneous Systems and Applications",
+   "year": 2022,
+   "doi": "https://doi.org/10.1145/3550356.3561577",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4318998765": {
+   "title": "A Conceptual Model of Sensor System Ontology with an Event-Based Information Processing Method",
+   "year": 2022,
+   "doi": "https://doi.org/10.1007/s11055-023-01360-5",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W4321383990": {
+   "title": "BIM-BASIERTES PLANUNGSTOOL ZUR DIGITALISIERUNG VON ENERGIEMONITORING-KONZEPTEN -BIM4EMK",
+   "year": 2022,
+   "doi": "https://doi.org/10.26868/29761662.2022.58",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4353111375": {
+   "title": "Ontology-based technologies for disaster preparedness, response and recovery",
+   "year": 2022,
+   "doi": "https://doi.org/10.5281/zenodo.7756178",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4384917497": {
+   "title": "SEMANTIC INTEROPERABILITY IN HEALTH DOMAIN USING M3 ONTOLOGY FRAMEWORK",
+   "year": 2022,
+   "doi": "https://doi.org/10.57041/pjs.v72i4.279",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W4384917552": {
+   "title": "DESIGN AND DEVELOPMENT OF A COMPACT ONTOLOGY FOR SEMANTIC MODELING OF A SMART HOSPITAL",
+   "year": 2022,
+   "doi": "https://doi.org/10.57041/pjs.v73i2.667",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7143286895": {
+   "title": "Σημασιολογική διαλειτουργικότητα έξυπνων πολιτιστικών χώρων",
+   "year": 2022,
+   "doi": "https://doi.org/10.26215/heal.uoa.11307",
+   "found_by": [
+    "compton-2012",
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W7239484457": {
+   "title": "A Reasoner-Challenging Ontology from the Microelectronics Domain",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239518481": {
+   "title": "Ontology for Industrial Engineering: A DOLCE Compliant Approach",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239545334": {
+   "title": "Collaborative Homes",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7239598745": {
+   "title": "An Ontology-Driven Approach to Support Data Analysts with Thermal Comfort Problems in the Built Environment",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "cox-2017-oosf",
+    "haller-2019"
+   ]
+  },
+  "W7239604225": {
+   "title": "Towards an Ontology of Offshore Petroleum Production Equipment",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W7239693165": {
+   "title": "Real-time building performance monitoring using semantic digital twins",
+   "year": 2022,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3134510838": {
+   "title": "Frequency Synthesizers Based on Fast-Locking Bang-Bang PLL for Cellular Applications",
+   "year": 2021,
+   "doi": "https://doi.org/10.1007/978-3-030-62476-7_3",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3145367064": {
+   "title": "Sistema inteligente de decisión ubicuo para la monitorización de pacientes con cardiopatía isquémica",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3154716086": {
+   "title": "How to Understand Better “Smart Vehicle”? Knowledge Extraction for the Automotive Sector Using Web of Things",
+   "year": 2021,
+   "doi": "https://doi.org/10.1007/978-3-030-64619-6_13",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3172482970": {
+   "title": "Towards Facilitating Scholarly Communication using Semantic Technologies",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W3173907323": {
+   "title": "Crossing the chasm between ontology engineering and application development: A survey",
+   "year": 2021,
+   "doi": "https://doi.org/10.1016/j.websem.2021.100655",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3173938268": {
+   "title": "Towards an Automatic Configuration Process for Building Automation Systems",
+   "year": 2021,
+   "doi": "https://doi.org/10.34726/hss.2021.61781",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3186684939": {
+   "title": "Autonomous Agents on the Web (Dagstuhl Seminar 21072)",
+   "year": 2021,
+   "doi": "https://doi.org/10.4230/dagrep.11.1.24",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3196808791": {
+   "title": "Towards the 5th Industrial Revolution: A literature review and a framework for Process Optimization Based on Big Data Analytics and Semantics",
+   "year": 2021,
+   "doi": "https://doi.org/10.36897/jme/141834",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3197906568": {
+   "title": "Automating the repair of faulty logical theories",
+   "year": 2021,
+   "doi": "https://doi.org/10.7488/era/1242",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3201094530": {
+   "title": "Semantic Frameworks to Enhance Situation Awareness for Defence and Security Applications",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W3203087196": {
+   "title": "Internet of Things Multi-protocol Interoperability with Syntactic Translation Capability",
+   "year": 2021,
+   "doi": "https://doi.org/10.14569/ijacsa.2021.0120969",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3209171994": {
+   "title": "A Two-Level Information Modelling Translation Methodology and Framework to Achieve Semantic Interoperability in Constrained GeoObservational Sensor Systems",
+   "year": 2021,
+   "doi": "https://doi.org/10.21427/92j5-q204",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019",
+    "taylor-2019-revamped"
+   ]
+  },
+  "W4200252364": {
+   "title": "A framework analysis approach of an indoor air quality sensor",
+   "year": 2021,
+   "doi": "https://doi.org/10.4314/ijest.v13i3.5",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4205108692": {
+   "title": "Development of an Interoperable-Integrated Care Service Architecture for Intellectual Disability Services: An Irish Case Study",
+   "year": 2021,
+   "doi": "https://doi.org/10.1007/978-3-030-77558-2_1",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4206687269": {
+   "title": "Dynamics in Logistics: Twenty-Five Years of Interdisciplinary Logistics Research in Bremen, Germany",
+   "year": 2021,
+   "doi": "https://doi.org/10.1007/978-3-030-88662-2",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W4287123816": {
+   "title": "Semantic Integration of Raster Data for Earth Observation on Territorial Units",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "cox-2020-ssn-ext",
+    "cox-2020-ssn-ext"
+   ],
+   "version_of": "W3199727231"
+  },
+  "W4390308309": {
+   "title": "Information-Driven Monitoring of Production Process: A Semantic Data Model",
+   "year": 2021,
+   "doi": "https://doi.org/10.5281/zenodo.4770827",
+   "found_by": [
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W4396566260": {
+   "title": "Actes des 29es Journées Francophones sur les Systèmes Multi-Agents: JFSMA 2021",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W7218211948": {
+   "title": "PELATIHAN PEMASARAN PRODUK SECARA ONLINE MELALUI MEDIA SOSIAL BAGI PELAKU USAHA MIKRO DALAM ADAPTASI KEBIASAAN BARU DAN UPAYA KEBERLANJUTAN USAHA",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7236513984": {
+   "title": "Structuring and accessing knowledge for historical and streaming digital twins",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ],
+   "version_of": "W3203252760"
+  },
+  "W7239712292": {
+   "title": "Ontology-based Semantic Model for Health Data Interpretation",
+   "year": 2021,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W3008923085": {
+   "title": "Ontology-based context-aware model for event processing in an IoT environment",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W3013203634": {
+   "title": "Compact semantic representations of observational data",
+   "year": 2020,
+   "doi": "https://doi.org/10.15488/9754",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3023680453": {
+   "title": "SPRINT: Semantics for PerfoRmant and scalable INteroperability of multimodal Transport",
+   "year": 2020,
+   "doi": "https://doi.org/10.26226/morressier.5e4fe9c06bc493207536f645",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3035562374": {
+   "title": "Oceanids C2: An Integrated Command, Control, and Data Infrastructure for the Over-the-Horizon Operation of Marine Autonomous Systems",
+   "year": 2020,
+   "doi": "https://doi.org/10.3389/fmars.2020.00397",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W3038003323": {
+   "title": "Improving Access and Mental Health for Youth Through Virtual Models of Care",
+   "year": 2020,
+   "doi": "https://doi.org/10.1007/978-3-030-51517-1_17",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3039955730": {
+   "title": "Implementation and evaluation of semantic clustering techniques for Fog nodes",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3044261260": {
+   "title": "IoT Ecosystems Design: A Multimethod, Multicriteria Assessment Methodology",
+   "year": 2020,
+   "doi": "https://doi.org/10.1109/jiot.2020.3011029",
+   "found_by": [
+    "ssn-xg-report-2011"
    ]
   },
   "W3082300565": {
@@ -201,11 +1960,117 @@
     "janowicz-2019"
    ]
   },
+  "W3086008622": {
+   "title": "Short Papers of the 8th Conference on Cloud Computing Conference, Big Data & Emerging Topics (JCC-BD&ET 2020)",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3091436935": {
+   "title": "Ontology-based Reasoning for Critical Incidents in Public Events.",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W3092348013": {
+   "title": "Knowledge hypergraph-based approach for data integration and querying: Application to Earth Observation",
+   "year": 2020,
+   "doi": "https://doi.org/10.1016/j.future.2020.09.029",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3092391526": {
+   "title": "The Role of Information and Communication Technology in Poultry Broiler Production Process Control",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3094716769": {
+   "title": "An Adaptive Semantic Stream Reasoning Framework for Deep Neural Networks.",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3095575591": {
+   "title": "Semantic-driven modelling of context and entity profile for maritime situational awareness.",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3098711172": {
+   "title": "Linked Data for Smart Homes: Comparing RDF and Labeled Property Graphs",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3100054368": {
+   "title": "Semantic Representation of Physics Research Data",
+   "year": 2020,
+   "doi": "https://doi.org/10.5220/0010111000640075",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3108470713": {
+   "title": "Spatial Awareness for the Deafblind in Natural Language Presentation using SPIN Rules: A Use Case in the SUITCEYES Platform",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W3109360565": {
+   "title": "Smartphone Devices in Smart Environments: Ambient Assisted Living Approach for Elderly People",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3110324995": {
+   "title": "NWPOntology: A Well-Founded Ontology for the Numerical Weather Prediction Data Domain.",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3110476580": {
+   "title": "Detection of Health-Related Problems of People with Dementia from Lifestyle Wearables: A Rule-Based Approach",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3112686520": {
+   "title": "A light-weight dynamic ontology for Internet of Things using machine learning technique",
+   "year": 2020,
+   "doi": "https://doi.org/10.1016/j.icte.2020.12.002",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
   "W3160207165": {
    "title": "Generic autonomic adapter architecture and policy model for semantic socio-cyber-physical collaborative network",
    "year": 2020,
    "doi": "https://doi.org/10.48780/publications.aston.ac.uk.00042599",
    "found_by": [
+    "compton-2012",
     "cox-2020-ssn-ext",
     "cox-2020-ssn-ext"
    ]
@@ -215,6 +2080,7 @@
    "year": 2020,
    "doi": null,
    "found_by": [
+    "janowicz-2019",
     "cox-2020-ssn-ext",
     "cox-2020-ssn-ext",
     "cox-2020-ssn-ext"
@@ -226,12 +2092,42 @@
    "doi": "https://doi.org/10.48550/arxiv.2012.08622",
    "found_by": [
     "janowicz-2019"
+   ],
+   "version_of": "W3113093152"
+  },
+  "W7137727137": {
+   "title": "Security Risk Management for the Internet of Things",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
    ]
+  },
+  "W7234639856": {
+   "title": "Ontology and Rules for Characterization of Sensors and Actuators Devices in AADL Models",
+   "year": 2020,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012",
+    "w3c-rec-2017-hal",
+    "janowicz-2019"
+   ],
+   "version_of": "W3113081138"
   },
   "W2931209196": {
    "title": "Maîtrise de la qualité haptique des produits : Formalisation du contrôle haptique et proposition d'une méthodologie de mise en oeuvre",
    "year": 2019,
    "doi": "https://doi.org/10.70675/6fc32944zf8f5z4079za75azfd0df1caf8e3",
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2941940013": {
+   "title": "Holistic Asset Management Concept for Wind Turbines using Nondestructive Testing and Structural Health Monitoring Techniques",
+   "year": 2019,
+   "doi": null,
    "found_by": [
     "compton-2012"
    ]
@@ -244,6 +2140,425 @@
     "haller-2019"
    ]
   },
+  "W2945230250": {
+   "title": "Open traffic lights: a strategy for publishing and preserving traffic lights data",
+   "year": 2019,
+   "doi": "https://doi.org/10.1145/3308560.3316520",
+   "found_by": [
+    "compton-2012",
+    "janowicz-2019"
+   ]
+  },
+  "W2945367763": {
+   "title": "Um modelo ontológico e um serviço de gerenciamento de dados de apoio à privacidade na Internet das Coisas",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012"
+   ]
+  },
+  "W2945741995": {
+   "title": "Stream Reasoning Agents: Blue Sky Ideas Track",
+   "year": 2019,
+   "doi": "https://doi.org/10.65109/wsdn8795",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2947919372": {
+   "title": "A semantic-based discovery service for the Internet of Things",
+   "year": 2019,
+   "doi": "https://doi.org/10.1186/s13174-019-0109-8",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2949185991": {
+   "title": "An architecture for context-aware reactive systems based on run-time semantic models",
+   "year": 2019,
+   "doi": "https://doi.org/10.7287/peerj.preprints.27702v1",
+   "found_by": [
+    "janowicz-2019"
+   ]
+  },
+  "W2949501946": {
+   "title": "Interoperating networked embedded systems to compose the web of things",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2950174485": {
+   "title": "Assessment, Semantification and Applications of Sensor Data",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2955795649": {
+   "title": "Multimodale datafusie voor tijdsruimtelijke analyse van het brandgedrag",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2963874585": {
+   "title": "HSSN: an ontology for hybrid semantic sensor networks",
+   "year": 2019,
+   "doi": "https://doi.org/10.1145/3331076.3331102",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W2964005690": {
+   "title": "Standardized representations and markup languages for multimodal interaction",
+   "year": 2019,
+   "doi": "https://doi.org/10.1145/3233795.3233806",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2964231257": {
+   "title": "Σταδιακή συλλογή και ανάλυση δεδομένων με εφαρμογή στη διαχείριση και τον έλεγχο κυβερνοφυσικών συστημάτων υγείας",
+   "year": 2019,
+   "doi": "https://doi.org/10.12681/eadd/45943",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2966786007": {
+   "title": "Participación y dinamicidad en las Infraestructuras de Datos Espaciales: una propuesta de indicadores para medir su impacto en la sociedad",
+   "year": 2019,
+   "doi": "https://doi.org/10.35424/rcarto.i91.458",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2969163331": {
+   "title": "Semantic technologies for supporting kdd processes",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf",
+    "haller-2019"
+   ]
+  },
+  "W2972479481": {
+   "title": "Holistic System Design for Distributed National eHealth Services",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2974436904": {
+   "title": "A Programming Model for Internetworked Things",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2977865058": {
+   "title": "Enabling smart societies using social internet of things: A semantic framework for real-time virtual object management",
+   "year": 2019,
+   "doi": "https://doi.org/10.13025/17869",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2980428376": {
+   "title": "Dynamic Reconfiguration of Smart Sensors: A Semantic Web Based Approach",
+   "year": 2019,
+   "doi": "https://doi.org/10.1109/jsen.2019.2947236",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
+  "W2981016021": {
+   "title": "Analysis of Multimodal Wearable Sensor Data to Characterize Social Groups and Influence in Organizations",
+   "year": 2019,
+   "doi": "https://doi.org/10.2172/1570596",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2987339480": {
+   "title": "Robust Stream Reasoning Under Uncertainty",
+   "year": 2019,
+   "doi": "https://doi.org/10.3384/diss.diva-157633",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2988429021": {
+   "title": "A real time urban sustainability assessment framework for the smart city paradigm",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf"
+   ]
+  },
+  "W2989239875": {
+   "title": "MEMOn: Modular Environmental Monitoring Ontology to link heterogeneous Earth observed data",
+   "year": 2019,
+   "doi": "https://doi.org/10.1016/j.envsoft.2019.104581",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W2990792659": {
+   "title": "Semantics for Wastewater Reuse in Agriculture",
+   "year": 2019,
+   "doi": "https://doi.org/10.1109/smc.2019.8913949",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W2991054687": {
+   "title": "Stream reasoning agents",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2991989975": {
+   "title": "An Ontology for Depiction of Dynamic Scenes in Video",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2992879629": {
+   "title": "Notation3 as the unifying logic for the semantic web",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2994830123": {
+   "title": "A review and comparison of ontology-based approaches to robot autonomy",
+   "year": 2019,
+   "doi": "https://doi.org/10.1017/s0269888919000237",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2996128862": {
+   "title": "A framework for pervasive computing applications based on smart objects and end user development",
+   "year": 2019,
+   "doi": "https://doi.org/10.1016/j.jss.2019.110496",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2999335778": {
+   "title": "Recent progresses in data and knowledge integration for decision support in agri-food chains",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3002654461": {
+   "title": "Framework for Safety in Autonomous Vehicles",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3006432064": {
+   "title": "Development methodology for semantic and distributed systems, with emphasis in Ambient Assisted Living Domain",
+   "year": 2019,
+   "doi": "https://doi.org/10.20868/upm.thesis.57776",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3008719495": {
+   "title": "Secure Semantic Interoperability for IoT Applications with Linked Data",
+   "year": 2019,
+   "doi": "https://doi.org/10.1109/globecom38437.2019.9013147",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3010337058": {
+   "title": "Towards a new data privacy-based approach for IoT",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ],
+   "version_of": "W7148860605"
+  },
+  "W3011577312": {
+   "title": "DISERTO: Semantics-Based Tool for Automatic and Virtual Data Integration",
+   "year": 2019,
+   "doi": "https://doi.org/10.1109/aiccsa47632.2019.9035364",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3021566294": {
+   "title": "A Roadmap for Semantically-Enabled Human Device Interactions.",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3120061314": {
+   "title": "La centralité des ontologies, du Web Sémantique des utilisateurs au Web Sémantique des objets",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3121986036": {
+   "title": "Semantic Systems. The Power of AI and Knowledge Graphs: 15th International Conference, SEMANTiCS 2019, Karlsruhe, Germany, September 9–12, 2019, Proceedings",
+   "year": 2019,
+   "doi": "https://doi.org/10.1007/978-3-030-33220-4",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3129698675": {
+   "title": "Middleware Solutions for Wireless Internet of Things",
+   "year": 2019,
+   "doi": "https://doi.org/10.3390/books978-3-03921-037-4",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W3157373137": {
+   "title": "A provenance-based semantic approach to support understandability, reproducibility, and reuse of scientific experiments",
+   "year": 2019,
+   "doi": "https://doi.org/10.22032/dbt.40396",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3183692070": {
+   "title": "A Framework to Support Users? Privacy Preferences in the Proliferation of IoT",
+   "year": 2019,
+   "doi": "https://doi.org/10.15167/sanchez-odnan-ref_phd2019-05-29",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4250774485": {
+   "title": "Innovative Technologies and Services for Smart Cities",
+   "year": 2019,
+   "doi": "https://doi.org/10.3390/books978-3-03921-182-1",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4396684870": {
+   "title": "Actes des 30es journées francophones d'Ingénierie des Connaissances: IC 2019",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W7148833646": {
+   "title": "Gestion intelligente de réseaux de capteurs, intégrés à des vêtements sportifs instrumentés",
+   "year": 2019,
+   "doi": "https://doi.org/10.70675/daca777czaf21z4a09z8e39z15323f4d932e",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W7239574599": {
+   "title": "Foundationless Ontologies",
+   "year": 2019,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2784666626": {
+   "title": "TritanDB: Time-series Rapid Internet of Things Analytics",
+   "year": 2018,
+   "doi": "https://doi.org/10.48550/arxiv.1801.07947",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2800705458": {
+   "title": "Data-driven cyber-physical-social system for knowledge discovery in smart cities",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2801353967": {
+   "title": "Ontological knowledge-base for railway control system and analytical data platform for Twitter",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2802305073": {
+   "title": "Metodologías para el diseño de sistemas de control distribuido bajo el estándar IEC 61499 aplicados al control de procesos",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2802709138": {
+   "title": "IFC Monitor – An IFC schema extension for modeling structural health monitoring systems",
+   "year": 2018,
+   "doi": "https://doi.org/10.1016/j.aei.2018.04.011",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2803400732": {
+   "title": "Semantic Description of Structural Health Monitoring Algorithms Using Building Information Modeling",
+   "year": 2018,
+   "doi": "https://doi.org/10.1007/978-3-319-91638-5_8",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2805308507": {
+   "title": "Efficient querying for analytics on Internet of Things databases and streams",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2809070348": {
+   "title": "LIoPY: A Legal Compliant Ontology to Preserve Privacy for the Internet of Things",
+   "year": 2018,
+   "doi": "https://doi.org/10.1109/compsac.2018.10322",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
   "W2884489647": {
    "title": "Gestion d'échantillons pour la recherche scientifique avec Collec-Science",
    "year": 2018,
@@ -252,10 +2567,163 @@
     "cox-2017-oosf"
    ]
   },
+  "W2885673738": {
+   "title": "Besoins ontologiques d'un système d'irrigation intelligent : comparaison entre SSN et SAREF",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2887941287": {
+   "title": "Annotation sémantique pour une interrogation experte des Bulletins de Santé du Végétal",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2892553995": {
+   "title": "Ontological requirement specification for smart irrigation systems: a SOSA/SSN and SAREF comparison",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2898809395": {
+   "title": "Context-aware patient monitoring through sensor streams",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2898973842": {
+   "title": "The Interoperability of Things: Interoperable solutions as an enabler for IoT and Web 3.0",
+   "year": 2018,
+   "doi": "https://doi.org/10.1109/camad.2018.8514952",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W2899003718": {
+   "title": "Semantic Preventive Conservation of Cultural Heritage Collections.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2899566201": {
+   "title": "Semantic Interoperability in Internet of Things",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W4205262939"
+  },
+  "W2899977970": {
+   "title": "Contribution to heterogeneous service provision and flexible process execution in humanized cyber-physical systems",
+   "year": 2018,
+   "doi": "https://doi.org/10.20868/upm.thesis.52305",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2900888567": {
+   "title": "Semantically-Enhanced Rule-Based Diagnostics for Industrial Internet of Things: The SDRL Language and Case Study for Siemens Trains and Turbines",
+   "year": 2018,
+   "doi": "https://doi.org/10.2139/ssrn.3281719",
+   "found_by": [
+    "w3c-rec-2017-hal"
+   ]
+  },
   "W2902177037": {
    "title": "Filtrage, stockage et raisonnement sur de grands volumes de triplets RDF ordonnancés",
    "year": 2018,
    "doi": "https://doi.org/10.70675/eabac99ez4576z4c35zbbbez527d40a6e265",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2902390343": {
+   "title": "A New Algorithm for Cluster Leader Selection in Wireless Sensor Networks",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2903256720": {
+   "title": "I2oTology - Tracking-Oriented Ontology.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2906466447": {
+   "title": "Geospatial Data on the Web",
+   "year": 2018,
+   "doi": "https://doi.org/10.4233/uuid:a0bd364d-f101-4337-91c5-92038b2a6d56",
+   "found_by": [
+    "haller-2019"
+   ]
+  },
+  "W2908641176": {
+   "title": "Modeling Framework for Medical Data Semantic Transformations",
+   "year": 2018,
+   "doi": "https://doi.org/10.29007/l2vs",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2911963029": {
+   "title": "Proactive computing in industrial maintenance decision making",
+   "year": 2018,
+   "doi": "https://doi.org/10.12681/eadd/44043",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2919426675": {
+   "title": "Semantic Technologies for the Modeling of Condition Monitoring Knowledge in the Framework of Industry 4.0.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2934086428": {
+   "title": "Towards Flexible Assistive Robots Using Artificial Intelligence.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2941199983": {
+   "title": "A Knowledge-based Planning and Acting System for Assistive Robots.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2942990778": {
+   "title": "Χρήση γνωσιακών πρακτόρων με επίγνωση πλαισίου για τη δημιουργία Κοινωνικού Διαδικτύου των Πραγμάτων",
+   "year": 2018,
+   "doi": "https://doi.org/10.26240/heal.ntua.2925",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2954890784": {
+   "title": "Evaluating the Value of Intelligent Building Systems: a Review and Case Study",
+   "year": 2018,
+   "doi": null,
    "found_by": [
     "compton-2012"
    ]
@@ -268,12 +2736,328 @@
     "compton-2012"
    ]
   },
+  "W3009650749": {
+   "title": "Actes du 36ème congrès INFORSID. Construire les Systèmes d’Information pour la Transformation des Organisations à l’ère de l’Innovation Numérique",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "cox-2017-oosf"
+   ]
+  },
+  "W3144585386": {
+   "title": "Ontology-based Consistent Specification and Scalable Execution of Sensor Data Acquisition Plans in Cross-Domain loT Platforms",
+   "year": 2018,
+   "doi": "https://doi.org/10.13130/ferrari-luca_phd2018-04-05",
+   "found_by": [
+    "compton-2012",
+    "haller-2019"
+   ]
+  },
+  "W4289277043": {
+   "title": "eVM: An Event Virtual Machine Framework",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W2901568419"
+  },
+  "W4289766031": {
+   "title": "Semantic annotation of agricultural bulletin for expert information needs",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4317677437": {
+   "title": "Actes des 29es Journées Francophones d'Ingénierie des Connaissances, IC 2018",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4393351999": {
+   "title": "Identification, formalisation et déploiement des bonnes pratiques industrielles: Application au Benchmarking et au Contrôle sensoriel de la Qualité",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7148945882": {
+   "title": "Towards interoperable IOT systems with a constraint-aware semantic web of things",
+   "year": 2018,
+   "doi": "https://doi.org/10.70675/1d37e995z2342z4218zb572z24a714df3a60",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W7200251100": {
+   "title": "Modèle sémantique d'intelligence ambiante pour le développement « Do-It-Yourself » d'habitats intelligents",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7217177120": {
+   "title": "Proceedings of the Joint Ontology Workshops 2018 Episode IV: The South African Spring",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W7234662679": {
+   "title": "Internet of Things Ontology for Digital Twin in Cyber Physical Systems.",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W2939947061"
+  },
+  "W7234665056": {
+   "title": "Publicação de Dados da Internet das Coisas usando Recursos da Web Semântica: Um estudo de Caso usando uma Tomada Inteligente",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7239494416": {
+   "title": "An MTConnect Ontology for Semantic Industrial Machine Sensor Analytics",
+   "year": 2018,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2486519845": {
+   "title": "Ευφυή σημασιολογικά συστήματα διαχείρισης: Οντολογίες και συνεργατικά περιβάλλοντα",
+   "year": 2017,
+   "doi": "https://doi.org/10.26240/heal.ntua.2479",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2573324111": {
+   "title": "A Framework for Knowledge Management and Automated Reasoning Applied on Intelligent Transport Systems",
+   "year": 2017,
+   "doi": "https://doi.org/10.48550/arxiv.1701.03000",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2592127347": {
+   "title": "From Sensor Data Streams to Linked Streaming Data: a survey of main approaches",
+   "year": 2017,
+   "doi": "https://doi.org/10.5753/jidm.2016.1588",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2596261360": {
+   "title": "A Context-Aware S-Health Service System for Drivers",
+   "year": 2017,
+   "doi": "https://doi.org/10.3390/s17030609",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2601296456": {
+   "title": "Context Awareness for Semantic Mobile Computing",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/978-3-319-50427-8_12",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
   "W2602687041": {
    "title": "Prediction of the mid-tracheal level using surface anatomical landmarks in adults: Clinical implication of endotracheal tube insertion depth",
    "year": 2017,
    "doi": "https://doi.org/10.1097/md.0000000000006319",
    "found_by": [
     "cox-2020-ssn-ext"
+   ]
+  },
+  "W2604862595": {
+   "title": "Context-Aware Monitoring Agents for Ambient Assisted Living Applications",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/978-3-319-56997-0_18",
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W2611810600": {
+   "title": "Ein Rahmenwerk für die Architektur von Frühwarnsystemen",
+   "year": 2017,
+   "doi": "https://doi.org/10.24406/publica-fhg-281542",
+   "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012"
+   ]
+  },
+  "W2613297984": {
+   "title": "Wearable and Portable Monitoring Devices for Older People",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/978-981-10-5041-1_72",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2619112416": {
+   "title": "Data-Centric Network of Things : A Method for Exploiting the Massive Amount of Heterogeneous Data of Internet of Things in Support of Services",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2676373726": {
+   "title": "A global generic architecture for the future Internet of Things",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/s11761-017-0213-1",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2737733694": {
+   "title": "Μελέτη χρήσης τεχνολογιών διασυνδεδεμένων δεδομένων στο διαδίκτυο των πραγμάτων (IoT)",
+   "year": 2017,
+   "doi": "https://doi.org/10.26240/heal.ntua.14581",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2743721846": {
+   "title": "Subjects under evaluation with the URREF ontology",
+   "year": 2017,
+   "doi": "https://doi.org/10.23919/icif.2017.8009878",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2756091363": {
+   "title": "Capturing the contributions of the semantic web to the IoT: a unifying vision",
+   "year": 2017,
+   "doi": "https://doi.org/10.48550/arxiv.1709.03576",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2756091367": {
+   "title": "A Semantic Extraction and Sentimental Assessment of Risk Factors (SESARF): An NLP Approach for Precision Medicine: A Medical Decision Support Tool for Early Diagnosis from Clinical Notes",
+   "year": 2017,
+   "doi": "https://doi.org/10.1109/compsac.2017.34",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2756690326": {
+   "title": "What do Biodiversity Scholars Search for? Identifying High-Level Entities for Biological Metadata.",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2759862426": {
+   "title": "AN ANALYSIS OF CONTEXT-AWARE DATA MODELS FOR SMART CITIES: TOWARDS FIWARE AND ETSI CIM EMERGING DATA MODEL",
+   "year": 2017,
+   "doi": "https://doi.org/10.5194/isprs-archives-xlii-4-w3-43-2017",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2761950434": {
+   "title": "Semantic Description of IoT Security for Smart Grid",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2766612806": {
+   "title": "SMART-FI: Exploiting Open IoT Data from Smart Cities in the Future Internet Society",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/978-981-10-5861-5_7",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2766672596": {
+   "title": "Middleware Architecture for Sensing as a Service",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2767608747": {
+   "title": "MobileWave: Publishing RDF Streams From SmartPhones.",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2767785412": {
+   "title": "Semantic Development and Integration of Standards for Adoption and Interoperability",
+   "year": 2017,
+   "doi": "https://doi.org/10.1109/mc.2017.4041353",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2777082464": {
+   "title": "Semantic Integration in the Context of Cyber-Physical Systems",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W2779734376": {
+   "title": "Recherche d’information spatio-temporelle : Application aux images satellitaires",
+   "year": 2017,
+   "doi": "https://doi.org/10.13140/rg.2.2.17791.10406",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2786673088": {
+   "title": "Monitoring and Information Alignment in Pursuit of an IoT-Enabled Self-Sustainable Interoperability",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2787431332": {
+   "title": "A Pattern-based Ontology for the Internet of Things.",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2787873144": {
+   "title": "Reusing Domain Ontologies in Linked Building Data: The Case of Building Automation and Control",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2791142334": {
+   "title": "Adaptation of Ontology Sets for Water Related Scenarios Management with IoT Systems for a More Productive and Sustainable Agriculture Systems.",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
    ]
   },
   "W2791570432": {
@@ -284,10 +3068,107 @@
     "compton-2012"
    ]
   },
+  "W2797857621": {
+   "title": "Model Inferensi Konteks Internet of Things pada Sistem Pertanian Cerdas",
+   "year": 2017,
+   "doi": "https://doi.org/10.61769/telematika.v11i2.140",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2804331196": {
+   "title": "Proceedings of the 2nd International Workshop on Semantics for Biodiversity (S4BioDiv 2017)",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf"
+   ]
+  },
+  "W2937046187": {
+   "title": "Business impact, risks and controls associated with the internet of things",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2963607264": {
+   "title": "Conférence Nationale d'Intelligence Artificielle Année 2017",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "janowicz-2019",
+    "haller-2019"
+   ]
+  },
+  "W2992324416": {
+   "title": "Geração de Cenários de Testes a partir de Modelos em BPMN para Aplicações Web criadas com Sistemas de Gerenciamento de Processos de Negócio",
+   "year": 2017,
+   "doi": "https://doi.org/10.5753/sbsi.2017.6050",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3107863549": {
+   "title": "An experiment on deploying a privacy-aware sensing as a service in the Sensor-Cloud",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
   "W4392303657": {
    "title": "OPP_IoT An ontology-based privacy preservation approach for the Internet of Things",
    "year": 2017,
    "doi": "https://doi.org/10.70675/a1a5d15dzaff9z4a7czb82az7d52dbcf1b6b",
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W6983564521": {
+   "title": "Modelling and placement optimization of compound services in a converged infrastructure of cloud computing and internet of things",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012",
+    "cox-2017-oosf"
+   ],
+   "version_of": "W7148368757"
+  },
+  "W7148539274": {
+   "title": "A personal knowledge base integrating user data and activity timeline",
+   "year": 2017,
+   "doi": "https://doi.org/10.70675/27f9481bz8023z43e2za15az824b75d65027",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W7155481049": {
+   "title": "Tapahtumankäsittely semanttisen webin teknologioita käyttäen",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W7218039801": {
+   "title": "A concise overview of Semantic technologies for IOT",
+   "year": 2017,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W7234644843": {
+   "title": "A Middleware Perspective for Integrating Ginga-NCL Applications with the Internet of Things",
+   "year": 2017,
+   "doi": null,
    "found_by": [
     "compton-2012"
    ]
@@ -297,6 +3178,136 @@
    "year": 2016,
    "doi": null,
    "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2284992120": {
+   "title": "A3ME – Device-Agent based Middleware for Mixed Mode Environments",
+   "year": 2016,
+   "doi": "https://doi.org/10.26083/tuprints-00005235",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2286506122": {
+   "title": "Semantic-based management of federated infrastructures for future internet experimentation",
+   "year": 2016,
+   "doi": "https://doi.org/10.14279/depositonce-5012",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2291729139": {
+   "title": "Unification of monitoring interfaces of federated cloud and Future Internet testbed infrastructures",
+   "year": 2016,
+   "doi": "https://doi.org/10.14279/depositonce-4964",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2292560348": {
+   "title": "Framework for high level programming of wireless sensor and actuator networks.",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2295155453": {
+   "title": "An Ontology-based Framework for Semantic Reconciliation in Humanitarian Aid in Emergency Information Systems",
+   "year": 2016,
+   "doi": "https://doi.org/10.2197/ipsjjip.24.73",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2345190181": {
+   "title": "Runtime Support for Quality of Information Requirements in Event-based Systems",
+   "year": 2016,
+   "doi": "https://doi.org/10.26083/tuprints-00005366",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2391015106": {
+   "title": "A Semantic Registry Method Using Sensor Metadata Ontology to Manage Heterogeneous Sensor Information in the Geospatial Sensor Web",
+   "year": 2016,
+   "doi": "https://doi.org/10.3390/ijgi5050063",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2487594062": {
+   "title": "Cooperative Vehicle Target Tracking",
+   "year": 2016,
+   "doi": "https://doi.org/10.1007/978-3-319-16649-0_22",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2538189754": {
+   "title": "Hybrid intelligent decision support system for distributed detection based on ad hoc integrated WSN & RFID",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2574540246": {
+   "title": "Networks of Sensors : Operation and Control",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2585324024": {
+   "title": "Generic Semantic Platform for the User-Friendly Development of Intelligent IoT Services.",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2602821685": {
+   "title": "Exploring the Use of the Semantic Web for discovering, retrieving and processing data from Sensor Observation Services",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012",
+    "cox-2017-oosf"
+   ]
+  },
+  "W2603241272": {
+   "title": "The Ontology-based Patient Management System using Sensor Data",
+   "year": 2016,
+   "doi": "https://doi.org/10.6109/jkiice.2016.20.11.2073",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2608355791": {
+   "title": "Geospatial boundary dynamics",
+   "year": 2016,
+   "doi": "https://doi.org/10.17077/etd.nvonfdc2",
+   "found_by": [
+    "sso-2010"
+   ]
+  },
+  "W2616551952": {
+   "title": "Middleware-based Energy Resource Management in Smart Grid",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2619551905": {
+   "title": "Methods and Tools for Management of Distributed Event Processing Applications",
+   "year": 2016,
+   "doi": "https://doi.org/10.5445/ir/1000070005",
+   "found_by": [
     "compton-2012"
    ]
   },
@@ -305,11 +3316,347 @@
    "year": 2016,
    "doi": null,
    "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012",
+    "cox-2017-oosf"
+   ]
+  },
+  "W2725870155": {
+   "title": "From the Physical Web to the Physical Semantic Web: Knowledge Discovery in the Internet of Things",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2734350191": {
+   "title": "Semi-automatic metadata annotation of Web of Things with knowledge base",
+   "year": 2016,
+   "doi": "https://doi.org/10.1109/icnidc.2016.7974549",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2781852560": {
+   "title": "Goal oriented variability management in model driven service engineering",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2900884408": {
+   "title": "EO4WILDLIFE: D3.1 Knowledge Base Service Architecture Specification v1: WP3 – Advanced Analytics and Knowledge Base",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2943846384": {
+   "title": "User-friendly and scalable platform for the design of intelligent IoT services : a smart office use case",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4210288186": {
+   "title": "Ευφυή σημασιολογικά συστήματα διαχείρισης: οντολογίες και συνεργατικά περιβάλλοντα",
+   "year": 2016,
+   "doi": "https://doi.org/10.12681/eadd/37905",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W4238924617": {
+   "title": "Ontology-Driven Metamodel Validation in Cyber-Physical Systems",
+   "year": 2016,
+   "doi": "https://doi.org/10.2514/6.2016-4005",
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W2412284171"
+  },
+  "W4300191695": {
+   "title": "Un modèle pour l'intégration sémantique de données géolocalisées liées à l'observation de la terre (Atelier SAGEO 2016)",
+   "year": 2016,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W1516127713": {
+   "title": "Internet of Things: Making the Hype a Reality",
+   "year": 2015,
+   "doi": "https://doi.org/10.1109/mitp.2015.36",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1575661674": {
+   "title": "A New Meta-heuristic Approach for Efficient Search in the Internet of Things",
+   "year": 2015,
+   "doi": "https://doi.org/10.1109/scc.2015.44",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1647242382": {
+   "title": "Building a Global Generic Architecture for the Future Internet of Things (GGIoT)",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2010520534": {
+   "title": "Semantic Web Technologies for External Corrosion Detection in Smart Oil Fields",
+   "year": 2015,
+   "doi": "https://doi.org/10.2118/174042-ms",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2117688276": {
+   "title": "Supporting Management of Sensor Networks through Interactive Visual Analysis",
+   "year": 2015,
+   "doi": "https://doi.org/10.2312/diss.201514367",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2244986344": {
+   "title": "Contextualising sensors with linked data to improve relevancy, data quality and network adaptability",
+   "year": 2015,
+   "doi": "https://doi.org/10.13025/17273",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2294972694": {
+   "title": "A Federated Discovery Service for the Internet of Things",
+   "year": 2015,
+   "doi": "https://doi.org/10.1145/2836127.2836129",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2327745564": {
+   "title": "Análise de sentimentos baseada em aspectos usando aprendizado semissupervisionado em redes heterogêneas",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2400888209": {
+   "title": "MOCAP: Towards the Semantic Web of Things.",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W251447857": {
+   "title": "Attention and Meaning. The Attentional Basis of Meaning",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2522341885": {
+   "title": "EXCLAIM framework: a monitoring and analysis framework to support self-governance in Cloud Application Platforms",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2543755051": {
+   "title": "Sensing Information Modelling for Smart City",
+   "year": 2015,
+   "doi": "https://doi.org/10.1109/smartcity.2015.44",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2577291723": {
+   "title": "Joint Proceedings of the 6th International Workshop on the Foundations, Technologies and Applications of the Geospatial Web, TC 2014, and 7th International Workshop on Semantic Sensor Networks, SSN 2014, co-located with 13th International Semantic Web Conference (ISWC 2014",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2592548749": {
+   "title": "Sémantique et Internet des objets : d'un état de l'art à une ontologie modulaire",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "sso-2010"
+   ]
+  },
+  "W2619192167": {
+   "title": "Ein wissensbasiertes Framework zur flexiblen Konfiguration von AAL-Umgebungen",
+   "year": 2015,
+   "doi": "https://doi.org/10.5445/ir/1000046237",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2619523713": {
+   "title": "IFC-BASED MONITORING INFORMATION MODELING FOR DATA MANAGEMENT IN STRUCTURAL HEALTH MONITORING",
+   "year": 2015,
+   "doi": "https://doi.org/10.25643/bauhaus-universitaet.2823",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2741267945": {
+   "title": "A review of emerging technologies under Internet Of Things",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2772564426": {
+   "title": "Rapid application development in the internet of things : a model-based approach",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2890128096": {
+   "title": "Uma arquitetura multiagente para gerenciamento de dispositivos em ambientes da internet das coisas",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2928105361": {
+   "title": "Study on the System for Prevention of Harmful Invasion with Access from Wireless LAN Access Point",
+   "year": 2015,
+   "doi": "https://doi.org/10.14257/ijsia.2015.9.10.10",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2930472051": {
+   "title": "A Study on Cooperative System between Devices to Construct Internet of Things",
+   "year": 2015,
+   "doi": "https://doi.org/10.14257/ijunesst.2015.8.10.33",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ],
+   "version_of": "W2546229763"
+  },
+  "W581141400": {
+   "title": "Task allocation in the Internet of Things",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7147017982": {
+   "title": "Designing cross-domain semantic Web of things applications",
+   "year": 2015,
+   "doi": "https://doi.org/10.70675/ab8fcb3dz8e47z4cecz98f7z6bf7bff82f58",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7147045219": {
+   "title": "Système de gestion de flux pour l'Internet des objets intelligents",
+   "year": 2015,
+   "doi": "https://doi.org/10.70675/03512dd0z7696z4f26zb807z7090e85635a2",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W7209598959": {
+   "title": "International Conference on the Applications of Computer Science and Mathematics in Architecture and Civil Engineering : July 20 - 22 2015, Bauhaus-University Weimar",
+   "year": 2015,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W177216550": {
+   "title": "Service-Oriented Middleware for the Large-Scale Mobile Internet of Things",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W1828393050": {
+   "title": "Characterization of Hard and Soft Sources of Information: a Practical Illustration",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2171306738": {
+   "title": "Semantic Modelling of Smart City Data",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
     "compton-2012"
    ]
   },
   "W2274925208": {
    "title": "Design of a Semantic and Holistic Architecture for Sensor Data Integration",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W23390188": {
+   "title": "Towards Interoperable IoT Deployments inSmart Cities - How project VITAL enables smart, secure and cost- effective cities",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2460576624": {
+   "title": "Offshore Wind Data Integration",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2963489232": {
+   "title": "Semantic-based Detection of Segment Outliers and Unusual Events for Wireless Sensor Networks",
+   "year": 2014,
+   "doi": "https://doi.org/10.48550/arxiv.1411.2188",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2963840787": {
+   "title": "Integrating Heterogeneous Building and Periphery Data Models at the District Level: The NIM Approach",
+   "year": 2014,
+   "doi": "https://doi.org/10.48550/arxiv.1412.2961",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W3025958678": {
+   "title": "Intelligent Communication and Information Processing for Cyber-Physical Data.",
    "year": 2014,
    "doi": null,
    "found_by": [
@@ -324,12 +3671,310 @@
     "compton-2012"
    ]
   },
+  "W7133384952": {
+   "title": "Semantic indexing method in internet of things",
+   "year": 2014,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W85891256": {
+   "title": "Physical-Cyber-Social Computing (Dagstuhl Reports 13402)",
+   "year": 2014,
+   "doi": "https://doi.org/10.4230/dagrep.3.9.245",
+   "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012"
+   ]
+  },
+  "W160609602": {
+   "title": "Representation of Integration Profiles Using an Ontology",
+   "year": 2013,
+   "doi": "https://doi.org/10.1007/978-3-642-37988-8_13",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1897430890": {
+   "title": "Integración de Fuentes con Información de Contexto y Sistemas Interactivos",
+   "year": 2013,
+   "doi": "https://doi.org/10.20868/upm.thesis.22332",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1968164389": {
+   "title": "Sensor Search Techniques for Sensing as a Service Architecture for the Internet of Things",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/jsen.2013.2282292",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1979719735": {
+   "title": "A framework for data quality handling in enterprise service bus",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/intech.2013.6653640",
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2023713448": {
+   "title": "Integrating the Physical World with the Internet -- A Concept Evaluation",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/soca.2013.42",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2047403697": {
+   "title": "Pervasive Sensing: Addressing the Heterogeneity Problem",
+   "year": 2013,
+   "doi": "https://doi.org/10.1088/1742-6596/450/1/012044",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2068313880": {
+   "title": "A sensor capability information model under Geospatial Sensor Web environment",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/argo-geoinformatics.2013.6621954",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2141335323": {
+   "title": "Context-Aware Sensor Search, Selection and Ranking Model for Internet of Things Middleware",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/mdm.2013.46",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2161570464": {
+   "title": "Decision Support using Linked, Social, and Sensor Data",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2217492059": {
+   "title": "Towards diagrammatic ontology patterns",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2298585830": {
+   "title": "Ontology design and management for eCare services",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2529925779": {
+   "title": "SemSOS : an Architecture for Query, Insertion, and Discovery for Semantic Sensor Networks",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "sso-2010",
+    "compton-2012"
+   ]
+  },
+  "W2546971795": {
+   "title": "Study on the ontology-base context-aware and reasoning model of IOT",
+   "year": 2013,
+   "doi": "https://doi.org/10.1109/anthology.2013.6785068",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W4319777104": {
+   "title": "A Machine-to-Machine Architecture to Merge Semantic Sensor Measurements",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ],
+   "version_of": "W2136780978"
+  },
+  "W79290903": {
+   "title": "A Semantic Situation Awareness Framework for Indoor Cyber-Physical Systems",
+   "year": 2013,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012"
+   ]
+  },
+  "W8263103": {
+   "title": "Παραγωγή σημασιολογικού περιεχομένου από δομημένες και ημιδομημένες πηγές δεδομένων",
+   "year": 2013,
+   "doi": "https://doi.org/10.12681/eadd/29105",
+   "found_by": [
+    "ssn-xg-report-2011",
+    "compton-2012"
+   ]
+  },
+  "W1483408550": {
+   "title": "A Distributed Hybrid Matchmaker for IoT Services",
+   "year": 2012,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W167046321": {
+   "title": "An Ontology-Based IoT Resource Model for Resources Evolution and Reverse Evolution",
+   "year": 2012,
+   "doi": "https://doi.org/10.1007/978-3-642-34321-6_62",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W1988964766": {
+   "title": "Agilely Assigning Sensing Assets to Mission Tasks in a Coalition Context",
+   "year": 2012,
+   "doi": "https://doi.org/10.1109/mis.2012.86",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2079514836": {
+   "title": "System of systems information interoperability using a linked dataspace",
+   "year": 2012,
+   "doi": "https://doi.org/10.1109/sysose.2012.6384200",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2086579594": {
+   "title": "Semantic mediation on the Sensor Web",
+   "year": 2012,
+   "doi": "https://doi.org/10.1109/igarss.2012.6350717",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
   "W2115915072": {
    "title": "Towards a semantically enhanced control architecture",
    "year": 2012,
    "doi": "https://doi.org/10.1109/isic.2012.6398273",
    "found_by": [
     "w3c-rec-2017"
+   ]
+  },
+  "W2125282740": {
+   "title": "Identifying content and levels of representation in scientific data",
+   "year": 2012,
+   "doi": "https://doi.org/10.1002/meet.14504901199",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2478323301": {
+   "title": "A framework for acquiring semantic sensor descriptions",
+   "year": 2012,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W2741307009": {
+   "title": "FRAMESELF: A generic autonomic framework for self-management of distributed systems -Application on the self-configuration of M2M architecture using semantic and ontology",
+   "year": 2012,
+   "doi": null,
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W64887074": {
+   "title": "Semantic Data Management (Dagstuhl Seminar 12171)",
+   "year": 2012,
+   "doi": "https://doi.org/10.4230/dagrep.2.4.39",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W7239474492": {
+   "title": "Short Paper: An Ontology Design Pattern for Spatial Data Quality Characterization in the Semantic Sensor Web",
+   "year": 2012,
+   "doi": null,
+   "found_by": [
+    "sso-2010",
+    "compton-2012"
+   ],
+   "version_of": "W2394705272"
+  },
+  "W78351435": {
+   "title": "Semantic Aspects of EarthCube",
+   "year": 2012,
+   "doi": "https://doi.org/10.13016/m2n29pb2c",
+   "found_by": [
+    "compton-2012"
+   ]
+  },
+  "W1497284155": {
+   "title": "Demonstration: SECURE -- semantics empowered resCUe environment",
+   "year": 2011,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2071265992": {
+   "title": "The Green Computing Observatory: A Data Curation Approach for Green IT",
+   "year": 2011,
+   "doi": "https://doi.org/10.1109/dasc.2011.137",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2107182568": {
+   "title": "Real Time Semantic Analysis of Streaming Sensor Data",
+   "year": 2011,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2122803056": {
+   "title": "Crowdsourcing, citizen sensing and sensor web technologies for public and environmental health surveillance and crisis management: trends, OGC standards and application examples",
+   "year": 2011,
+   "doi": "https://doi.org/10.1186/1476-072x-10-67",
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2296246693": {
+   "title": "Automated context learning in ubiquitous computing environments",
+   "year": 2011,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2774255071": {
+   "title": "StarFL : a new metadata language for sensor descriptions : or : why do we need yet another metadata language for sensor descriptions",
+   "year": 2011,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011"
+   ]
+  },
+  "W2802301083": {
+   "title": "The nature of human activities : interpreting moving objects in context : powerpoint",
+   "year": 2010,
+   "doi": null,
+   "found_by": [
+    "ssn-xg-report-2011",
+    "sso-2010"
    ]
   }
  }

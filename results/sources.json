@@ -1,35 +1,44 @@
 {
  "harvest": "2026-11-07T1353",
  "s2_citing": 2397,
- "in_openalex": 1806,
- "not_in_openalex": 591,
+ "in_openalex": 2025,
+ "not_in_openalex": 348,
+ "not_in_openalex_papers": 372,
+ "not_in_openalex_with_text": 38,
+ "not_in_openalex_with_text_by_stratum": {
+  "A": 12,
+  "B": 12,
+  "C": 14
+ },
+ "candidate_works": 2740,
+ "candidate_works_not_in_s2": 733,
  "not_in_openalex_by_stratum": {
-  "A": 177,
-  "B": 136,
-  "C": 278
+  "A": 83,
+  "B": 77,
+  "C": 188
  },
  "citation_records": 2905,
  "with_contexts": 1597,
  "per_seed": {
   "ssn-xg-report-2011": {
    "s2": 197,
-   "in_openalex": 124,
-   "not_in_openalex": 73
+   "in_openalex": 157,
+   "not_in_openalex": 40
   },
   "sso-2010": {
    "s2": 175,
-   "in_openalex": 131,
-   "not_in_openalex": 44
+   "in_openalex": 142,
+   "not_in_openalex": 33
   },
   "compton-2012": {
    "s2": 1573,
-   "in_openalex": 1263,
-   "not_in_openalex": 310
+   "in_openalex": 1372,
+   "not_in_openalex": 201
   },
   "cox-2017-oosf": {
    "s2": 102,
-   "in_openalex": 36,
-   "not_in_openalex": 66
+   "in_openalex": 41,
+   "not_in_openalex": 61
   },
   "w3c-rec-2017": {
    "s2": "not found",
@@ -43,8 +52,8 @@
   },
   "janowicz-2019": {
    "s2": 555,
-   "in_openalex": 428,
-   "not_in_openalex": 127
+   "in_openalex": 491,
+   "not_in_openalex": 64
   },
   "janowicz-2018-ssrn": {
    "s2": "not found",
@@ -53,13 +62,13 @@
   },
   "haller-2019": {
    "s2": 278,
-   "in_openalex": 208,
-   "not_in_openalex": 70
+   "in_openalex": 249,
+   "not_in_openalex": 29
   },
   "taylor-2019-revamped": {
    "s2": 25,
-   "in_openalex": 10,
-   "not_in_openalex": 15
+   "in_openalex": 20,
+   "not_in_openalex": 5
   }
  }
 }

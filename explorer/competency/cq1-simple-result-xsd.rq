@@ -1,0 +1,17 @@
+# question: Which works write the value of sosa:hasSimpleResult as a literal with an XSD datatype, which datatype, in which year and domain?
+# group: form
+# The forms are read by script in the full texts (slr:simpleResultForm, scripts/usage_patterns.py):
+# SKOS concepts of the code list slr:codes-forms, whose notation is the form; the domain is the
+# code of the language model, when it gave one.
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?work ?title ?year ?form ?domain WHERE {
+  ?work slr:simpleResultForm/skos:notation ?form .
+  FILTER (STRSTARTS(?form, "xsd:"))
+  OPTIONAL { ?work fabio:hasPublicationYear ?year }
+  OPTIONAL { ?work dcterms:title ?title }
+  OPTIONAL { ?d slr:about ?work ; slr:question slr:q-domain ; slr:value ?domain }
+}
+ORDER BY ?form ?year

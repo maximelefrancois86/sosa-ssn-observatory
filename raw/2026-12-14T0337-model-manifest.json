@@ -1,0 +1,1061 @@
+{
+ "stamp": "2026-12-14T0337",
+ "script": "model_code.py 1",
+ "set": "abstracts",
+ "sample": null,
+ "model": {
+  "id": "claude-sonnet-5-5",
+  "api": "Anthropic Message Batches API, anthropic-version 2023-06-01",
+  "max_tokens": 32000,
+  "effort": "medium",
+  "output_tokens_estimate": 1500,
+  "prompt": "protocol/model-prompt.md"
+ },
+ "price": {
+  "input": 1.0,
+  "output": 5.0,
+  "cache_write": 1.25,
+  "cache_read": 0.05,
+  "source": "platform.claude.com/docs/en/about-claude/pricing (read on 2026-11-13): Sonnet 5.5 2 / 10 dollars per million input / output tokens, 5-minute cache writes 2.50, cache hits 0.10, batch 1 / 5; the full 1M context at standard price"
+ },
+ "system_sha256": "7845223beedc24befb7dd3500cfe109b75b9240562472417207b7c2365250db1",
+ "schema_sha256": "ecdd14ce8ab0e541a38515db269f8fa3616445648accc44c032bdbb9b3427a1f",
+ "system_words": 3178,
+ "requests": 114,
+ "estimate": {
+  "input_tokens": 72468,
+  "system_tokens": 12076,
+  "output_tokens": 171000,
+  "dollars": 1.01,
+  "long_prompt_tokens": 0,
+  "how": "2.4 tokens per word, 1,500 output tokens per work (thinking included)"
+ },
+ "works": [
+  {
+   "item": "openalex:W2801353967",
+   "custom_id": "openalex-W2801353967",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 146,
+   "basis": "abstract",
+   "body_sha256": "6499438c9f7bbba0b94fa2af06841b8f1eb77ce7f6cf70f3b907f7cb0610f6fb"
+  },
+  {
+   "item": "openalex:W2802305073",
+   "custom_id": "openalex-W2802305073",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 302,
+   "basis": "abstract",
+   "body_sha256": "191800b42e8b2733618e59536a38f1177b8fb1cef296054f4c3ec188730c8946"
+  },
+  {
+   "item": "openalex:W2805308507",
+   "custom_id": "openalex-W2805308507",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 334,
+   "basis": "abstract",
+   "body_sha256": "3368c41d343bfb1ed3d9c105afc46368353b7ae27eec55deec828dc6f20391dd"
+  },
+  {
+   "item": "openalex:W2809070348",
+   "custom_id": "openalex-W2809070348",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 166,
+   "basis": "abstract",
+   "body_sha256": "89155885c91ebc152cead9aa89c6ccec7c6730d65073ea269ae8a4256a428a23"
+  },
+  {
+   "item": "openalex:W2884489647",
+   "custom_id": "openalex-W2884489647",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 125,
+   "basis": "abstract",
+   "body_sha256": "3aa47d6089364624634cc836725ee1c81f6c86aea12a8c5175b9a810390d973c"
+  },
+  {
+   "item": "openalex:W2885673738",
+   "custom_id": "openalex-W2885673738",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 150,
+   "basis": "abstract",
+   "body_sha256": "fe89b5d427a60baddede3cbd6248ed34acc7fba1aa930e5a8ff7fd7b89183e76"
+  },
+  {
+   "item": "openalex:W2887941287",
+   "custom_id": "openalex-W2887941287",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 133,
+   "basis": "abstract",
+   "body_sha256": "8bbfccc7da4b56d46a3d6fc78eb17df5df3051164013226a8ab694760cdf29d2"
+  },
+  {
+   "item": "openalex:W2892553995",
+   "custom_id": "openalex-W2892553995",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 157,
+   "basis": "abstract",
+   "body_sha256": "a4d0b1e56b54accf484b82b33500e63e6ba0b1db3b058dd2aaff8faaaf9034ed"
+  },
+  {
+   "item": "openalex:W2899977970",
+   "custom_id": "openalex-W2899977970",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 625,
+   "basis": "abstract",
+   "body_sha256": "020e9fce089884e659a9e36b2f330b4fb4c031f55bbe15455e3ff824cdb293bc"
+  },
+  {
+   "item": "openalex:W2902177037",
+   "custom_id": "openalex-W2902177037",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 301,
+   "basis": "abstract",
+   "body_sha256": "0c3e7363fc3754984b129e301a3347ed6aad648299fcfa36b26352e63ae3bf6f"
+  },
+  {
+   "item": "openalex:W2906466447",
+   "custom_id": "openalex-W2906466447",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 172,
+   "basis": "abstract",
+   "body_sha256": "369bced1ecad08f45d2e665423aea892f703b8f7c4458b9f279103a9faedc145"
+  },
+  {
+   "item": "openalex:W2911963029",
+   "custom_id": "openalex-W2911963029",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 232,
+   "basis": "abstract",
+   "body_sha256": "d9dcd765aafcc5ad2bf2eee87a890d84e22c22306e13acc093a981345a82f359"
+  },
+  {
+   "item": "openalex:W2931209196",
+   "custom_id": "openalex-W2931209196",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 420,
+   "basis": "abstract",
+   "body_sha256": "2325c08e0a58477a3bdc62b79fe8dc4b79e7e78af6643de9180919ba1a5d7d4d"
+  },
+  {
+   "item": "openalex:W2941940013",
+   "custom_id": "openalex-W2941940013",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 57,
+   "basis": "abstract",
+   "body_sha256": "24a3f11124782994115fd191f82a264fd8d4f7f3e01ac2098d753c78ef510b4d"
+  },
+  {
+   "item": "openalex:W2945367763",
+   "custom_id": "openalex-W2945367763",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 289,
+   "basis": "abstract",
+   "body_sha256": "00425b16b28d664e9166a01e8527770101e7d9c8876e2c8b4b0df64efd7171bf"
+  },
+  {
+   "item": "openalex:W2945741995",
+   "custom_id": "openalex-W2945741995",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 224,
+   "basis": "abstract",
+   "body_sha256": "3601d405048ae4c016b2b95e86387e8b88b1793a17fc694e1e88568a15394640"
+  },
+  {
+   "item": "openalex:W2949185991",
+   "custom_id": "openalex-W2949185991",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 325,
+   "basis": "abstract",
+   "body_sha256": "894083b1035b0daee3c5ff1218de1ed6080284dc0bb469649b7c9e9e040d48cb"
+  },
+  {
+   "item": "openalex:W2949501946",
+   "custom_id": "openalex-W2949501946",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 565,
+   "basis": "abstract",
+   "body_sha256": "2d6c3799167a2657ef032cf5ef4acfb44fd87aa87d9aeb59dd278e04528c07c2"
+  },
+  {
+   "item": "openalex:W2963607264",
+   "custom_id": "openalex-W2963607264",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 208,
+   "basis": "abstract",
+   "body_sha256": "9087f302b2cca9f1aad35dcf9ffba9b649f139934ac0eebcc8fc6da835c41f34"
+  },
+  {
+   "item": "openalex:W2963874585",
+   "custom_id": "openalex-W2963874585",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 154,
+   "basis": "abstract",
+   "body_sha256": "7ffef41589764387921314b2c1c32df5a5a2ec9aa401db642545fa272084efc9"
+  },
+  {
+   "item": "openalex:W2964005690",
+   "custom_id": "openalex-W2964005690",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 138,
+   "basis": "abstract",
+   "body_sha256": "7009bca70eb9738161186057c7c809460722753b722d2e46dcc76a3bbdd6eb8b"
+  },
+  {
+   "item": "openalex:W2964231257",
+   "custom_id": "openalex-W2964231257",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 1077,
+   "basis": "abstract",
+   "body_sha256": "0ec4352ce8b2a7043491ba767c0e2e13d12dd6f63e89971ed97353ec9833ffc3"
+  },
+  {
+   "item": "openalex:W2966786007",
+   "custom_id": "openalex-W2966786007",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 212,
+   "basis": "abstract",
+   "body_sha256": "41c9c305c16e8f4f6fd9b202a3c4bbfa85601a0300130b0075027c1d6b122b90"
+  },
+  {
+   "item": "openalex:W2969163331",
+   "custom_id": "openalex-W2969163331",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 207,
+   "basis": "abstract",
+   "body_sha256": "57b4f1969e5cee9e561b09856d6bc61fb9ec11ee0b274db2151e55226a8756ee"
+  },
+  {
+   "item": "openalex:W2972479481",
+   "custom_id": "openalex-W2972479481",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 619,
+   "basis": "abstract",
+   "body_sha256": "0d2c40df59673403b394fbf59ae22439cc1ccea4e7daae37549d8e5ed5076058"
+  },
+  {
+   "item": "openalex:W2974436904",
+   "custom_id": "openalex-W2974436904",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 391,
+   "basis": "abstract",
+   "body_sha256": "4f2b34ab90972c1da273d447cf28382ece7cde3b9333bec4f9ae7afe90658e69"
+  },
+  {
+   "item": "openalex:W2980428376",
+   "custom_id": "openalex-W2980428376",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 122,
+   "basis": "abstract",
+   "body_sha256": "28c9f5bb6324ead6ea73eaf4412ce543f2c1b905d8969973605e33f946f1ed05"
+  },
+  {
+   "item": "openalex:W2981016021",
+   "custom_id": "openalex-W2981016021",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 144,
+   "basis": "abstract",
+   "body_sha256": "8f3277d2430d3221644fc2b6e259fbab56050efcba54bb34cffab12193f624d1"
+  },
+  {
+   "item": "openalex:W2987339480",
+   "custom_id": "openalex-W2987339480",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 388,
+   "basis": "abstract",
+   "body_sha256": "e0855a43af305f3acd00974708d46b261c70d479d1539ac528beb9db71d2e823"
+  },
+  {
+   "item": "openalex:W2988429021",
+   "custom_id": "openalex-W2988429021",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 391,
+   "basis": "abstract",
+   "body_sha256": "81d4a21c920db9611c083c868ff9b09b51b26dc7544a63a2cef4d8af13010833"
+  },
+  {
+   "item": "openalex:W2990792659",
+   "custom_id": "openalex-W2990792659",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 124,
+   "basis": "abstract",
+   "body_sha256": "75a708a7848d00746702d4a209c364f58a4f7bbf502990a34a5835b8d827f414"
+  },
+  {
+   "item": "openalex:W2991989975",
+   "custom_id": "openalex-W2991989975",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 157,
+   "basis": "abstract",
+   "body_sha256": "484ac7ccdf62580bb37551b633731686b7da2a4d90eff3025f12ca968ea87f1a"
+  },
+  {
+   "item": "openalex:W2999335778",
+   "custom_id": "openalex-W2999335778",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 137,
+   "basis": "abstract",
+   "body_sha256": "e314578b0e556a2f52b968c5ff39fc45ff3c3911f5618d75604758a193d2828f"
+  },
+  {
+   "item": "openalex:W3002654461",
+   "custom_id": "openalex-W3002654461",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 100,
+   "basis": "abstract",
+   "body_sha256": "f4ec126877631f7129a94db315d94e14fe30c4507cf9d96b13b4d5a194e41766"
+  },
+  {
+   "item": "openalex:W3006432064",
+   "custom_id": "openalex-W3006432064",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 385,
+   "basis": "abstract",
+   "body_sha256": "51c70915d9298d987db5b9e3a6bf501049e38c138860196c6a64b331c3bbf7f7"
+  },
+  {
+   "item": "openalex:W3008719495",
+   "custom_id": "openalex-W3008719495",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 260,
+   "basis": "abstract",
+   "body_sha256": "5b6bc765316a0e90343645a2796d9fe2ed9175c8fc9987366055f55ef494ea14"
+  },
+  {
+   "item": "openalex:W3008923085",
+   "custom_id": "openalex-W3008923085",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 378,
+   "basis": "abstract",
+   "body_sha256": "8d1679c1aeb20b4d95ea82c92757ab00aa06a774480a8d1c4aaa06686bd002cd"
+  },
+  {
+   "item": "openalex:W3011577312",
+   "custom_id": "openalex-W3011577312",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 190,
+   "basis": "abstract",
+   "body_sha256": "9eb21b23fdfbae79fabdc4ca4221d25d609831a82c70a93f5bd3bd7b4a3d3908"
+  },
+  {
+   "item": "openalex:W3039955730",
+   "custom_id": "openalex-W3039955730",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 350,
+   "basis": "abstract",
+   "body_sha256": "9fb2580a3de7afa636be8b4566c2697c9ca357a76b77e743432a323c6b3c0524"
+  },
+  {
+   "item": "openalex:W3082300565",
+   "custom_id": "openalex-W3082300565",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 565,
+   "basis": "abstract",
+   "body_sha256": "3ac90880abce071439ea9b5b2774ac2ffff0c48c523a60e607a9dcd2b131cced"
+  },
+  {
+   "item": "openalex:W3112686520",
+   "custom_id": "openalex-W3112686520",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 122,
+   "basis": "abstract",
+   "body_sha256": "268a12002963d5a42d77fa27bc0fa42e993cd1ac09b2708e6827e0f659ffdfd3"
+  },
+  {
+   "item": "openalex:W3120061314",
+   "custom_id": "openalex-W3120061314",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 292,
+   "basis": "abstract",
+   "body_sha256": "30bf439a4700ef62f059539b76a8a4520f6223ee1fd45990ace140640d150082"
+  },
+  {
+   "item": "openalex:W3121986036",
+   "custom_id": "openalex-W3121986036",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 71,
+   "basis": "abstract",
+   "body_sha256": "00e067b8ec9712855615e71556d4455d1e66d00e0902805db2066be3cf9c6a76"
+  },
+  {
+   "item": "openalex:W3144585386",
+   "custom_id": "openalex-W3144585386",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 321,
+   "basis": "abstract",
+   "body_sha256": "91864156a8f9c11e82a085e71b2a4e28de99009019dad2e5d14ff8c5dadc2159"
+  },
+  {
+   "item": "openalex:W3157373137",
+   "custom_id": "openalex-W3157373137",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 292,
+   "basis": "abstract",
+   "body_sha256": "f4c427d43b8fe64193132309b0de0dbc7920ce2eb81f85f5d393bf523a206d60"
+  },
+  {
+   "item": "openalex:W3172482970",
+   "custom_id": "openalex-W3172482970",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 489,
+   "basis": "abstract",
+   "body_sha256": "29e67798b2cf92b478cc48d734874585721a39bbc813bd51218ca5fb24ba3cb6"
+  },
+  {
+   "item": "openalex:W3183692070",
+   "custom_id": "openalex-W3183692070",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 289,
+   "basis": "abstract",
+   "body_sha256": "d164463dfd3f04482ad18b1737e0d8424ce75cd0470c86a4c5874c047e1b3b8b"
+  },
+  {
+   "item": "openalex:W3201094530",
+   "custom_id": "openalex-W3201094530",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 246,
+   "basis": "abstract",
+   "body_sha256": "0810823386b0da0bcdb1be78af16454240b75fd11b19e733e280a4ae199fc051"
+  },
+  {
+   "item": "openalex:W3209171994",
+   "custom_id": "openalex-W3209171994",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 729,
+   "basis": "abstract",
+   "body_sha256": "de8a0ba49fe2ab15a0121fdecc65f7ed041fe42f055beb8b0a2ff8738d26fed8"
+  },
+  {
+   "item": "openalex:W4206687269",
+   "custom_id": "openalex-W4206687269",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 40,
+   "basis": "abstract",
+   "body_sha256": "0bc666cc69130c5a7136c8289169e9cfcc1867ce962dc2449ba26ee96d0ee56a"
+  },
+  {
+   "item": "openalex:W4206857894",
+   "custom_id": "openalex-W4206857894",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 118,
+   "basis": "abstract",
+   "body_sha256": "8bab303f957e2bd1a0d6c45481b3175854e1e6f27001bfa5fe60c230278f1eab"
+  },
+  {
+   "item": "openalex:W4211028193",
+   "custom_id": "openalex-W4211028193",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 234,
+   "basis": "abstract",
+   "body_sha256": "acc408c24505e22f541161dc18958002c5d7173a19712d2af2a8e1a91cd35586"
+  },
+  {
+   "item": "openalex:W4224327115",
+   "custom_id": "openalex-W4224327115",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 174,
+   "basis": "abstract",
+   "body_sha256": "a0d17cfeae4ff0798a4599ffd9c4260bea992d57c41001efd3a9295cd33f0455"
+  },
+  {
+   "item": "openalex:W4229058306",
+   "custom_id": "openalex-W4229058306",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 177,
+   "basis": "abstract",
+   "body_sha256": "eaf4d89f94ecf6cb311bd189f6a25df4b9b75d4da7f4e340bbff78729f78c801"
+  },
+  {
+   "item": "openalex:W4289766031",
+   "custom_id": "openalex-W4289766031",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 129,
+   "basis": "abstract",
+   "body_sha256": "07fc8cd565d11c7be8131b797b2dafef846af78189945bb1d5ed325f3152959a"
+  },
+  {
+   "item": "openalex:W4294076808",
+   "custom_id": "openalex-W4294076808",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 163,
+   "basis": "abstract",
+   "body_sha256": "a0d17cfeae4ff0798a4599ffd9c4260bea992d57c41001efd3a9295cd33f0455"
+  },
+  {
+   "item": "openalex:W4295997665",
+   "custom_id": "openalex-W4295997665",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 147,
+   "basis": "abstract",
+   "body_sha256": "d2ad82c166234809e8f0dbe6c702138e40ebc7aebb9a05323f7b7b786e617d7b"
+  },
+  {
+   "item": "openalex:W4310490258",
+   "custom_id": "openalex-W4310490258",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 316,
+   "basis": "abstract",
+   "body_sha256": "ee36e2975765a61dda6273cfb44591ef8717e74bb357197a55747f62b0059af7"
+  },
+  {
+   "item": "openalex:W4311148875",
+   "custom_id": "openalex-W4311148875",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 125,
+   "basis": "abstract",
+   "body_sha256": "4cf074c51d10543e61a4bb06d4a11a72942eb29988b77f4fa9ceae7ccb762c9c"
+  },
+  {
+   "item": "openalex:W4317677437",
+   "custom_id": "openalex-W4317677437",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 636,
+   "basis": "abstract",
+   "body_sha256": "b5487cd5a90c64f5110721b13aea3fef2ff7232fe8c146e5ac689416c4982817"
+  },
+  {
+   "item": "openalex:W4321383990",
+   "custom_id": "openalex-W4321383990",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 23,
+   "basis": "abstract",
+   "body_sha256": "c6b3ed1b1e01d018b1a3613600b45e9ad4d2b56447004ac4dee0aa4b6ab37b95"
+  },
+  {
+   "item": "openalex:W4382997491",
+   "custom_id": "openalex-W4382997491",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 33,
+   "basis": "abstract",
+   "body_sha256": "ece8c4407dbcf8ede4ee98140b25b9629c6a505044382deb01c32394d9df9847"
+  },
+  {
+   "item": "openalex:W4384492675",
+   "custom_id": "openalex-W4384492675",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 279,
+   "basis": "abstract",
+   "body_sha256": "6b17fe339a50a49cbfbd2c4333b4422e17a3c8f4e61d81373ab0671759c131d6"
+  },
+  {
+   "item": "openalex:W4385236250",
+   "custom_id": "openalex-W4385236250",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 153,
+   "basis": "abstract",
+   "body_sha256": "114045a02381b4014e823845cfe0690b8a988c482a4501d25d1991499b6bc3cc"
+  },
+  {
+   "item": "openalex:W4387412795",
+   "custom_id": "openalex-W4387412795",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 184,
+   "basis": "abstract",
+   "body_sha256": "1f957e3d07d2d1fe178b7dc3be335f779f059c10a413c68a2ab6836359a1ec11"
+  },
+  {
+   "item": "openalex:W4390970317",
+   "custom_id": "openalex-W4390970317",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 163,
+   "basis": "abstract",
+   "body_sha256": "ca274a28f1165b67ce05d1558f8b97e4735a32a900fbad7706d548ba4639a5c7"
+  },
+  {
+   "item": "openalex:W4392339810",
+   "custom_id": "openalex-W4392339810",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 272,
+   "basis": "abstract",
+   "body_sha256": "193aa557bfb343dbe61fb8f6aa3a80fc9531848a45930c42dfcb63df0b81d12a"
+  },
+  {
+   "item": "openalex:W4392498562",
+   "custom_id": "openalex-W4392498562",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 869,
+   "basis": "abstract",
+   "body_sha256": "488e8f3960c3e241eda1941eb9db2ab26cf33209cf1a4d46607b6e428a388d4f"
+  },
+  {
+   "item": "openalex:W4393351999",
+   "custom_id": "openalex-W4393351999",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 215,
+   "basis": "abstract",
+   "body_sha256": "a17ef5c17749bf7e015a70ff6e0e0f5851495db9aaf369ace06b133bbc74993e"
+  },
+  {
+   "item": "openalex:W4396566260",
+   "custom_id": "openalex-W4396566260",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 562,
+   "basis": "abstract",
+   "body_sha256": "a48ae01a3797f8c5a40b0ace8c7290f3c59104233ccb7a35db8a729a9abeba8a"
+  },
+  {
+   "item": "openalex:W4396684870",
+   "custom_id": "openalex-W4396684870",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 281,
+   "basis": "abstract",
+   "body_sha256": "9b8aa86e090ca4163bde6b7c20a45826484a73ad2ce906ba1ec3c6f4b9cd6095"
+  },
+  {
+   "item": "openalex:W4400431942",
+   "custom_id": "openalex-W4400431942",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 516,
+   "basis": "abstract",
+   "body_sha256": "cd41180612eaefbe94634e3decb89c1d2e6ac202a9ecca7b494a484d96003aea"
+  },
+  {
+   "item": "openalex:W4401459409",
+   "custom_id": "openalex-W4401459409",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 116,
+   "basis": "abstract",
+   "body_sha256": "be786b8fd5758064a0dfc874b265007dda75f8c41afab3bb2b88ce044ba016a9"
+  },
+  {
+   "item": "openalex:W4401933811",
+   "custom_id": "openalex-W4401933811",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 292,
+   "basis": "abstract",
+   "body_sha256": "92067259497864fd10c9dd897d83d8ee057cbba957536040fb77fe3e436bb56a"
+  },
+  {
+   "item": "openalex:W4403048311",
+   "custom_id": "openalex-W4403048311",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 328,
+   "basis": "abstract",
+   "body_sha256": "327734022eca5d78e19ae0ef522e93a91785c657d522b979d762edfce66ff4a7"
+  },
+  {
+   "item": "openalex:W4403317254",
+   "custom_id": "openalex-W4403317254",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 1123,
+   "basis": "abstract",
+   "body_sha256": "46737bea33791a7b0cf518a154771bc1d6ee1cb027aced50259efd3bb4be8c5a"
+  },
+  {
+   "item": "openalex:W4404162363",
+   "custom_id": "openalex-W4404162363",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 139,
+   "basis": "abstract",
+   "body_sha256": "e76faca18c570aabd505dcfb3f930068a17c3db2c0b08d5ec9a4337e536f7aef"
+  },
+  {
+   "item": "openalex:W4404432556",
+   "custom_id": "openalex-W4404432556",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 130,
+   "basis": "abstract",
+   "body_sha256": "2bce9cab1c53b21808c771cef2bf217c9e7f98d13886fe0744405e73a2ec4d2b"
+  },
+  {
+   "item": "openalex:W4407054577",
+   "custom_id": "openalex-W4407054577",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 139,
+   "basis": "abstract",
+   "body_sha256": "1b74f03fdd36c2480271b21d28dd8dee3bb7eda43d038f0b2716ae635a089b32"
+  },
+  {
+   "item": "openalex:W4413862977",
+   "custom_id": "openalex-W4413862977",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 119,
+   "basis": "abstract",
+   "body_sha256": "1d533e80f7e7eebbcff486d7eb7e3f3d03a1fcbb7e464bb7ab2353a8840f8765"
+  },
+  {
+   "item": "openalex:W4415025860",
+   "custom_id": "openalex-W4415025860",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 207,
+   "basis": "abstract",
+   "body_sha256": "9eccef2ba52b07017026166ecb92d52c0d2da48cc62efcfeacc484639e1abe74"
+  },
+  {
+   "item": "openalex:W6980225445",
+   "custom_id": "openalex-W6980225445",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 169,
+   "basis": "abstract",
+   "body_sha256": "98bdc6a3d4b42c1916d20466af0b191a1cca4cc49734f8dc6c56f7508de47b80"
+  },
+  {
+   "item": "openalex:W7114802657",
+   "custom_id": "openalex-W7114802657",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 217,
+   "basis": "abstract",
+   "body_sha256": "44501afff201ca660839f230a3be6c7ba24f4fb1e6ec39b7587a6af267573b75"
+  },
+  {
+   "item": "openalex:W7115396973",
+   "custom_id": "openalex-W7115396973",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 303,
+   "basis": "abstract",
+   "body_sha256": "283039b54e399853fabc14f8263ea62001137391855b734ba93a68339bcd5056"
+  },
+  {
+   "item": "openalex:W7131654869",
+   "custom_id": "openalex-W7131654869",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 173,
+   "basis": "abstract",
+   "body_sha256": "81960fd059ae4542648e2839110fcc9a37b8096a9188fb900eb9be58f4da2e6e"
+  },
+  {
+   "item": "openalex:W7133954745",
+   "custom_id": "openalex-W7133954745",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 224,
+   "basis": "abstract",
+   "body_sha256": "a7bca8e0e2ef9b83271dcc0accd5941f388713b00ca5e049d5a2602f2fbe3ade"
+  },
+  {
+   "item": "openalex:W7140131847",
+   "custom_id": "openalex-W7140131847",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 205,
+   "basis": "abstract",
+   "body_sha256": "8dab514b8b5c2ac107b57fe85606f4f1a6fc372f539ff60304c8e3b5b5ea5439"
+  },
+  {
+   "item": "openalex:W7143286895",
+   "custom_id": "openalex-W7143286895",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 233,
+   "basis": "abstract",
+   "body_sha256": "87634fafe5af2cc984a1e58efed0a9b13a8659c433083a9ff32a49ad8dd5d1f7"
+  },
+  {
+   "item": "openalex:W7148833646",
+   "custom_id": "openalex-W7148833646",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 281,
+   "basis": "abstract",
+   "body_sha256": "49665b73433ed168b86bc18836c309d0ded70782300c2ce51110b6ecd4a0bae4"
+  },
+  {
+   "item": "openalex:W7148945882",
+   "custom_id": "openalex-W7148945882",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 257,
+   "basis": "abstract",
+   "body_sha256": "ef8e8417f9e0fa164b3bac4aee5b4e10d5fdfbc50445ba96331cc77beea4faf0"
+  },
+  {
+   "item": "openalex:W7151597457",
+   "custom_id": "openalex-W7151597457",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 621,
+   "basis": "abstract",
+   "body_sha256": "68f6b19c5ea4377d29ae4c6c526f838c8081186785a849052e41d826038cec13"
+  },
+  {
+   "item": "openalex:W7161737444",
+   "custom_id": "openalex-W7161737444",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 156,
+   "basis": "abstract",
+   "body_sha256": "1b2581c4f840433fafc2741e766786d8dd075f81651e2fcbec4a1feb3a116251"
+  },
+  {
+   "item": "openalex:W7164558769",
+   "custom_id": "openalex-W7164558769",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 179,
+   "basis": "abstract",
+   "body_sha256": "a770da6af4f2e668cfc29a4cd972c44387dfe326bf8f9e51a018ec0ed84f9723"
+  },
+  {
+   "item": "openalex:W7168173944",
+   "custom_id": "openalex-W7168173944",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 287,
+   "basis": "abstract",
+   "body_sha256": "4258f69024a22d59230b4524bb9198268b27bd660eb5eb50fa1e042c5dca4a92"
+  },
+  {
+   "item": "openalex:W7170151005",
+   "custom_id": "openalex-W7170151005",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 221,
+   "basis": "abstract",
+   "body_sha256": "8f0cdebd3693468f826029053239bab4f81ae65c3b43955bc5c56e995b4dc36b"
+  },
+  {
+   "item": "openalex:W7172511560",
+   "custom_id": "openalex-W7172511560",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 186,
+   "basis": "abstract",
+   "body_sha256": "55227b68721ee8ba1d2b0d03b25a28290f3b3b51774c06d84bce209c86173b3e"
+  },
+  {
+   "item": "openalex:W7200251100",
+   "custom_id": "openalex-W7200251100",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 346,
+   "basis": "abstract",
+   "body_sha256": "9a621f58c3db7fbde1e75f69a75a551b5d7d1702a7a97c01463caca3ad62d2d6"
+  },
+  {
+   "item": "openalex:W7202044618",
+   "custom_id": "openalex-W7202044618",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 250,
+   "basis": "abstract",
+   "body_sha256": "4f9caba5d3c4edc8f4281e9233844f73333af67805dcbd21721891cb77f52c37"
+  },
+  {
+   "item": "openalex:W7203703313",
+   "custom_id": "openalex-W7203703313",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 259,
+   "basis": "abstract",
+   "body_sha256": "8d7109e90c6c51852a309bede2ace0150d1412f232cdb1f39f8b6e0709dbee37"
+  },
+  {
+   "item": "openalex:W7204908133",
+   "custom_id": "openalex-W7204908133",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 359,
+   "basis": "abstract",
+   "body_sha256": "2cb542517073fb878d419998e5f73b8c603b48fac73bc2b215fd75ea8e3bd622"
+  },
+  {
+   "item": "openalex:W7211923623",
+   "custom_id": "openalex-W7211923623",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 197,
+   "basis": "abstract",
+   "body_sha256": "c076ed6079e40df1ab071c3c849cbaf0d64b8b1f1a66e95f890e626d57e5d06d"
+  },
+  {
+   "item": "openalex:W7212245583",
+   "custom_id": "openalex-W7212245583",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 179,
+   "basis": "abstract",
+   "body_sha256": "63cdf59dfa75fbfb4777784d42a00f824f04bb1fbb476b6a7e824ca99afaad1b"
+  },
+  {
+   "item": "openalex:W7214767641",
+   "custom_id": "openalex-W7214767641",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 173,
+   "basis": "abstract",
+   "body_sha256": "d5ac194d061817126ce70a7c6486485b00c273c60ecfc744fced4d8890481117"
+  },
+  {
+   "item": "openalex:W7215114051",
+   "custom_id": "openalex-W7215114051",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 340,
+   "basis": "abstract",
+   "body_sha256": "4b70c9b48470e021b44e023b6e8e73d471f471d868113c6e1189d83427819235"
+  },
+  {
+   "item": "openalex:W7217177120",
+   "custom_id": "openalex-W7217177120",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 30,
+   "basis": "abstract",
+   "body_sha256": "9c5a1d7a437093f6f4b0d81832fa97d72e9b78666daaeef173831c36c158d348"
+  },
+  {
+   "item": "openalex:W7223097664",
+   "custom_id": "openalex-W7223097664",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 272,
+   "basis": "abstract",
+   "body_sha256": "6c01da3872746f1c5cdb5170e7f7dc4ab5244587e9de588427b7e6337792ab15"
+  },
+  {
+   "item": "openalex:W7225716441",
+   "custom_id": "openalex-W7225716441",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 149,
+   "basis": "abstract",
+   "body_sha256": "2fcb5f4a50410edb1f1b7a463585e852747df3cf6d99bf78f507b5de1814eed5"
+  },
+  {
+   "item": "openalex:W7225829222",
+   "custom_id": "openalex-W7225829222",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 311,
+   "basis": "abstract",
+   "body_sha256": "aec7d882a83e18fbc154943a96b347e7a8665d7438ff078da87a48ef61176073"
+  },
+  {
+   "item": "openalex:W7226031654",
+   "custom_id": "openalex-W7226031654",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 109,
+   "basis": "abstract",
+   "body_sha256": "100071cd8de4f00fc93b71ce7f84bb8f4a393495e19a5fd42ea826193d1dc3e0"
+  },
+  {
+   "item": "openalex:W7233744137",
+   "custom_id": "openalex-W7233744137",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 227,
+   "basis": "abstract",
+   "body_sha256": "a1ef6c9757ef7375fd0d0b581c49e95f21b9ae30c1ec58611a531ad00f85b55c"
+  },
+  {
+   "item": "openalex:W7234665056",
+   "custom_id": "openalex-W7234665056",
+   "stratum": "B",
+   "source": "abstract",
+   "words": 84,
+   "basis": "abstract",
+   "body_sha256": "2654d94962128b6fb486eec49365c291e008af5b107eb1857c88cdd5010a203d"
+  },
+  {
+   "item": "openalex:W7236231590",
+   "custom_id": "openalex-W7236231590",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 206,
+   "basis": "abstract",
+   "body_sha256": "e74d418833d0f9334b4d0c9815fe5fc34eef73fe03c0745551cd9cf10765cd80"
+  },
+  {
+   "item": "openalex:W7237025848",
+   "custom_id": "openalex-W7237025848",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 165,
+   "basis": "abstract",
+   "body_sha256": "9b05a122a6ebd635ca4f8f9be1117495bb1a65842bf499559b2678af2d4889c7"
+  },
+  {
+   "item": "openalex:W7238794465",
+   "custom_id": "openalex-W7238794465",
+   "stratum": "A",
+   "source": "abstract",
+   "words": 154,
+   "basis": "abstract",
+   "body_sha256": "81027a0e5ee93aaa6597710a2c33937ce13c1c648558f360865170758936c675"
+  }
+ ]
+}

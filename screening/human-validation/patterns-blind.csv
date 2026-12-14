@@ -1,0 +1,55 @@
+item,property_individuals,system_individuals,comment
+s2orc:260091708,not-shown,not-shown,
+s2orc:268681279,generic,not-shown,
+openalex:W2961974912,not-shown,not-shown,
+s2orc:239029884,,,cannot access the article with the figure
+openalex:W2062032918,not-shown,individual-devices,
+s2orc:5887317,generic,not-shown,
+openalex:W4411369836,class,,not clear
+s2orc:250305863,both,not-shown,
+openalex:W4323338757,not-shown,individual-devices,
+s2orc:290690911,specific,individual-devices,
+openalex:W4392212085,not-shown,individual-devices,
+openalex:W7126047962,generic,individual-devices,
+openalex:W4381786701,generic,individual-devices,
+openalex:W4205929117,not-shown,generic-individuals,
+openalex:W7116695360,generic,individual-devices,
+openalex:W2598816345,specific,not-shown,
+s2orc:229484088,class,not-shown,
+s2orc:249442873,,,cannot access
+openalex:W3200558953,generic,individual-devices,
+openalex:W3093138486,not-shown,generic-individuals,some confusion apparently
+openalex:W4362474450,not-shown,generic-individuals,
+s2orc:202764762,generic,individual-devices,
+s2orc:153315088,generic,individual-devices,
+openalex:W2989739206,not-shown,individual-devices,
+s2orc:258357266,generic,generic-individuals,
+s2orc:218901255,specific,,
+s2orc:245225276,specific,individual-devices,
+openalex:W7143478328,generic,individual-devices,
+s2orc:225300711,generic,individual-devices,
+openalex:W4387819602,not-shown,not-shown,not clear from Fig. 2
+s2orc:13791319,not-shown,individual-devices,
+openalex:W7225115631,class,not-shown,
+openalex:W7151002360,generic,types-and-instances,"prop generic like SensedInformation-energy-consump) ; 
+
+staticsensor is a sensor, which is a system.
+only class ? no instance ? "
+s2orc:271710251,generic,not-shown,
+s2orc:245838541,not-shown,not-shown,
+openalex:W4210288813,generic,types-and-instances,
+openalex:W4404838075,generic,individual-devices,"properties not sure, not clear"
+s2orc:234142797,specific,individual-devices,
+s2orc:12551620,generic,not-shown,
+openalex:W2987452795,class,individual-devices,"udsa:EnergyProperty
+:sensor/1/"
+s2orc:4343299,generic,generic-individuals,
+openalex:W4415507007,not-shown,not-shown,not clear from fig 6
+openalex:W7134970444,not-shown,not-shown,
+openalex:W4408472960,not-shown,individual-devices,
+s2orc:221911457,not-shown,not-shown,
+s2orc:235359168,generic,individual-devices,
+openalex:W4407919831,specific,generic-individuals,
+s2orc:284836782,not-shown,generic-individuals,
+openalex:W4312390026,not-shown,types-and-instances,
+s2orc:202781247,generic,not-shown,

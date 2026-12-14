@@ -1,0 +1,17 @@
+# question: Which works write a SOSA/SSN name with a spelling error (one or two letters away from a declared name, another case, or a plural), and which kind of error?
+# group: kind
+# The name classes are read by script in the full texts (slr:nameClass, scripts/usage_patterns.py),
+# against the terms of SSN-XG, of the 2017 Recommendation and of the 2023 Edition: SKOS concepts
+# of the code list slr:codes-names, whose notation is the class.
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?work ?title ?year ?kind WHERE {
+  VALUES ?class { slr:name-misspelt slr:name-case slr:name-plural }
+  ?work slr:nameClass ?class .
+  ?class skos:notation ?kind .
+  OPTIONAL { ?work fabio:hasPublicationYear ?year }
+  OPTIONAL { ?work dcterms:title ?title }
+}
+ORDER BY ?kind DESC(?year)

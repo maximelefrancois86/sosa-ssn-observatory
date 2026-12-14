@@ -3,6 +3,18 @@
 One entry per release; each release has its own DOI. The date of a release is the date of
 its data (`explorer/data/meta.json`).
 
+## 2026.12.14 — 2026-12-14
+
+The release of the ESWC 2027 paper, numbered by the date of its data from now on.
+
+- The works of the monthly watch of 2026-12-01 taken in: 461 works that cite a seed (the 15
+  probable versions of earlier works and the 5 works found only by the text of a
+  specification are left out); 178 open-access full texts, DOI or not, coded by Claude Sonnet
+  5.5 subagents, the others from their abstract; the modelling patterns of the 51 new works
+  that use SOSA/SSN by Claude Opus 5.5 agents. A work already coded keeps its coding.
+- The names that the script classes as errors in the new works checked by hand.
+- The knowledge graph: 3,426 works.
+
 ## 1.0.0 — 2026-11-14
 
 First release.

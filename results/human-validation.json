@@ -1,0 +1,855 @@
+{
+ "macro_prefix": "hval",
+ "macros": {
+  "names-checked": "360",
+  "names-confirmed": "349",
+  "names-unchecked": "0",
+  "names-unchecked-works": "0",
+  "names-confirmed-pct": "97\\%",
+  "names-false": "11",
+  "names-false-pct": "3\\%",
+  "name-error-works": "140",
+  "name-error-pct": "34\\%",
+  "names-misspelt-works": "38",
+  "names-misspelt-precision-pct": "98\\%",
+  "names-case-works": "48",
+  "names-case-precision-pct": "99\\%",
+  "names-ns-ssn-term-as-sosa-before-the-decision-works": "13",
+  "names-ns-ssn-term-as-sosa-before-the-decision-precision-pct": "100\\%",
+  "names-undeclared-works": "57",
+  "names-undeclared-precision-pct": "94\\%",
+  "names-ns-sosa-term-as-ssn-works": "23",
+  "names-ns-sosa-term-as-ssn-precision-pct": "100\\%",
+  "names-individual-minted-in-the-namespace-works": "12",
+  "names-individual-minted-in-the-namespace-precision-pct": "97\\%",
+  "names-namespace-written-with-for-works": "3",
+  "names-namespace-written-with-for-precision-pct": "100\\%",
+  "names-ns-xg-term-as-sosa-works": "6",
+  "names-ns-xg-term-as-sosa-precision-pct": "100\\%",
+  "names-ns-ssn-ext-prefix-works": "0",
+  "names-ns-ssn-ext-prefix-precision-pct": "--",
+  "names-new-2023-before-it-existed-in-sosa-works": "1",
+  "names-new-2023-before-it-existed-in-sosa-precision-pct": "100\\%",
+  "names-ns-system-term-as-ssn-works": "2",
+  "names-ns-system-term-as-ssn-precision-pct": "100\\%",
+  "facts-checked": "56",
+  "facts-right": "52",
+  "facts-right-pct": "93\\%",
+  "facts-right-ci": "83--97\\%",
+  "facts-lowest": "eng-no-use",
+  "facts-lowest-pct": "88\\%",
+  "facts-lower-bound-min": "53\\%",
+  "facts-lower-bound-max": "81\\%",
+  "facts-n-min": "8",
+  "facts-n-max": "16",
+  "fact-eng-use-checked": "16",
+  "fact-eng-use-right": "16",
+  "fact-eng-use-right-pct": "100\\%",
+  "fact-eng-use-right-ci": "81--100\\%",
+  "fact-eng-no-use-checked": "16",
+  "fact-eng-no-use-right": "14",
+  "fact-eng-no-use-right-pct": "88\\%",
+  "fact-eng-no-use-right-ci": "64--97\\%",
+  "fact-ver-2017-checked": "8",
+  "fact-ver-2017-right": "8",
+  "fact-ver-2017-right-pct": "100\\%",
+  "fact-ver-2017-right-ci": "68--100\\%",
+  "fact-ver-xg-checked": "8",
+  "fact-ver-xg-right": "7",
+  "fact-ver-xg-right-pct": "88\\%",
+  "fact-ver-xg-right-ci": "53--98\\%",
+  "fact-errors-checked": "8",
+  "fact-errors-right": "7",
+  "fact-errors-right-pct": "88\\%",
+  "fact-errors-right-ci": "53--98\\%",
+  "facts-use-side-checked": "32",
+  "facts-use-side-right": "32",
+  "facts-eng-checked": "32",
+  "facts-eng-right": "30",
+  "facts-eng-right-ci": "80--98\\%",
+  "facts-ver-checked": "16",
+  "facts-ver-right": "15",
+  "facts-ver-right-ci": "72--99\\%",
+  "blind-n": "39",
+  "blind-same": "28",
+  "blind-wkappa": "0.78",
+  "blind-wkappa-ci": "0.64--0.90",
+  "blind-use-agree-pct": "97\\%",
+  "blind-users": "16",
+  "blind-recall": "15",
+  "blind-recall-pct": "94\\%",
+  "blind-precision-pct": "100\\%",
+  "disagreements": "24",
+  "disagreements-settled": "24",
+  "disagreements-first-right": "14",
+  "disagreements-first-only": "12",
+  "disagreements-both": "2",
+  "disagreements-second-only": "8",
+  "disagreements-neither": "2",
+  "disagreements-one-right": "20",
+  "disagreements-individuals": "14",
+  "disagreements-codebook": "4",
+  "disagreements-ambiguous": "1",
+  "disagreements-not-genuine": "5",
+  "disagreements-genuine": "19",
+  "pblind-n": "50",
+  "pblind-pool": "119",
+  "pblind-done": "50",
+  "pblind-property-individuals-agents-n": "34",
+  "pblind-property-individuals-agents-ac1": "0.76",
+  "pblind-property-individuals-second-n": "37",
+  "pblind-property-individuals-second-ac1": "0.36",
+  "pblind-property-individuals-n": "38",
+  "pblind-property-individuals-same-pct": "50\\%",
+  "pblind-property-individuals-ac1": "0.40",
+  "pblind-system-individuals-agents-n": "34",
+  "pblind-system-individuals-agents-ac1": "0.80",
+  "pblind-system-individuals-second-n": "35",
+  "pblind-system-individuals-second-ac1": "0.45",
+  "pblind-system-individuals-n": "35",
+  "pblind-system-individuals-same-pct": "57\\%",
+  "pblind-system-individuals-ac1": "0.47",
+  "pblind-ac1-min": "0.40",
+  "pblind-ac1-max": "0.47",
+  "pblind-ac1-min-question": "property individuals",
+  "pblind-ac1-max-question": "system individuals",
+  "pbadj-n": "34",
+  "pbadj-settled": "28",
+  "pbadj-unsure": "6",
+  "pbadj-blind-right": "3",
+  "pbadj-kept-right": "24",
+  "pbadj-second-right": "21",
+  "pbadj-neither": "1",
+  "pbadj-property-individuals-final-kept-n": "32",
+  "pbadj-property-individuals-final-kept-ac1": "0.93",
+  "pbadj-property-individuals-final-second-n": "32",
+  "pbadj-property-individuals-final-second-ac1": "0.82",
+  "pbadj-property-individuals-n": "32",
+  "pbadj-property-individuals-kept-right": "30",
+  "pbadj-property-individuals-kept-right-pct": "94\\%",
+  "pbadj-property-individuals-kept-right-ci": "80--98\\%",
+  "pbadj-system-individuals-final-kept-n": "32",
+  "pbadj-system-individuals-final-kept-ac1": "0.93",
+  "pbadj-system-individuals-final-second-n": "32",
+  "pbadj-system-individuals-final-second-ac1": "0.78",
+  "pbadj-system-individuals-n": "32",
+  "pbadj-system-individuals-kept-right": "30",
+  "pbadj-system-individuals-kept-right-pct": "94\\%",
+  "pbadj-system-individuals-kept-right-ci": "80--98\\%",
+  "date": "14 December 2026"
+ },
+ "date": "2026-12-14",
+ "names": {
+  "checked": 360,
+  "confirmed": 349,
+  "unchecked": 0,
+  "works_unchecked": [],
+  "works_with_confirmed_error": [
+   "openalex:W2082670328",
+   "openalex:W2807592530",
+   "openalex:W2886849005",
+   "openalex:W2890115906",
+   "openalex:W2898839322",
+   "openalex:W2900245446",
+   "openalex:W2907996754",
+   "openalex:W2951278088",
+   "openalex:W2966249670",
+   "openalex:W2977865058",
+   "openalex:W2980451194",
+   "openalex:W2985339799",
+   "openalex:W2987452795",
+   "openalex:W2989572172",
+   "openalex:W2989739206",
+   "openalex:W2992879629",
+   "openalex:W3003347746",
+   "openalex:W3035839863",
+   "openalex:W3046424363",
+   "openalex:W3088317607",
+   "openalex:W3113081138",
+   "openalex:W3120914367",
+   "openalex:W3177319477",
+   "openalex:W3200558953",
+   "openalex:W3203151633",
+   "openalex:W3205282433",
+   "openalex:W3212446860",
+   "openalex:W3212945135",
+   "openalex:W3214742825",
+   "openalex:W3214988970",
+   "openalex:W3216349317",
+   "openalex:W4205494988",
+   "openalex:W4205929117",
+   "openalex:W4210623388",
+   "openalex:W4212982773",
+   "openalex:W4220838552",
+   "openalex:W4226271820",
+   "openalex:W4229052159",
+   "openalex:W4237246775",
+   "openalex:W4242054492",
+   "openalex:W4285328224",
+   "openalex:W4297042567",
+   "openalex:W4302773371",
+   "openalex:W4303183291",
+   "openalex:W4312327889",
+   "openalex:W4320488768",
+   "openalex:W4377098706",
+   "openalex:W4383681962",
+   "openalex:W4383682001",
+   "openalex:W4384695933",
+   "openalex:W4385492113",
+   "openalex:W4386420804",
+   "openalex:W4388144214",
+   "openalex:W4391093128",
+   "openalex:W4393237783",
+   "openalex:W4403212816",
+   "openalex:W4404838075",
+   "openalex:W4405283898",
+   "openalex:W4405733766",
+   "openalex:W4405785718",
+   "openalex:W4406062764",
+   "openalex:W4406810616",
+   "openalex:W4407933926",
+   "openalex:W4409191336",
+   "openalex:W4410794932",
+   "openalex:W4414898762",
+   "openalex:W4414930035",
+   "openalex:W4415719731",
+   "openalex:W4415974463",
+   "openalex:W7126047962",
+   "openalex:W7149001482",
+   "openalex:W7149348416",
+   "openalex:W7149554352",
+   "openalex:W7151043122",
+   "openalex:W7152004493",
+   "openalex:W7152083400",
+   "openalex:W7160320950",
+   "openalex:W7161559072",
+   "openalex:W7163808232",
+   "openalex:W7170138288",
+   "openalex:W7239494416",
+   "openalex:W7239533087",
+   "openalex:W7239621062",
+   "s2orc:116374294",
+   "s2orc:13793673",
+   "s2orc:149455273",
+   "s2orc:153315088",
+   "s2orc:195492514",
+   "s2orc:198930586",
+   "s2orc:202767588",
+   "s2orc:204984908",
+   "s2orc:211024141",
+   "s2orc:211475699",
+   "s2orc:216215748",
+   "s2orc:21730231",
+   "s2orc:218690779",
+   "s2orc:218901255",
+   "s2orc:218910879",
+   "s2orc:219404877",
+   "s2orc:219741281",
+   "s2orc:221911457",
+   "s2orc:224949022",
+   "s2orc:229331992",
+   "s2orc:232385659",
+   "s2orc:233215534",
+   "s2orc:234142797",
+   "s2orc:235359168",
+   "s2orc:236167245",
+   "s2orc:238639946",
+   "s2orc:239029884",
+   "s2orc:245054521",
+   "s2orc:245838541",
+   "s2orc:246189192",
+   "s2orc:246241930",
+   "s2orc:246972388",
+   "s2orc:246996565",
+   "s2orc:248368566",
+   "s2orc:249953724",
+   "s2orc:252631393",
+   "s2orc:254754915",
+   "s2orc:255799616",
+   "s2orc:259287114",
+   "s2orc:259316580",
+   "s2orc:259443960",
+   "s2orc:269000855",
+   "s2orc:269449040",
+   "s2orc:271038879",
+   "s2orc:271774188",
+   "s2orc:276449905",
+   "s2orc:278697593",
+   "s2orc:279301474",
+   "s2orc:282443533",
+   "s2orc:283447010",
+   "s2orc:285345129",
+   "s2orc:290321672",
+   "s2orc:291217620",
+   "s2orc:292733266",
+   "s2orc:4343299",
+   "s2orc:55591080",
+   "s2orc:9740727"
+  ],
+  "classes": {
+   "misspelt": {
+    "names_checked": 45,
+    "names_error": 44,
+    "works_error": 38
+   },
+   "case": {
+    "names_checked": 71,
+    "names_error": 70,
+    "works_error": 48
+   },
+   "ns-ssn-term-as-sosa (before the decision)": {
+    "names_checked": 15,
+    "names_error": 15,
+    "works_error": 13
+   },
+   "undeclared": {
+    "names_checked": 140,
+    "names_error": 132,
+    "works_error": 57
+   },
+   "ns-sosa-term-as-ssn": {
+    "names_checked": 35,
+    "names_error": 35,
+    "works_error": 23
+   },
+   "individual minted in the namespace": {
+    "names_checked": 39,
+    "names_error": 38,
+    "works_error": 12
+   },
+   "namespace written with # for /": {
+    "names_checked": 6,
+    "names_error": 6,
+    "works_error": 3
+   },
+   "ns-xg-term-as-sosa": {
+    "names_checked": 6,
+    "names_error": 6,
+    "works_error": 6
+   },
+   "ns-ssn-ext-prefix": {
+    "names_checked": 0,
+    "names_error": 0,
+    "works_error": 0
+   },
+   "new-2023 (before it existed in sosa:)": {
+    "names_checked": 1,
+    "names_error": 1,
+    "works_error": 1
+   },
+   "ns-system-term-as-ssn": {
+    "names_checked": 2,
+    "names_error": 2,
+    "works_error": 2
+   }
+  }
+ },
+ "facts": {
+  "eng-use": {
+   "checked": 16,
+   "right": 16
+  },
+  "eng-no-use": {
+   "checked": 16,
+   "right": 14
+  },
+  "ver-2017": {
+   "checked": 8,
+   "right": 8
+  },
+  "ver-xg": {
+   "checked": 8,
+   "right": 7
+  },
+  "errors": {
+   "checked": 8,
+   "right": 7
+  }
+ },
+ "blind": {
+  "n": 39,
+  "pairs": [
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E2",
+    "E4"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E0",
+    "E0"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E1",
+    "E1"
+   ],
+   [
+    "E1",
+    "E1"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E2",
+    "E1"
+   ],
+   [
+    "E2",
+    "E1"
+   ],
+   [
+    "E1",
+    "E1"
+   ],
+   [
+    "E0",
+    "E0"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E1",
+    "E1"
+   ],
+   [
+    "E3",
+    "E3"
+   ],
+   [
+    "E1",
+    "E1"
+   ],
+   [
+    "E4",
+    "E3"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E0",
+    "E2"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E0",
+    "E0"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E2",
+    "E2"
+   ],
+   [
+    "E1",
+    "E2"
+   ],
+   [
+    "E4",
+    "E4"
+   ],
+   [
+    "E3",
+    "E3"
+   ],
+   [
+    "E4",
+    "E4"
+   ]
+  ]
+ },
+ "disagreements": {
+  "n": 24,
+  "settled": 24,
+  "verdicts": {
+   "first coder": 12,
+   "both": 2,
+   "second coder": 8,
+   "other (comment)": 2
+  }
+ },
+ "patterns_blind": {
+  "property_individuals": {
+   "n": 38,
+   "pairs": [
+    [
+     "specific",
+     "not-shown"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "class",
+     "not-shown"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "class",
+     "class"
+    ],
+    [
+     "specific",
+     "both"
+    ],
+    [
+     "specific",
+     "specific"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "not-shown",
+     "specific"
+    ],
+    [
+     "generic",
+     "class"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "class",
+     "specific"
+    ],
+    [
+     "specific",
+     "specific"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "class",
+     "class"
+    ],
+    [
+     "not-shown",
+     "generic"
+    ],
+    [
+     "generic",
+     "generic"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "class",
+     "generic"
+    ],
+    [
+     "specific",
+     "generic"
+    ],
+    [
+     "generic",
+     "specific"
+    ],
+    [
+     "not-shown",
+     "generic"
+    ],
+    [
+     "class",
+     "class"
+    ],
+    [
+     "not-shown",
+     "generic"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "generic",
+     "not-shown"
+    ],
+    [
+     "not-shown",
+     "generic"
+    ],
+    [
+     "specific",
+     "specific"
+    ],
+    [
+     "generic",
+     "generic"
+    ]
+   ]
+  },
+  "system_individuals": {
+   "n": 35,
+   "pairs": [
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "not-shown"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "generic-individuals"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "not-shown"
+    ],
+    [
+     "types-and-instances",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "generic-individuals"
+    ],
+    [
+     "generic-individuals",
+     "generic-individuals"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "generic-individuals"
+    ],
+    [
+     "not-shown",
+     "individual-devices"
+    ],
+    [
+     "types-and-instances",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "types-and-instances",
+     "types-and-instances"
+    ],
+    [
+     "types-and-instances",
+     "types-and-instances"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "types-and-instances",
+     "not-shown"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "generic-individuals"
+    ],
+    [
+     "generic-individuals",
+     "not-shown"
+    ],
+    [
+     "individual-devices",
+     "not-shown"
+    ],
+    [
+     "individual-devices",
+     "individual-devices"
+    ],
+    [
+     "types-and-instances",
+     "individual-devices"
+    ],
+    [
+     "individual-devices",
+     "generic-individuals"
+    ],
+    [
+     "types-and-instances",
+     "generic-individuals"
+    ],
+    [
+     "types-and-instances",
+     "types-and-instances"
+    ]
+   ]
+  }
+ },
+ "patterns_adjudicate": {
+  "n": 34,
+  "settled": 28,
+  "counts": {
+   "blind": 3,
+   "kept": 24,
+   "second": 21,
+   "neither": 1
+  }
+ },
+ "hypothetical": false
+}

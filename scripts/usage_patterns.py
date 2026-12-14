@@ -41,7 +41,8 @@ reader can check them:
 
 These are counts of what the text **shows**, from PDF text with broken lines: a work that
 uses cdt:ucum without printing it is not counted, and a listing garbled by the extraction
-may be missed. They are not decisions of the readers. Standard library only.
+may be missed. They are not decisions of the readers. One full text per work: the records
+of one work (scripts/dedupe.py) count once. Standard library only.
 """
 import collections
 import csv
@@ -333,6 +334,56 @@ def distance(a, b, cap=3):
     return min(prev[-1], cap)
 
 
+OTHER_NAME = re.compile(r"(?<![\w/.-])[A-Za-z][\w-]{0,15}\s?:\s?[A-Za-z_][\w-]*")
+RDF_SYNTAX = re.compile(r"\^\^|ˆˆ|<https?://|@prefix|PREFIX\s|rdf:type|\ba\s+[a-z][\w-]*:|\s;\s|\{\s*\"@")
+
+
+FOLLOW = re.compile(r"(?:\s{0,3}-\s{0,3}|\s{1,3})([A-Za-z]+)(?:(?:\s{0,3}-\s{0,3}|\s{1,3})([A-Za-z]+))?")
+GLUED_NUMBER = re.compile(r"([A-Za-z]+?)(\d{1,3})")
+
+
+def mend(body, end, local, known):
+    """A name cut or glued by the PDF extraction, mended (Maxime's check of the names, 2026-11-15):
+    a name that no version declares, followed by one or two words that complete it into a
+    declared name (`sosa:observed Property`, `sosa:hasF eatureOfInterest`), or followed by a
+    footnote or reference number (`sosa:Observation5`). Returns (local, how) or (local, None)."""
+    if local in known:
+        return local, None
+    m = GLUED_NUMBER.fullmatch(local)
+    if m and m.group(1) in known:
+        return m.group(1), "number glued"
+    f = FOLLOW.match(body, end)
+    if f:
+        for cand in (local + f.group(1), local + f.group(1) + (f.group(2) or "")):
+            if cand != local and cand in known:
+                return cand, "cut"
+    return local, None
+
+
+def in_listing(body, s, e, width=80):
+    """Whether a name is written in a listing (RDF, a query, a figure of triples) rather than
+    in prose: RDF syntax, or at least two other prefixed names, within `width` characters. A
+    heuristic on PDF text: a prose sentence that lists several names counts as a listing."""
+    ctx = body[max(0, s - width):s] + " " + body[e:e + width]
+    if RDF_SYNTAX.search(ctx):
+        return True
+    others = [m for m in OTHER_NAME.finditer(ctx) if not m.group(0).lower().startswith(("http", "https", "doi", "e.g", "i.e"))]
+    return len(others) >= 2
+
+
+# name classes of classify -> error code of Table tab:errors (plural, ok-*,
+# new-2023 after its date and the sosa: names after the decision are not errors)
+CLASS_CODE = {
+    "ns-sosa-term-as-ssn": "S1", "ns-ssn-term-as-sosa (before the decision)": "S1",
+    "ns-xg-term-as-sosa": "S1", "namespace written with # for /": "S1", "ns-ssn-ext-prefix": "S1",
+    "ns-system-term-as-ssn": "S1", "ns-system-term-as-sosa (never in sosa:)": "S1",
+    "ns-sosa-term-as-system": "S1",
+    "undeclared": "S2", "new-2023 (before it existed in sosa:)": "S2",
+    "individual minted in the namespace": "S2",
+    "case": "S3", "misspelt": "S3",
+}
+
+
 def classify(prefix, local, space, ctx, terms, date, hist):
     """The class of one prefixed name in a work (see the docstring)."""
     if "-" in local and "/" not in local:  # a word cut at a line end by the PDF: Fea-tureOfInterest
@@ -413,6 +464,8 @@ def main():
     its = hf.items()
     by_id, by_doi = hf.work_meta()
     terms, deprecated = term_sets()
+    known = {l for v in terms.values() for _, l in v}
+    mended = collections.defaultdict(collections.Counter)  # item -> how a name was mended
     hist = history()
 
     def meta(item):
@@ -431,9 +484,14 @@ def main():
     seeds = {i for i in bodies if i[9:] in seed_ids or (its.get(i, {}).get("doi") or "").lower() in seed_dois}
     pop = [i for i in bodies if i not in not_work and i not in seeds
            and its.get(i, {}).get("stratum") in ("A", "B", "D")]
+    # one full text per work (scripts/dedupe.py): the one whose coding is taken, else the text
+    # of the kept record
+    from strata import one_per_work
+    pop = sorted(one_per_work(pop, lambda i: i not in answers).values())
     eng = {i: answers.get(i, {}).get("engagement", {}).get("value") for i in pop}
 
     names = {}         # item -> Counter((prefix, local, class))
+    listing = {}       # item -> Counter((prefix, local, class)), the occurrences in a listing
     simple = {}        # item -> list of (form, datatype, quote)
     ranges = {}        # item -> list of (datatype, quote): declared ranges of simple results
     cdts = {}          # item -> how the text writes the custom datatypes cdt:
@@ -452,11 +510,20 @@ def main():
         date = pub_id.get(m.get("openalex") or "") or pub_doi.get(doi) or (str(m["year"]) if m.get("year") else None)
         dates[i] = date
         c = collections.Counter()
+        cl = collections.Counter()  # the same, in a listing (see in_listing)
         for x in NAME.finditer(b):
             prefix, space, local = x.group(1).lower(), x.group(2), x.group(3)
+            if local in ("http", "https") and b.startswith("//", x.end() + 1):
+                continue  # a prefix declaration: sosa:http://www.w3.org/ns/sosa/
+            local, how = mend(b, x.end(), local, known)
+            if how:
+                mended[i][how] += 1
             k = classify(prefix, local, bool(space), ctx, terms, date, hist)
             if k:
                 c[(prefix, local, k)] += 1
+                if in_listing(b, x.start(), x.end()):
+                    cl[(prefix, local, k)] += 1
+        listing[i] = cl
         for x in HASH.finditer(sq):   # the 2017 namespaces end with a slash, not a hash
             c[(x.group(1), x.group(2), "namespace written with # for /")] += 1
         for x in MINTED.finditer(sq):
@@ -496,16 +563,19 @@ def main():
 
     # 1. names
     by_class = collections.defaultdict(set)
+    by_class_listing = collections.defaultdict(set)
     occ_class = collections.Counter()
     terms_class = collections.defaultdict(collections.Counter)
     for i, c in names.items():
         for (p, l, k), n in c.items():
             by_class[k].add(i)
             occ_class[k] += n
+            if listing[i].get((p, l, k)):
+                by_class_listing[k].add(i)
             terms_class[k][f"{p}:{l}"] += 1
     writers = [i for i in pop if names[i]]
     out["names"]["works_writing_names"] = len(writers)
-    out["names"]["by_class"] = {k: {"works": len(v), "occurrences": occ_class[k],
+    out["names"]["by_class"] = {k: {"works": len(v), "works_in_listing": len(by_class_listing[k]), "occurrences": occ_class[k],
                                      "terms": dict(terms_class[k].most_common()),
                                      "list": [label(i) for i in sorted(v)]} for k, v in sorted(by_class.items())}
     err_classes = [k for k in by_class if not k.startswith("ok") and k not in (
@@ -513,6 +583,14 @@ def main():
         "ns-ssn-term-as-sosa (year of the decision)")]
     err_works = set().union(*(by_class[k] for k in err_classes)) if err_classes else set()
     out["names"]["works_with_a_name_error"] = len(err_works)
+    out["names"]["mended"] = {"occurrences": dict(sum(mended.values(), collections.Counter())),
+                              "works": len([i for i in mended if mended[i]])}
+    err_works_listing = set().union(*(by_class_listing[k] for k in err_classes)) if err_classes else set()
+    out["names"]["works_with_a_name_error_in_listing"] = len(err_works_listing)
+    out["names"]["error_classes"] = sorted(err_classes)
+    # every name of every work, for the human check of the classes (scripts/human_validation.py)
+    out["names"]["by_work"] = {i: sorted([p, l, k, n, listing[i].get((p, l, k), 0)] for (p, l, k), n in c.items())
+                               for i, c in sorted(names.items()) if c}
     L += ["", "## 1. Prefixed names and their namespaces", "",
           f"{len(writers)} of the {len(pop)} full texts write at least one prefixed name of SOSA/SSN. "
           f"{len(err_works)} of them ({100 * len(err_works) / max(1, len(writers)):.0f} %) write at least one "
@@ -642,8 +720,23 @@ def main():
     M["writers-pct"] = pct(len(writers), len(pop), 0)
     M["name-error-works"] = num(len(err_works))
     M["name-error-pct"] = pct(len(err_works), len(writers), 0)
+    M["names-mended"] = num(sum(sum(c.values()) for c in mended.values()))
+    M["names-mended-works"] = num(len([i for i in mended if mended[i]]))
+    M["name-error-listing-works"] = num(len(err_works_listing))
+    M["name-error-listing-pct"] = pct(len(err_works_listing), len(writers), 0)
+    M["name-error-prose-only-works"] = num(len(err_works - err_works_listing))
+    M["error-classes"] = num(len(err_classes))
+    # works with at least one wrong name of each error code (S1 namespace, S2 undeclared, S3 case or typing)
+    for code in ("S1", "S2", "S3"):
+        w = set().union(*(by_class[k] for k in err_classes if CLASS_CODE.get(k) == code))
+        M[f"name-error-{code}-works"] = num(len(w))
+        M[f"name-error-{code}-pct"] = pct(len(w), len(writers), 0)
+    unmapped = [k for k in err_classes if k not in CLASS_CODE]
+    if unmapped:
+        raise SystemExit(f"error classes with no code in CLASS_CODE: {unmapped}")
     for k, v in by_class.items():
         M[f"names-{slug(k)}"] = num(len(v))
+        M[f"names-{slug(k)}-listing"] = num(len(by_class_listing[k]))
         M[f"names-{slug(k)}-pct"] = pct(len(v), len(writers), 0)
         M[f"names-{slug(k)}-top"] = ", ".join(f"\\term{{{tex_escape(t)}}} ({n})" for t, n in terms_class[k].most_common(5))
     before = by_class.get("ns-ssn-term-as-sosa (before the decision)", set())

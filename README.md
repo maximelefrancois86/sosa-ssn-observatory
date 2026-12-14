@@ -17,8 +17,12 @@ punning, result form, units, time, hosting, location, grouping…).
 - **Persistent identifier**: https://w3id.org/sosa-ssn-observatory
 - **Repository**: https://github.com/maximelefrancois86/sosa-ssn-observatory
 - **DOI**: [10.5281/zenodo.24223888](https://doi.org/10.5281/zenodo.24223888) (all releases; each release has its own DOI on Zenodo)
-- **Maintainer**: Maxime Lefrançois, Mines Saint-Étienne
+- **Vocabulary of the knowledge graph**: https://w3id.org/sosa-ssn-observatory/vocab (prefix
+  `slr:`; its documentation, with the data model and the code lists, is
+  https://ci.mines-stetienne.fr/sosa-ssn-observatory/vocab.html)
+- **Creator**: Maxime Lefrançois, Mines Saint-Étienne
   ([ORCID 0000-0001-9814-8991](https://orcid.org/0000-0001-9814-8991))
+- **Maintainer**: Maxime Lefrançois
 
 This repository holds the code, the instructions to rebuild the observatory, and its data:
 the knowledge graph, the data of the web application, and the harvests, codes and figures
@@ -27,14 +31,14 @@ quotation of a work (see [What is not here](#what-is-not-here)).
 
 ## This release
 
-Data of 2026-11-14, release 1.0.0:
+Data of 2026-12-14, release 2026.12.14:
 
 | | |
 |---|---|
-| works | 3,067 (A: 940, B: 653, C: 816, D: 658) |
-| works with a full text (used for the coding, not distributed) | 1,492 |
-| works coded by a language model | 1,493 (1,345 from the full text, 148 from the abstract only) |
-| triples of the public knowledge graph | 205,715 |
+| works | 3,426 (A: 1,094, B: 759, C: 925, D: 648) |
+| works with a full text (used for the coding, not distributed) | 1,602 |
+| works coded by a language model | 1,713 (1,454 from the full text, 259 from the abstract only) |
+| triples of the public knowledge graph | 368,394 |
 
 The figures above are computed from `explorer/data/works.json` and `explorer/data/meta.json`
 by the export script that produced this release.
@@ -45,8 +49,10 @@ a codebook fixed before coding; each code says who made it (`coded_by` in `works
 where it coded the work, otherwise those of Claude Sonnet 5.5, which coded every work. The
 modelling patterns are coded by Claude Opus 5.5 agents from excerpts of the full texts, with
 a second, independent agent coder on a sample (the agreement is in
-`results/pattern-coding.json`). Names, namespaces and simple results are read by script. No
-person has checked the codes yet: they are recommendations, to be used as such.
+`results/pattern-coding.json`). Names, namespaces and simple results are read by script. They come
+with a targeted human validation: the first author checks every name the script classes as an
+error, and seeded samples of the works behind the main facts. The codes are recommendations,
+to be used as such.
 
 ### Strata
 
@@ -84,11 +90,15 @@ root of the repository).
   the types of works, CiTO for the citations, with a `cito:Citation` per work characterised
   by its engagement, PRISM, FRBR), MOD 3.2 (the versions of SOSA/SSN and the artefacts the
   works publish, `mod:reliesOn`), DCTERMS, DCAT (the dataset, with its licence), FOAF,
-  PROV-O (who made each code), and a small vocabulary of the observatory (`slr:`), with
-  labels. SOSA/SSN terms keep their own IRIs. Base IRI:
-  `https://ci.mines-stetienne.fr/sosa-ssn-observatory/kg/`.
+  PROV-O (who made each code), and a small vocabulary of the observatory (`slr:`,
+  https://w3id.org/sosa-ssn-observatory/vocab), with labels; every closed value of the codes
+  is a SKOS concept of a code list (a concept scheme per question). SOSA/SSN terms keep their
+  own IRIs. Base IRI: `https://w3id.org/sosa-ssn-observatory/kg/`.
 - `explorer/data/works.json`: one record per work: bibliographic data, stratum, seeds cited,
-  full text held or not, and the codes.
+  full text held or not, the codes, and `flagged_venue`: the publisher or the journal is on
+  the lists of predatoryjournals.org, snapshot of 2026-11-07 (`protocol/venue-risk.toml`).
+  Those lists name whole publishers, so every journal of a listed publisher is flagged; the
+  flag is the opinion of that list, not of the observatory, and flagged works are kept.
 - `explorer/data/figures.json`: every figure, with the works behind it (as a list, or as a
   filter on `works.json` that the application evaluates).
 - `explorer/data/method.json`: the glossary of the codes and the facts the methodology states.
@@ -123,7 +133,11 @@ This repository leaves out:
   decisions); only its reading queue (`screening/queue.jsonl`: which works form the
   calibration and blind samples) is kept, because the nested samples of the models follow it.
 
-The quotations are in the private build of the observatory only.
+The quotations are in the private build of the observatory only. The public graph gives each
+one by its anchor (`slr:QuoteAnchor`): the work, the length and the SHA-256 of the quotation
+once normalised (NFKC, lowercase, only `a`–`z` and `0`–`9` kept), and its position in the
+observatory's normalised text of the work; whoever holds the work can check a quotation with
+`scripts/verify_quote.py` (see `explorer/README.md`, "Quotation anchors").
 
 ## Reproducing the observatory
 
@@ -285,6 +299,21 @@ are not in the observatory yet, in raw files of its own (`raw/T-observatory-*`).
 works are then taken in by the steps above (harvest, full texts, readings, coding, graph),
 and a new release is made. Each release has its own DOI; the changes are in `CHANGELOG.md`.
 
+## Sustainability and succession
+
+- **Every release is archived on Zenodo**, with a DOI of its own under the concept DOI
+  [10.5281/zenodo.24223888](https://doi.org/10.5281/zenodo.24223888): code and data together.
+- **The code will also be archived by Software Heritage**: the repository is to be registered
+  there, so that every commit is kept independently of GitHub.
+- **The identifiers are persistent**: https://w3id.org/sosa-ssn-observatory redirects to the
+  site; the redirection can be pointed to any other copy without changing an IRI of the graph.
+- **The site is static**: the web application, its data and its linked data are files, served
+  by any static web server (or by `explorer/deploy/serve.py` for the content negotiation); any
+  release can be served again as it is, from its archive.
+- **If the maintainers stop**, the observatory (code, data and the w3id identifier) will be
+  offered to the W3C/OGC Spatial Data on the Web group, which maintains SOSA/SSN, or to its
+  successor.
+
 ## Licences
 
 - **Code** (`scripts/`, `explorer/` except `explorer/data/` and `explorer/sparklis/`): MIT,
@@ -308,12 +337,13 @@ and a new release is made. Each release has its own DOI; the changes are in `CHA
 
 Until the DOI of this release is minted, cite the repository and the web application:
 
-> Maxime Lefrançois. *SOSA/SSN Usage Observatory* (release 1.0.0, data of 2026-11-14).
-> Mines Saint-Étienne. https://ci.mines-stetienne.fr/sosa-ssn-observatory/ —
+> Maxime Lefrançois. *SOSA/SSN Usage Observatory* (release 2026.12.14,
+> data of 2026-12-14). https://w3id.org/sosa-ssn-observatory —
 > DOI: [10.5281/zenodo.24223888](https://doi.org/10.5281/zenodo.24223888) (concept DOI; cite the DOI of the release you used, given on its Zenodo record).
 
 The paper describing the resource (submitted to the Resources track of ESWC 2027):
 
-> Maxime Lefrançois. *The SOSA/SSN Usage Observatory* (title to be confirmed). To appear.
+> Maxime Lefrançois and Simon J. D. Cox. *The SOSA/SSN Usage Observatory* (title to be
+> confirmed). To appear.
 
 `CITATION.cff` has the same information in machine-readable form.

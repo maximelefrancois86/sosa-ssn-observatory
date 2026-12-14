@@ -11,7 +11,6 @@ corpusid,doi,title,in_openalex_stratum_d,found
 58668262,10.3390/s19020351,Embracing the Future Internet of Things,False,SSN;Semantic Sensor Network;ssn:Observation;ssn:ObservationValue;ssn:Sensor
 70224098,,Personalized Health Knowledge Graph,False,SOSA;sosa:Sensor
 73499497,10.3390/s19040869,A Semantic-Enabled Platform for Realizing an Interoperable Web of Things,False,SSN;Semantic Sensor Network;ssn:Observation;ssn:Sensor;ssn:madeObservation;ssn:observedBy
-153315088,10.1186/s13174-019-0109-8,A semantic-based discovery service for the Internet of Things,False,SSN;SensorOutput;observationResult;ssn:Observation;ssn:ObservationValue;ssn:hasValue;ssn:observationResult;ssn:observedProperty
 195791381,10.48550/arxiv.1907.01627,Rule Applicability on RDF Triplestore Schemas,False,SSN;Semantic Sensor Network Ontology;sosa:hasFeatureOfInterest;sosa:hasResult;sosa:observedProperty
 198930586,10.1109/access.2019.2927398,"Managing Data, Information, and Technology in Cyber Physical Systems: Public Safety as a Service and its Systems",False,FeatureOfInterest;ObservationValue;SSN;Semantic Sensor Network Ontology;Semantic Sensor Network ontology;SensorOutput;ssn:Observation;ssn:ObservationValue;ssn:SensorOutput;ssn:hasValue;ssn:observationResult
 202764762,10.1109/jiot.2019.2939882,Building the Semantic Web of Things Through a Dynamic Ontology,False,SOSA;SSN;Semantic Sensor Network;sosa:ActuatableProperty;sosa:Actuator;sosa:ObservableProperty;sosa:Sensor
@@ -31,7 +30,6 @@ corpusid,doi,title,in_openalex_stratum_d,found
 233215534,10.1155/2021/6625758,A Data-Driven and Knowledge-Driven Method towards the IRP of Modern Logistics,False,SOSA;SSN;sosa:Observation
 235357145,10.1145/3464385.3464744,Realizing Ontology-based Reusable Interfaces for Data Access via Virtual Knowledge Graphs,False,SSN;Semantic Sensor Network;sosa:ObservableProperty;sosa:Observation;sosa:Platform;sosa:Sensor
 235359168,10.1109/igarss47720.2021.9553547,An Ontology Model for Climatic Data Analysis,True,SOSA;sosa:Observation;sosa:Platform;sosa:Result;sosa:Sensor;sosa:hasResult;sosa:isHostedBy;sosa:observedProperty;sosa:resultTime
-236167245,10.1016/j.websem.2021.100655,Crossing the chasm between ontology engineering and application development: A survey,False,SOSA;SSN;sosa:Observation
 244147698,10.3390/app112210770,Automatic Ontology-Based Model Evolution for Learning Changes in Dynamic Environments,False,sosa:Sensor
 244865838,10.3390/engproc2021009027,"The Common Greenhouse Ontology: An Ontology Describing Components, Properties, and Measurements inside the Greenhouse",False,SOSA;SSN;Semantic Sensor Network ontology;sosa:Result
 246241572,10.1145/3502223.3502226,Enhancing Rare Disease Research with Semantic Integration of Environmental and Health Data,False,SOSA;sosa:Sampler
@@ -42,7 +40,6 @@ corpusid,doi,title,in_openalex_stratum_d,found
 252813017,10.1162/dint_a_00186,An Analysis of Crosswalks from Research Data Schemas to Schema.org,False,sosa:observedProperty
 255441316,10.1145/3567445.3567453,SOCRAR: Semantic OCR through Augmented Reality,False,SOSA;Semantic Sensor Network Ontology;w3.org/ns/sosa
 255799616,10.3390/s23020822,Cyber-Physical-Social Awareness Platform for Comprehensive Situation Awareness,True,ObservableProperty;SOSA;sosa:Sensor;sosa:hasFeatureOfInterest;sosa:hasSimpleResult;sosa:madeBySensor;sosa:madeObservation;sosa:observedProperty;sosa:observes;sosa:resultTime;w3.org/ns/sosa
-256061953,10.1186/s13174-019-0109-8,A semantic-based discovery service for the Internet of Things,False,SSN;SensorOutput;observationResult;ssn:Observation;ssn:ObservationValue;ssn:hasValue;ssn:observationResult;ssn:observedProperty
 258357266,10.1186/s40537-023-00729-0,Big Data and precision agriculture: a novel spatio-temporal semantic IoT data management framework for improved interoperability,True,SOSA;SSN;Semantic Sensor Network;hasFeatureOfInterest;hasResult;madeBySensor;observedProperty;resultTime;sosa:madeBySensor
 258755803,10.3233/sw-233156,A semantic meta-model for data integration and exploitation in precision agriculture and livestock farming,False,SSN;Semantic Sensor Network;sosa:Platform;sosa:Sensor
 258934357,10.3233/sw-233287,Data sharing in agricultural supply chains: Using semantics to enable sustainable food systems,True,FeatureOfInterest;ObservableProperty;SOSA;SSN;Semantic Sensor Network;sosa:FeatureOfInterest;sosa:ObservableProperty;sosa:Observation;ssn:hasInput;ssn:hasOutput;w3.org/ns/sosa

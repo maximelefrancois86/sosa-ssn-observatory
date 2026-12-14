@@ -1,0 +1,41 @@
+item,engagement,version_used,comment
+openalex:W2593635615,E4,ssn-xg,
+openalex:W2947283078,E2,ssn-xg,
+openalex:W3003201287,E4,ssn-xg,"debatable: ""We designed our ontology on the SSN ontology [9] and followed its ObservableProperty-Observation-Result hierarchy"" read as reuse in an ontology (E4); the agent coded E2 (Maxime, 2026-11-20)"
+openalex:W2757070646,E4,mixed,
+openalex:W4220729169,E0,sosa-ssn-2017,
+openalex:W2905957879,E2,sosa-ssn-2017,
+openalex:W4380090342,E4,sosa-ssn-2017,"used 2017, cites ssn-xg"
+openalex:W3080244645,E4,sosa-ssn-2017,"cites ssn-xg and sosa, while it seems they use ssn-2017"
+openalex:W2982325639,E1,sosa-ssn-2017,
+openalex:W7202278642,E1,sosa-ssn-2017,
+openalex:W3037516288,E4,sosa-ssn-2017,
+openalex:W4397035800,E4,sosa-ssn-2017,
+openalex:W7170138288,E4,sosa-ssn-2017,"cite ssn--xg, utilise sosa/ssn"
+openalex:W4399177826,E1,sosa-ssn-2017,"describe 2017, cite ssn-xg"
+openalex:W4404307198,E1,ssn-xg,
+openalex:W3192380696,E1,ssn-xg,
+openalex:W4306173842,E0,ssn-xg,
+openalex:W4226018817,E4,ssn-xg,
+openalex:W4313012909,E2,ssn-xg,
+openalex:W4401907880,E2,sosa-ssn-2017,
+openalex:W4313350992,E2,mixed,"se trompent dans les références: citent ssn-xg et sosa-ssn-2017, en disant que sosa est le coeur du ssn de ssn-xg "
+s2orc:246996565,E4,sosa-ssn-2017,
+openalex:W4296913163,E4,mixed,mix: cite ssn-xg et sosa-ssn-2017 en mélangeant un peu
+openalex:W2954331585,E2,mixed,cite ssn-xg mais utilise namespace de sosa-ssn-2017
+openalex:W4296202958,E1,ssn-xg,
+openalex:W3013382293,E3,mixed,mélangent tout dans les références et dans les descriptions ssn-xg et sosa-ssn-2017
+openalex:W4287147246,E1,ssn-xg,
+openalex:W4388186449,E3,sosa-ssn-2017,
+openalex:W3150133543,E2,sosa-ssn-2017,
+openalex:W4388336311,E2,sosa-ssn-2017,
+openalex:W4211246542,E2,mixed,both: describes the history
+openalex:W3033556769,E2,sosa-ssn-2017,
+openalex:W4283319002,E4,sosa-ssn-2017,
+openalex:W2899070037,E0,,Servizio Sanitario Nazionale (SSN)
+openalex:W2892374075,E2,ssn-xg,
+openalex:W4410189209,E2,sosa-ssn-2017,
+openalex:W3016628316,E2,ssn-xg,
+openalex:W7202089242,E4,sosa-ssn-2017,
+openalex:W3003933818,E3,sosa-ssn-2017,
+openalex:W3097603036,E4,sosa-ssn-2017,

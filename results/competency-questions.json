@@ -1,0 +1,230 @@
+{
+ "generated_by": "slr/scripts/competency_questions.py",
+ "generated": "2026-12-14T04:02",
+ "engine": "rdflib 7.6.0",
+ "data": {
+  "graph": "explorer/build/public/data/kg.ttl.gz",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T04:01",
+  "triples": 368394,
+  "works": 3426,
+  "quotations": false,
+  "browser_load": {
+   "seconds": 1.51,
+   "parse_seconds": 1.08,
+   "runs": [
+    {
+     "seconds": 1.52,
+     "parse_seconds": 1.08
+    },
+    {
+     "seconds": 1.49,
+     "parse_seconds": 1.07
+    },
+    {
+     "seconds": 1.51,
+     "parse_seconds": 1.12
+    },
+    {
+     "seconds": 1.54,
+     "parse_seconds": 1.11
+    },
+    {
+     "seconds": 1.51,
+     "parse_seconds": 1.07
+    }
+   ],
+   "browser": "Chromium 153.0.8010.12 (headless, Playwright)",
+   "date": "2026-12-14"
+  }
+ },
+ "questions": [
+  {
+   "id": "cq1",
+   "question": "Which works write the value of sosa:hasSimpleResult as a literal with an XSD datatype, which datatype, in which year and domain?",
+   "query": "explorer/competency/cq1-simple-result-xsd.rq",
+   "count": 9,
+   "count_of": "works",
+   "rows": 10,
+   "group_by": [
+    "form"
+   ],
+   "groups": {
+    "xsd:float": 4,
+    "xsd:integer": 3,
+    "xsd:decimal": 1,
+    "xsd:int": 1,
+    "xsd:string": 1
+   }
+  },
+  {
+   "id": "cq2",
+   "question": "Which works write a SOSA/SSN name with a spelling error (one or two letters away from a declared name, another case, or a plural), and which kind of error?",
+   "query": "explorer/competency/cq2-misspelt-names.rq",
+   "count": 96,
+   "count_of": "works",
+   "rows": 111,
+   "group_by": [
+    "kind"
+   ],
+   "groups": {
+    "case": 49,
+    "misspelt": 39,
+    "plural": 23
+   }
+  },
+  {
+   "id": "cq3",
+   "question": "Which works use the 2023 Edition of SOSA/SSN, and which the 2017 Recommendation, as the language model coded the version they use?",
+   "query": "explorer/competency/cq3-version-2023-2017.rq",
+   "count": 333,
+   "count_of": "works",
+   "rows": 333,
+   "group_by": [
+    "version"
+   ],
+   "groups": {
+    "sosa-ssn-2017": 314,
+    "ssn-2023": 19
+   }
+  },
+  {
+   "id": "cq4",
+   "question": "For each modelling choice (how a work writes the time of an observation, its result, its unit, its properties…), which works take each option?",
+   "query": "explorer/competency/cq4-modelling-options.rq",
+   "count": 361,
+   "count_of": "works",
+   "rows": 1701,
+   "group_by": [
+    "choice",
+    "option"
+   ],
+   "groups": {
+    "system individuals / individual-devices": 101,
+    "property source / own-individuals": 97,
+    "time / resultTime-literal": 90,
+    "property individuals / generic": 88,
+    "hosting / platform": 87,
+    "grouping / one-by-one": 84,
+    "result form / simple-literal": 80,
+    "result form / own-result-node": 77,
+    "property source / own-classes": 68,
+    "location / own-property": 61,
+    "time / own-time-property": 57,
+    "system individuals / types-and-instances": 54,
+    "location / on-system": 50,
+    "feature typing / subclass": 44,
+    "unit placement / on-result-node": 43,
+    "location / geosparql": 38,
+    "property individuals / specific": 36,
+    "feature typing / explicit": 30,
+    "location / on-feature": 30,
+    "result form / own-value-property": 30,
+    "property source / catalogue": 29,
+    "result form / qudt": 28,
+    "grouping / stream": 27,
+    "grouping / own-collection": 26,
+    "location / on-platform": 25,
+    "unit placement / none": 24,
+    "location / wgs84": 23,
+    "hosting / subsystem": 22,
+    "property individuals / class": 22,
+    "feature typing / domain-only": 21,
+    "time / phenomenonTime-owl-time": 19,
+    "location / on-observation": 18,
+    "hosting / none": 16,
+    "unit placement / on-property": 15,
+    "grouping / collection-sosa": 14,
+    "hosting / deployment": 13,
+    "unit placement / on-sensor-or-collection": 13,
+    "punning / no": 12,
+    "unit placement / on-observation": 12,
+    "system individuals / generic-individuals": 11,
+    "unit placement / in-literal": 10,
+    "result form / om": 9,
+    "property individuals / both": 8,
+    "punning / yes": 8,
+    "result form / by-reference": 6,
+    "result form / structured": 5,
+    "time / none": 4,
+    "time / phenomenonTime-literal": 4,
+    "grouping / collection-ssn-ext": 3,
+    "feature typing / both": 2,
+    "grouping / series-literal": 2,
+    "time / forecast": 2,
+    "location / schema-org": 1,
+    "result form / nested": 1,
+    "result form / schema-org": 1
+   }
+  },
+  {
+   "id": "cq5",
+   "question": "Which works cite each publication on SOSA/SSN (each seed of the review, and each specification found by its name in the full texts)?",
+   "query": "explorer/competency/cq5-citing-works-per-seed.rq",
+   "count": 2740,
+   "count_of": "works",
+   "rows": 3348,
+   "group_by": [
+    "seed"
+   ],
+   "groups": {
+    "compton-2012": 1660,
+    "janowicz-2019": 641,
+    "haller-2019": 374,
+    "ssn-xg-report-2011": 216,
+    "sso-2010": 152,
+    "w3c-rec-2017": 147,
+    "cox-2017-oosf": 56,
+    "janowicz-2018-ssrn": 39,
+    "taylor-2019-revamped": 27,
+    "w3c-rec-2017-hal": 24,
+    "cox-2020-ssn-ext": 11,
+    "w3c-ssn-2023": 1
+   }
+  },
+  {
+   "id": "cq6",
+   "question": "Which works use the class System of SOSA/SSN (ssn:System, sosa:System or the ssn:System of SSN-XG), in which application domain?",
+   "query": "explorer/competency/cq6-system-by-domain.rq",
+   "count": 68,
+   "count_of": "works",
+   "rows": 68,
+   "group_by": [
+    "domain"
+   ],
+   "groups": {
+    "generic IoT and Web of Things": 21,
+    "manufacturing and industry": 13,
+    "environment and earth observation": 7,
+    "cities and mobility": 6,
+    "buildings": 5,
+    "health": 5,
+    "agriculture and food": 3,
+    "energy": 2,
+    "other": 2,
+    "science and laboratories": 2,
+    "robotics and autonomous systems": 1,
+    "water and oceans": 1
+   }
+  }
+ ],
+ "macro_prefix": "cq",
+ "macros": {
+  "questions": "6",
+  "triples": "368,394",
+  "date": "2026-12-14",
+  "cq1-count": "9",
+  "cq1-file": "explorer/competency/cq1-simple-result-xsd.rq",
+  "cq2-count": "96",
+  "cq2-file": "explorer/competency/cq2-misspelt-names.rq",
+  "cq3-count": "333",
+  "cq3-file": "explorer/competency/cq3-version-2023-2017.rq",
+  "cq4-count": "361",
+  "cq4-file": "explorer/competency/cq4-modelling-options.rq",
+  "cq5-count": "2,740",
+  "cq5-file": "explorer/competency/cq5-citing-works-per-seed.rq",
+  "cq6-count": "68",
+  "cq6-file": "explorer/competency/cq6-system-by-domain.rq",
+  "load-seconds": "1.5"
+ }
+}

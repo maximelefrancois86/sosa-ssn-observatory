@@ -18,15 +18,24 @@ const NONE = "(none)";
 const NOT_CODED = "not coded";
 const live = (msg) => { const el = $("#live"); if (el) el.textContent = msg; };
 
+// a work of works.json (`openalex:W…`, `s2orc:N`) and its IRIs: the one the graph mints
+// (kg:work/W…, kg:work/s2-N, under meta.json "base"; scripts/build_kg.py work_iri), which
+// dereferences to its page here, and its record in the index (owl:sameAs in the graph)
 function workIri(id) {
+  const i = id.indexOf(":");
+  const kind = id.slice(0, i), x = id.slice(i + 1);
+  return `${S.meta.base}work/${kind === "openalex" ? x : "s2-" + x}`;
+}
+function externalIri(id) {
   const i = id.indexOf(":");
   const kind = id.slice(0, i), x = id.slice(i + 1);
   return kind === "openalex" ? `https://openalex.org/${x}` : `https://api.semanticscholar.org/CorpusID:${x}`;
 }
 function idFromIri(u) {
-  if (u.startsWith("https://openalex.org/W")) return "openalex:" + u.slice(21);
-  if (u.startsWith("https://api.semanticscholar.org/CorpusID:")) return "s2orc:" + u.slice(41);
-  return null;
+  const w = S.meta.base ? S.meta.base + "work/" : null;
+  if (!w || !u.startsWith(w)) return null;
+  const x = u.slice(w.length);
+  return x.startsWith("s2-") ? "s2orc:" + x.slice(3) : "openalex:" + x;
 }
 const workHref = (id) => "#/work/" + encodeURIComponent(id);
 
@@ -123,6 +132,11 @@ const STRATUM_LABEL = {
   D: "D found in full texts, cites no seed",
 };
 const yn = (b) => (b ? "yes" : "no");
+// the list behind the venue flag and its snapshot (method.json facts.venue_flag, from protocol/venue-risk.toml)
+const venueList = () => {
+  const v = (S.facts && S.facts.venue_flag) || {};
+  return `${v.list || "predatoryjournals.org"} lists${v.snapshot ? " of " + v.snapshot : ""}`;
+};
 function facetDefs() {
   const F = [
     { key: "stratum", label: "Stratum", gloss: "strata", get: (w) => [w.stratum ?? NONE], order: ["A", "B", "C", "D"], labels: STRATUM_LABEL, open: true },
@@ -143,7 +157,7 @@ function facetDefs() {
     { key: "coded_by", label: "Coded by", gloss: "coding", get: (w) => [w.coded_by ?? NOT_CODED] },
     { key: "engagement_uncertain", label: "Engagement marked uncertain", get: (w) => [yn(w.engagement_uncertain)], order: ["yes", "no"] },
     { key: "not_the_work", label: "Text held is another work", get: (w) => [yn(w.not_the_work)], order: ["yes", "no"] },
-    { key: "flagged_venue", label: "Venue flagged (predatoryjournals.org)", get: (w) => [yn(w.flagged_venue)], order: ["yes", "no"] },
+    { key: "flagged_venue", label: `Venue on the ${venueList()}`, gloss: "venue", get: (w) => [yn(w.flagged_venue)], order: ["yes", "no"] },
   ];
   for (const [q, label] of Object.entries(PATTERN_Q)) {
     F.push({ key: "p." + q, label, group: "Modelling patterns (agents)", gloss: "pattern-" + q, get: (w) => (w.patterns && w.patterns[q]) || [] });
@@ -283,12 +297,11 @@ function viewOverview(main) {
     without citing them (stratum D), with what is known of each work's relation to SOSA/SSN: how deeply it engages
     with it, which version, modules and terms it uses, how it models observations and results, and the errors in
     the names it writes.</p>
-    <p class="note"><strong>About the codes.</strong> The codes (engagement, version, modules, terms, results, errors,
-    domains…) are made by a language model on a codebook, from the full text or the abstract: Claude Sonnet 5.5 coded
-    every work; Claude Opus 5.5 coded a subset, and where it did, its answers are used. The modelling patterns are
-    coded by Claude Opus 5.5 agents from excerpts of the full texts. The name classes and simple-result forms are found
-    by script in the texts. Each code says who made it; the <a href="#/methodology">methodology</a> says how, and its
-    glossary defines every code.</p>
+    <p class="note"><strong>About the codes.</strong> The codes are made by language models on a codebook, by agents
+    (the modelling patterns) and by scripts (the names and simple results); each code says who made it. They come
+    with a targeted human validation: the first author checks every name the script classes as an error, and seeded
+    samples of the works behind the main facts. The
+    <a href="#/methodology">methodology</a> says how the codes are made and defines each of them.</p>
   </div>
   <div class="cards">
     <div class="card"><a href="#/works"><div class="big">${fmt(W.length)}</div>candidate works</a></div>
@@ -317,6 +330,7 @@ function viewOverview(main) {
     <li><a href="#/terms">Terms</a>: the SOSA/SSN terms the works use, by version used.</li>
     <li><a href="#/methodology">Methodology</a>: how the observatory is built, and the glossary of every code.</li>
     <li><a href="#/sparql">SPARQL</a>: the knowledge graph (codes, citations, artefacts), explored in the browser with Sparklis, a query builder in natural language, or queried in SPARQL in its YASGUI view, with examples.</li>
+    <li><a href="vocab.html">Vocabulary</a>: the vocabulary of the knowledge graph (<code>slr:</code>), its data model, its code lists (SKOS concept schemes) and its competency questions.</li>
   </ul>
   <h2>Data</h2>
   <ul class="prose">
@@ -637,11 +651,11 @@ function viewWorks(main, r) {
 
 function exportWorks(rows) {
   const qs = Object.keys(PATTERN_Q);
-  const head = ["id", "url", "title", "year", "type", "authors", "venue", "publisher", "doi", "stratum", "seeds", "text_seeds",
+  const head = ["id", "iri", "url", "title", "year", "type", "authors", "venue", "publisher", "doi", "stratum", "seeds", "text_seeds",
     "countries", "flagged_venue", "fulltext", "not_the_work", "coded_by", "basis", "engagement", "engagement_uncertain",
     "version_used", "modules", "terms", "term_iris", "result_pattern", "value_properties", "domain", "subdomain", "companions",
     "gaps", "errors", "names", "simple_results", ...qs.map((q) => "pattern_" + q)];
-  const out = rows.map((w) => head.map((k) => k === "url" ? workIri(w.id) : k.startsWith("pattern_") ? (w.patterns[k.slice(8)] || []) : w[k]));
+  const out = rows.map((w) => head.map((k) => k === "iri" ? workIri(w.id) : k === "url" ? externalIri(w.id) : k.startsWith("pattern_") ? (w.patterns[k.slice(8)] || []) : w[k]));
   download(`sosa-ssn-works-${rows.length}.csv`, csv(head, out));
 }
 
@@ -666,7 +680,8 @@ function viewWork(main, r) {
   }
   document.title = (w.title || w.id).slice(0, 60) + " · " + TITLE;
   const iri = workIri(w.id);
-  const src = w.id.startsWith("openalex:") ? `<a href="${esc(iri)}" rel="noopener">OpenAlex ${esc(w.id.slice(9))}</a>` : `<a href="${esc(iri)}" rel="noopener">Semantic Scholar CorpusID ${esc(w.id.slice(6))}</a>`;
+  const ext = externalIri(w.id);
+  const src = w.id.startsWith("openalex:") ? `<a href="${esc(ext)}" rel="noopener">OpenAlex ${esc(w.id.slice(9))}</a>` : `<a href="${esc(ext)}" rel="noopener">Semantic Scholar CorpusID ${esc(w.id.slice(6))}</a>`;
   const list = (a) => (a && a.length ? a.map((x) => `<code>${esc(x)}</code>`).join(" ") : '<span class="muted">none</span>');
   const val = (v, g) => Array.isArray(v) ? (g ? codeList(g, v) : list(v)) : v === null || v === undefined || v === "" ? '<span class="muted">—</span>' : g ? codeLink(g, v) : esc(v);
   const figs = S.figures.filter((f) => f.main && f.set && f.set.has(w.id)).sort((a, b) => a.order - b.order);
@@ -678,11 +693,13 @@ function viewWork(main, r) {
   <dl class="kv">
     <dt>Year</dt><dd>${w.year ?? "—"}</dd>
     <dt>Type</dt><dd>${esc(w.type || "—")}</dd>
-    <dt>Venue</dt><dd>${esc(w.venue || "—")}${w.publisher ? ` <span class="muted">(${esc(w.publisher)})</span>` : ""}${w.flagged_venue ? ' <span class="tag">venue flagged by predatoryjournals.org</span>' : ""}</dd>
+    <dt>Venue</dt><dd>${esc(w.venue || "—")}${w.publisher ? ` <span class="muted">(${esc(w.publisher)})</span>` : ""}${w.flagged_venue ? ` <a class="tag" href="${glossHref("venue", "yes")}"${defAttrs("venue", "yes")}>on the ${esc(venueList())}</a>` : ""}</dd>
     <dt>Links</dt><dd>${w.doi ? `<a href="https://doi.org/${esc(w.doi)}" rel="noopener">doi:${esc(w.doi)}</a> · ` : ""}${src}</dd>
+    <dt>IRI</dt><dd><a href="${esc(iri)}"><code>${esc(iri)}</code></a> <span class="muted small">(in the knowledge graph; persistent)</span></dd>
     <dt>Stratum</dt><dd>${codeLink("strata", w.stratum, w.stratum, `st st-${esc(w.stratum)}`)} ${esc(STRATUM_LABEL[w.stratum] ? STRATUM_LABEL[w.stratum].slice(2) : "")}</dd>
     <dt>Seeds cited</dt><dd id="seeds">${codeList("seeds", w.seeds)}${w.text_seeds.length ? ` · names ${codeList("seeds", w.text_seeds)}` : ""}</dd>
     <dt>Countries</dt><dd>${esc(w.countries.join(", ") || "—")}</dd>
+    ${w.versions && w.versions.length ? `<dt>Other records</dt><dd>${w.versions.map((v) => `${v.doi ? `<a href="https://doi.org/${esc(v.doi)}" rel="noopener">doi:${esc(v.doi)}</a>` : `<a href="${esc(externalIri(v.id))}" rel="noopener"><code>${esc(v.id)}</code></a>`} <span class="muted small">(${esc(v.type || "record")}${v.year ? ", " + v.year : ""}; ${esc(v.rule)})</span>`).join("; ")}<br><span class="muted small">Versions of this work, counted once (equal DOI, arXiv identifier, equal title, or a preprint and its version).</span></dd>` : ""}
     <dt>Full text</dt><dd>${w.fulltext ? "held" : "not held"}${w.text_item && w.text_item !== w.id ? ` (as <code>${esc(w.text_item)}</code>)` : ""}${w.not_the_work ? ' · <strong>the text held is another work</strong>: its codes are not counted' : ""}</dd>
   </dl>
   <h2>Codes</h2>
@@ -695,8 +712,11 @@ function viewWork(main, r) {
   ${pats.length ? `<h3>Modelling patterns <span class="muted small">(coded by Claude Opus 5.5 agents from excerpts)</span></h3><dl class="kv">${pats.map(([q, v]) => `<dt><a href="${glossHref("pattern-" + q)}">${esc(PATTERN_Q[q] || q)}</a></dt><dd>${codeList("pattern-" + q, v)}</dd>`).join("")}</dl>` : ""}
   ${figs.length ? `<h3>Key figures that count this work</h3><ul>${figs.map((f) => `<li><a href="#/figures?open=${encodeURIComponent(f.key)}">${esc(f.label)}</a> <span class="muted small">(${esc(f.group)}: ${fmt(f.n)} works)</span></li>`).join("")}</ul>` : ""}
   <h2>Answers and quotations</h2>
-  ${S.meta.quotations === false ? '<p class="note">This version does not publish the quotations of the works: the answers are shown without their evidence.</p>' : ""}
-  <p class="muted small">From the knowledge graph: each answer with the agent it is attributed to (<code>prov:wasAttributedTo</code>) and the passages quoted as evidence (<code>oa:TextQuoteSelector</code>). <a href="#/sparql?query=${encodeURIComponent(workQuery(iri))}">See the query</a>.</p>
+  ${S.meta.quotations === false ? `<p class="note">This version does not publish the quotations of the works. Each one is given by its anchor
+  (<a href="vocab.html#QuoteAnchor"><code>slr:QuoteAnchor</code></a>): its length and SHA-256 once normalised (NFKC, lowercase, only a–z and 0–9 kept)
+  and its position in the observatory's normalised text of the work, with which anyone holding the work can check it
+  (<code>scripts/verify_quote.py</code>).</p>` : ""}
+  <p class="muted small">From the knowledge graph: each answer with the agent it is attributed to (<code>prov:wasAttributedTo</code>) and the passages quoted as evidence (<code>slr:evidence</code>${S.meta.quotations === false ? ", their anchors" : ""}). <a href="#/sparql?query=${encodeURIComponent(workQuery(iri))}">See the query</a>.</p>
   <p class="status" id="kg-status" role="status"></p>
   <div id="kg-answers"></div>`;
   if (w.engagement === null && !pats.length) {
@@ -710,13 +730,23 @@ function viewWork(main, r) {
   });
 }
 function workQuery(iri) {
+  if (S.meta.quotations === false) return `${PREFIXES}
+# every answer coded for one work, with its agent and the anchors of its quotations
+SELECT ?kind ?question ?value ?agent ?basis ?anchor ?length ?sha256 ?start WHERE {
+  VALUES ?work { <${iri}> }
+  ?c slr:about ?work ; a ?kind ; slr:question ?question ; prov:wasAttributedTo ?agent .
+  OPTIONAL { ?c slr:value ?value }
+  OPTIONAL { ?c slr:basis/skos:notation ?basis }
+  OPTIONAL { ?c slr:evidence ?anchor . ?anchor slr:quoteLength ?length ; slr:quoteSha256 ?sha256 .
+             OPTIONAL { ?anchor oa:hasSelector/oa:start ?start } }
+}`;
   return `${PREFIXES}
 # every answer coded for one work, with its agent and its quotations
 SELECT ?kind ?question ?value ?agent ?basis ?quote WHERE {
   VALUES ?work { <${iri}> }
   ?c slr:about ?work ; a ?kind ; slr:question ?question ; prov:wasAttributedTo ?agent .
   OPTIONAL { ?c slr:value ?value }
-  OPTIONAL { ?c slr:basis ?basis }
+  OPTIONAL { ?c slr:basis/skos:notation ?basis }
   OPTIONAL { ?c slr:evidence/oa:exact ?quote }
 }`;
 }
@@ -725,16 +755,24 @@ async function loadAnswers(w, iri) {
   const [codes, quotes, seeds] = await Promise.all([
     sparql(`${base}SELECT ?c ?kind ?q ?agent ?basis (GROUP_CONCAT(?v; separator="\\u001f") AS ?values) WHERE {
       ?c slr:about <${iri}> ; a ?kind ; slr:question ?q ; prov:wasAttributedTo ?agent .
-      OPTIONAL { ?c slr:value ?v } OPTIONAL { ?c slr:basis ?basis } } GROUP BY ?c ?kind ?q ?agent ?basis`),
-    sparql(`${base}SELECT ?c ?quote WHERE { ?c slr:about <${iri}> ; slr:evidence/oa:exact ?quote }`),
+      OPTIONAL { ?c slr:value ?v } OPTIONAL { ?c slr:basis/skos:notation ?basis } } GROUP BY ?c ?kind ?q ?agent ?basis`),
+    S.meta.quotations === false
+      ? sparql(`${base}SELECT ?c ?a ?n ?h ?s WHERE { ?c slr:about <${iri}> ; slr:evidence ?a . ?a slr:quoteLength ?n ; slr:quoteSha256 ?h .
+          OPTIONAL { ?a oa:hasSelector/oa:start ?s } }`)
+      : sparql(`${base}SELECT ?c ?quote WHERE { ?c slr:about <${iri}> ; slr:evidence/oa:exact ?quote }`),
     sparql(`${base}SELECT ?key ?title WHERE { <${iri}> cito:cites ?s . ?s slr:seedKey ?key ; dcterms:title ?title }`),
   ]);
   const B = (m) => m.json.results.bindings;
   const q = new Map();
+  // a quotation (private build) or its anchor (public build): length, SHA-256, position
+  // the anchor's description in Turtle, from this site's server (deploy/serve.py dereferences kg/)
+  const anchorHref = (u) => (S.meta.base && u.startsWith(S.meta.base) ? "kg/" + u.slice(S.meta.base.length) + ".ttl" : u);
+  const anchorHtml = (b) => `<div class="anchor small"><a href="${esc(anchorHref(b.a.value))}" title="The anchor of a quotation (${esc(b.a.value)}): SHA-256 of the normalised quotation ${esc(b.h.value)}">anchor</a>
+    <span class="muted">${fmt(b.n.value)} characters, ${b.s ? `at ${fmt(b.s.value)} of the normalised text` : "not located in the text"} · SHA-256</span> <code>${esc(b.h.value.slice(0, 16))}…</code></div>`;
   for (const b of B(quotes)) {
     const k = b.c.value;
     if (!q.has(k)) q.set(k, []);
-    q.get(k).push(b.quote.value);
+    q.get(k).push(b.quote ? `<blockquote class="quote">“${esc(b.quote.value)}”</blockquote>` : anchorHtml(b));
   }
   const rows = B(codes).map((b) => ({
     pattern: b.kind.value.endsWith("PatternCoding"),
@@ -748,11 +786,11 @@ async function loadAnswers(w, iri) {
   rows.sort((a, b) => (a.pattern - b.pattern) || ((order.indexOf(a.q) + 1 || 99) - (order.indexOf(b.q) + 1 || 99)) || a.q.localeCompare(b.q));
   const st = $("#kg-status");
   if (!st) return;
-  st.textContent = `${rows.length} answers, ${B(quotes).length} quotations.`;
+  st.textContent = `${rows.length} answers, ${B(quotes).length} quotations${S.meta.quotations === false ? " (their anchors)" : ""}.`;
   $("#kg-answers").innerHTML = rows.length ? `<div class="table-wrap"><table class="codes"><thead><tr><th scope="col">Question</th><th scope="col">Answer and quotations</th><th scope="col">Coded by</th></tr></thead><tbody>${rows.map((r) => `
     <tr><td>${esc(r.pattern ? (PATTERN_Q[r.q] || r.q) : r.q.replace(/_/g, " "))}${r.pattern ? '<div class="who">pattern</div>' : ""}</td>
     <td>${r.values.length ? r.values.map((v) => `<div>${r.pattern ? codeLink("pattern-" + r.q, v) : Q_GLOSS[r.q] ? codeLink(Q_GLOSS[r.q], v) : esc(v)}</div>`).join("") : '<span class="muted">no value</span>'}
-      ${r.quotes.map((t) => `<blockquote class="quote">“${esc(t)}”</blockquote>`).join("")}</td>
+      ${r.quotes.join("")}</td>
     <td class="who">${codeLink("coding", r.agent, MODEL_NAME[r.agent] || r.agent)}${r.basis ? `<br>from the ${esc(r.basis)}` : ""}</td></tr>`).join("")}</tbody></table></div>` : "";
   const sb = B(seeds);
   if (sb.length && $("#seeds")) {
@@ -925,11 +963,11 @@ function viewTerms(main, r) {
 }
 
 /* ---------- SPARQL ---------- */
-// the prefixes shown in the results: those of meta.json ("slr" first: its namespace is inside "kg")
+// the prefixes shown in the results: those of meta.json
 let PFX = [];
 function setPrefixes(prefixes) {
   PREFIXES = prefixBlock(prefixes);
-  const keep = ["slr", "kg", "fabio", "cito", "mod", "xsd", "dcterms", "dcat", "prov", "oa", "rdfs", "owl"];
+  const keep = ["slr", "kg", "fabio", "cito", "mod", "xsd", "dcterms", "dcat", "prov", "oa", "rdfs", "owl", "skos"];
   PFX = [...keep.filter((p) => prefixes[p]).map((p) => [p + ":", prefixes[p]]), ...NS];
 }
 function term(t) {
@@ -953,7 +991,7 @@ function footer() {
   if (!el) return;
   const d = S.meta.date || (S.meta.generated || "").slice(0, 10);
   const when = d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "";
-  el.innerHTML = `<p>${when ? `Data of ${esc(when)}. ` : ""}Licence <a rel="license" href="${esc(S.meta.license || "https://creativecommons.org/licenses/by/4.0/")}">${esc(S.meta.license_name || "CC BY 4.0")}</a>.</p>`;
+  el.innerHTML = `<p>${when ? `Data of ${esc(when)}. ` : ""}Licence <a rel="license" href="${esc(S.meta.license || "https://creativecommons.org/licenses/by/4.0/")}">${esc(S.meta.license_name || "CC BY 4.0")}</a>. The <a href="vocab.html">vocabulary</a> of the knowledge graph.</p>`;
 }
 
 /* ---------- methodology and glossary ---------- */
@@ -989,6 +1027,11 @@ function viewMethodology(main, r) {
   the works that cite the seeds, compared with OpenAlex's, and completes the records. <strong>S2ORC</strong>, the corpus
   of open-access full texts of Semantic Scholar, is scanned for the texts of the candidates and for SOSA/SSN names; the
   <strong>open-access PDFs</strong> that OpenAlex locates give the other full texts.</p>
+  ${S.facts && S.facts.duplicates && S.facts.duplicates.clusters ? `<p>One work, one entry: the records of one work
+  (a preprint and its published version, a chapter indexed twice, the same paper in both indexes) are merged by
+  script, on equal DOIs, arXiv identifiers, and equal titles with near years. ${fmt(S.facts.duplicates.linked)} records
+  of ${fmt(S.facts.duplicates.clusters)} works are linked to the record kept, the most complete published version; a
+  work's page lists them under <em>Other records</em>, and every count counts the work once.</p>` : ""}
   <h2 id="m-strata">3. Strata A to D</h2>
   <p>Each candidate work is in one <a href="${glossHref("strata")}">stratum</a>:
   ${["A", "B", "C", "D"].map((x) => `${codeLink("strata", x, x, `st st-${x}`)} ${esc(def("strata", x) || "")} (<a href="#/works?stratum=${x}">${fmt(st(x))} works</a>)`).join("; ")}.</p>
@@ -1003,7 +1046,11 @@ function viewMethodology(main, r) {
   <a href="${glossHref("modules")}">modules</a>, terms, extensions, <a href="${glossHref("result_pattern")}">result patterns</a>,
   <a href="${glossHref("value_properties")}">value properties</a>, <a href="${glossHref("errors")}">errors</a>,
   <a href="${glossHref("domain")}">domain</a>, companion vocabularies, artefacts and gaps. Each answer comes with up to three
-  quotations copied exactly from the text, which a script checks against it, and a short justification.
+  quotations copied exactly from the text, which a script checks against it, and a short justification.${S.meta.quotations === false && S.meta.quotation_anchors ? `
+  This version does not publish the quotations: each is given by its <a href="vocab.html#QuoteAnchor">anchor</a>, the length
+  and SHA-256 of the quotation once normalised and its position in the observatory's normalised text of the work
+  (${fmt(S.meta.quotation_anchors.anchors)} anchors, ${fmt(S.meta.quotation_anchors.located)} located), which anyone
+  holding the work can check (<code>slr/scripts/verify_quote.py</code>).` : ""}
   Claude Sonnet 5.5 coded every work; Claude Opus 5.5 coded a subset, and where it did, its answers are used
   (${fmt(byOpus)} of the ${fmt(coded)} coded works; ${fmt(fullCoded)} were coded from the full text).</p>
   <h2 id="m-patterns">6. Modelling patterns</h2>
@@ -1101,7 +1148,7 @@ function viewSparql(main, r) {
   <a href="https://github.com/oxigraph/oxigraph" rel="noopener">Oxigraph</a> compiled to WebAssembly: loading the graph takes a
   few seconds, and no query leaves your browser. Works are FaBiO expressions with their OpenAlex or Semantic Scholar IRI;
   each code is an <code>slr:Coding</code> or <code>slr:PatternCoding</code> with <code>slr:about</code>, <code>slr:question</code>,
-  <code>slr:value</code> and <code>prov:wasAttributedTo</code>${S.meta.quotations === false ? "" : ", and <code>slr:evidence</code> → <code>oa:exact</code> quotations"};
+  <code>slr:value</code> (and <code>slr:code</code>, the SKOS concept of a closed value, defined in the <a href="vocab.html#code-lists">code lists</a>) and <code>prov:wasAttributedTo</code>${S.meta.quotations === false ? ", and <code>slr:evidence</code> → <code>slr:QuoteAnchor</code>, the anchors of the quotations (length, SHA-256 and position, no text)" : ", and <code>slr:evidence</code> → <code>oa:exact</code> quotations"};
   the citation of SOSA/SSN is a <code>cito:Citation</code>.</p>
   <p>Download: <a href="${DATA}kg.ttl.gz" download>kg.ttl.gz</a> (the graph, Turtle, gzip) ·
   <a href="${DATA}works.json" download>works.json</a> (the works and their codes) ·

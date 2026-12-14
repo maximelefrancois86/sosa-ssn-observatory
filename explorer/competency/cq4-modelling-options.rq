@@ -1,0 +1,12 @@
+# question: For each modelling choice (how a work writes the time of an observation, its result, its unit, its properties…), which works take each option?
+# group: choice option
+# The modelling patterns are coded by agents from excerpts of the full texts (slr:PatternCoding);
+# "not-shown" (the excerpts do not show the choice) and the free-text "other idioms" are left out.
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?work ?choice ?option WHERE {
+  ?c a slr:PatternCoding ; slr:about ?work ; slr:question ?q ; slr:value ?option .
+  FILTER (?q != slr:p-other && ?option != "not-shown")
+  ?q rdfs:label ?choice .
+}
+ORDER BY ?choice ?option

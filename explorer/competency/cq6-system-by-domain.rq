@@ -1,0 +1,12 @@
+# question: Which works use the class System of SOSA/SSN (ssn:System, sosa:System or the ssn:System of SSN-XG), in which application domain?
+# group: domain
+# slr:usesTerm: the terms the language model coded, resolved to their IRIs; the domain is its
+# code (works with no domain code are listed as "(no domain)").
+PREFIX slr: <https://w3id.org/sosa-ssn-observatory/vocab#>
+SELECT ?work ?term ?domain WHERE {
+  VALUES ?term { <http://www.w3.org/ns/ssn/System> <http://www.w3.org/ns/sosa/System> <http://purl.oclc.org/NET/ssnx/ssn#System> }
+  ?work slr:usesTerm ?term .
+  OPTIONAL { ?d slr:about ?work ; slr:question slr:q-domain ; slr:value ?dom }
+  BIND (COALESCE(?dom, "(no domain)") AS ?domain)
+}
+ORDER BY ?domain

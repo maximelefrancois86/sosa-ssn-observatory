@@ -1,0 +1,27 @@
+item,question,first,second,verdict,comment
+openalex:W2907996754,system_individuals,types-and-instances,individual-devices,first coder,
+openalex:W2966249670,property_individuals,specific,both,first coder,
+openalex:W3184451757,system_individuals,types-and-instances,individual-devices,first coder,
+openalex:W3212446860,hosting,platform,subsystem,both,
+openalex:W4316659945,unit_placement,on-property,on-result-node,second coder,"on result, 
+not on property directly, 
+also attached to the separate ""definition of the property"", a QoCDefinition"
+openalex:W4406062764,system_individuals,individual-devices,types-and-instances,second coder,
+openalex:W4407919831,property_individuals,specific,generic,first coder,say specific but use a generic name -> error ?
+openalex:W4415050885,property_individuals,both,specific,first coder,
+openalex:W4415507007,system_individuals,generic-individuals,individual-devices,second coder,
+openalex:W7143478328,system_individuals,types-and-instances,individual-devices,first coder,
+openalex:W7149001482,property_individuals,both,specific,first coder,
+openalex:W7149001482,feature_typing,domain-only,both,both,
+s2orc:158938101,time,resultTime-literal,own-time-property,second coder,
+s2orc:209382758,property_source,catalogue,"own-classes, own-individuals",other (comment),"own-individuals , but class qu:QuantityKind"
+s2orc:218901255,property_individuals,class,both,second coder,
+s2orc:221911457,grouping,collection-sosa,"collection-ssn-ext, own-collection",first coder,
+s2orc:225300711,property_source,own-individuals,catalogue,first coder,
+s2orc:246189192,system_individuals,generic-individuals,individual-devices,first coder,
+s2orc:255799616,system_individuals,generic-individuals,individual-devices,first coder,"generic-individuals with error: hijack sosa namespace (counted as first coder: Maxime, 2026-12-13)"
+s2orc:258357266,property_source,catalogue,own-individuals,second coder,own individuals form a catalogue
+s2orc:259287114,result_form,own-result-node,qudt,second coder,
+s2orc:282443533,property_individuals,generic,specific,second coder,
+s2orc:282443533,result_form,simple-literal,own-value-property,first coder,use wrongly hasResult ? (as a data property)
+s2orc:284836782,system_individuals,types-and-instances,individual-devices,other (comment),Generic

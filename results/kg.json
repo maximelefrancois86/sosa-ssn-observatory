@@ -1,10 +1,10 @@
 {
  "macros": {
-  "triples": "242,358",
-  "works": "3,067",
+  "triples": "394,875",
+  "works": "3,426",
   "key-figures": "171",
-  "public-triples": "205,715"
+  "public-triples": "368,394"
  },
  "generated_by": "slr/scripts/build_kg.py",
- "date": "2026-11-14"
+ "date": "2026-12-14"
 }

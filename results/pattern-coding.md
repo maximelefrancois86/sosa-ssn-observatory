@@ -2,166 +2,168 @@
 
 Written by `scripts/pattern_coding.py ingest` from run `2026-11-14T1117` (codebook `protocol/patterns-codebook.md`, coder: claude-opus-5-5 (Claude Code agents)). Recommendations, not decisions of the readers.
 
-Works prepared: 481; coded: 481; quotations found in the excerpts: 1539 of 1539 (100.0 %).
+Works prepared: 532; coded: 510 works (22 codings of a duplicate record of a work set aside, scripts/dedupe.py); quotations found in the excerpts: 1699 of 1699 (100.0 %).
 
 ## Agreement of a second, independent coder
 
-60 works drawn by a seeded hash (raw/2026-11-14T1117-patterns-coded-R1.jsonl).
+210 works drawn by a seeded hash (2026-11-14T1117-patterns-coded-R1.jsonl, 2026-11-14T1117-patterns-coded-R2-1.jsonl, 2026-11-14T1117-patterns-coded-R2-2.jsonl, 2026-11-14T1117-patterns-coded-R2-3.jsonl, 2026-11-14T1117-patterns-coded-R2-4.jsonl, 2026-11-14T1117-patterns-coded-R2-5.jsonl, 2026-11-14T1117-patterns-coded-R2-6.jsonl): R1 among all the works, R2 and later among the works where the first coder sees a choice.
 
-| Question | Works | Same set of values | Cohen's kappa | Mean Jaccard |
-|---|---|---|---|---|
-| property_individuals | 60 | 56 | 0.83 | 0.93 |
-| property_source | 60 | 57 | 0.87 | 0.96 |
-| punning | 60 | 59 | 0.79 | 0.98 |
-| system_individuals | 60 | 54 | 0.76 | 0.90 |
-| result_form | 60 | 53 | 0.81 | 0.92 |
-| unit_placement | 60 | 59 | 0.96 | 0.98 |
-| time | 60 | 59 | 0.96 | 0.98 |
-| hosting | 60 | 55 | 0.70 | 0.92 |
-| location | 60 | 58 | 0.91 | 0.97 |
-| grouping | 60 | 56 | 0.83 | 0.93 |
-| feature_typing | 60 | 59 | 0.94 | 0.98 |
+| Question | Works | Same set of values | Cohen's kappa | Mean Jaccard | Works shown by a coder | Same | kappa on them |
+|---|---|---|---|---|---|---|---|
+| property_individuals | 210 | 189 | 0.82 | 0.90 | 92 | 71 | 0.63 |
+| property_source | 210 | 188 | 0.83 | 0.91 | 97 | 75 | 0.68 |
+| punning | 210 | 204 | 0.72 | 0.97 | 14 | 8 | 0.37 |
+| system_individuals | 210 | 185 | 0.79 | 0.88 | 95 | 70 | 0.55 |
+| result_form | 210 | 187 | 0.85 | 0.92 | 118 | 95 | 0.76 |
+| unit_placement | 210 | 200 | 0.91 | 0.95 | 71 | 61 | 0.82 |
+| time | 210 | 195 | 0.88 | 0.93 | 90 | 75 | 0.76 |
+| hosting | 210 | 183 | 0.72 | 0.87 | 73 | 46 | 0.49 |
+| location | 210 | 188 | 0.80 | 0.92 | 70 | 48 | 0.67 |
+| grouping | 210 | 174 | 0.71 | 0.85 | 92 | 56 | 0.53 |
+| feature_typing | 210 | 204 | 0.93 | 0.97 | 56 | 50 | 0.84 |
+
+Differences, all questions: 213; "not shown" against an option or "none": 151; overlapping sets of options: 38; sets of options with nothing in common: 24.
 
 ## property_individuals
 
-Shown in 157 of the 481 works coded; the coder hesitated on 80.
+Shown in 162 of the 510 works coded; the coder hesitated on 83.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 324 |  |
-| generic | 91 | 58 % |
-| specific | 33 | 21 % |
-| class | 25 | 16 % |
+| not-shown | 348 |  |
+| generic | 94 | 58 % |
+| specific | 33 | 20 % |
+| class | 27 | 17 % |
 | both | 8 | 5 % |
 
 ## property_source
 
-Shown in 163 of the 481 works coded; the coder hesitated on 9.
+Shown in 167 of the 510 works coded; the coder hesitated on 9.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 318 |  |
-| own-individuals | 93 | 57 % |
-| own-classes | 62 | 38 % |
+| not-shown | 343 |  |
+| own-individuals | 95 | 57 % |
+| own-classes | 65 | 39 % |
 | catalogue | 31 | 19 % |
 
 ## punning
 
-Shown in 16 of the 481 works coded; the coder hesitated on 2.
+Shown in 16 of the 510 works coded; the coder hesitated on 2.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 465 |  |
+| not-shown | 494 |  |
 | yes | 8 | 50 % |
 | no | 8 | 50 % |
 
 ## system_individuals
 
-Shown in 149 of the 481 works coded; the coder hesitated on 51.
+Shown in 157 of the 510 works coded; the coder hesitated on 55.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 332 |  |
-| individual-devices | 80 | 54 % |
-| types-and-instances | 56 | 38 % |
-| generic-individuals | 13 | 9 % |
+| not-shown | 353 |  |
+| individual-devices | 86 | 55 % |
+| types-and-instances | 58 | 37 % |
+| generic-individuals | 13 | 8 % |
 
 ## result_form
 
-Shown in 197 of the 481 works coded; the coder hesitated on 41.
+Shown in 203 of the 510 works coded; the coder hesitated on 43.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 284 |  |
-| simple-literal | 78 | 40 % |
-| own-result-node | 69 | 35 % |
-| own-value-property | 29 | 15 % |
-| qudt | 26 | 13 % |
-| om | 9 | 5 % |
-| by-reference | 5 | 3 % |
-| structured | 5 | 3 % |
-| nested | 1 | 1 % |
-| schema-org | 1 | 1 % |
+| not-shown | 307 |  |
+| simple-literal | 79 | 39 % |
+| own-result-node | 73 | 36 % |
+| own-value-property | 29 | 14 % |
+| qudt | 27 | 13 % |
+| om | 9 | 4 % |
+| by-reference | 5 | 2 % |
+| structured | 5 | 2 % |
+| nested | 1 | 0 % |
+| schema-org | 1 | 0 % |
 
 ## unit_placement
 
-Shown in 106 of the 481 works coded; the coder hesitated on 15.
+Shown in 110 of the 510 works coded; the coder hesitated on 15.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 375 |  |
-| on-result-node | 42 | 40 % |
-| none | 22 | 21 % |
+| not-shown | 400 |  |
+| on-result-node | 43 | 39 % |
+| none | 22 | 20 % |
+| on-property | 13 | 12 % |
 | on-sensor-or-collection | 12 | 11 % |
-| on-property | 12 | 11 % |
 | in-literal | 11 | 10 % |
-| on-observation | 8 | 8 % |
+| on-observation | 10 | 9 % |
 
 ## time
 
-Shown in 145 of the 481 works coded; the coder hesitated on 31.
+Shown in 154 of the 510 works coded; the coder hesitated on 38.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 336 |  |
-| resultTime-literal | 81 | 56 % |
-| own-time-property | 48 | 33 % |
-| phenomenonTime-owl-time | 20 | 14 % |
+| not-shown | 356 |  |
+| resultTime-literal | 87 | 56 % |
+| own-time-property | 51 | 33 % |
+| phenomenonTime-owl-time | 20 | 13 % |
 | phenomenonTime-literal | 4 | 3 % |
 | forecast | 2 | 1 % |
 | none | 1 | 1 % |
 
 ## hosting
 
-Shown in 97 of the 481 works coded; the coder hesitated on 12.
+Shown in 100 of the 510 works coded; the coder hesitated on 14.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 384 |  |
-| platform | 81 | 84 % |
-| subsystem | 16 | 16 % |
+| not-shown | 410 |  |
+| platform | 83 | 83 % |
+| subsystem | 18 | 18 % |
 | deployment | 12 | 12 % |
 
 ## location
 
-Shown in 109 of the 481 works coded; the coder hesitated on 27.
+Shown in 111 of the 510 works coded; the coder hesitated on 28.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 372 |  |
-| own-property | 55 | 50 % |
-| on-system | 46 | 42 % |
-| geosparql | 38 | 35 % |
-| on-feature | 30 | 28 % |
+| not-shown | 399 |  |
+| own-property | 57 | 51 % |
+| on-system | 47 | 42 % |
+| geosparql | 38 | 34 % |
+| on-feature | 29 | 26 % |
 | on-platform | 23 | 21 % |
 | wgs84 | 21 | 19 % |
-| on-observation | 18 | 17 % |
+| on-observation | 19 | 17 % |
 | schema-org | 1 | 1 % |
 
 ## grouping
 
-Shown in 111 of the 481 works coded; the coder hesitated on 8.
+Shown in 120 of the 510 works coded; the coder hesitated on 8.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 370 |  |
-| one-by-one | 51 | 46 % |
-| stream | 27 | 24 % |
-| own-collection | 22 | 20 % |
-| collection-sosa | 15 | 14 % |
+| not-shown | 390 |  |
+| one-by-one | 58 | 48 % |
+| stream | 29 | 24 % |
+| own-collection | 21 | 18 % |
+| collection-sosa | 15 | 12 % |
 | collection-ssn-ext | 2 | 2 % |
 | series-literal | 2 | 2 % |
 
 ## feature_typing
 
-Shown in 89 of the 481 works coded; the coder hesitated on 23.
+Shown in 94 of the 510 works coded; the coder hesitated on 27.
 
 | Value | Works | Share of the works where it is shown |
 |---|---|---|
-| not-shown | 392 |  |
-| subclass | 42 | 47 % |
-| explicit | 26 | 29 % |
-| domain-only | 20 | 22 % |
+| not-shown | 416 |  |
+| subclass | 44 | 47 % |
+| explicit | 28 | 30 % |
+| domain-only | 21 | 22 % |
 | both | 1 | 1 % |
 
 ## other (free text)
@@ -196,6 +198,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W2908120732`: SSN terms are re-declared in an own ex: namespace (ex:Sensor, ex:observedProperty, ex:onPlatform), with observedProperty on the sensor.
 - `openalex:W2909376481`: Actuations with a feature of interest (light, window) and stream rules deriving user events (closeTo, stoppedFrom) from observations.
 - `openalex:W2945125411`: New sensor types are added as ssn:Sensor subclasses to an IoT dictionary built by knowledge extraction.
+- `openalex:W2950174485`: The object of interest to which the smartphone is attached is a subclass of both ssn:Platform and ssn:FeatureOfInterest; DUL and MUO complement SSN for values and units.
 - `openalex:W2951278088`: Edge devices are sosa:Platform (written <http://www.w3.org/ns/sosa#Platform>), and ssn:Property is used for hardware resources and data volume/velocity/variety capabilities matched against task requirements.
 - `openalex:W2961974912`: The ontology evolves from the sensor data stream, under a consistency model for updates and new concepts.
 - `openalex:W2963438881`: Lightweight stream ontology: StreamObservation (sosa:Observation subclass) carries only values and timestamps, metadata (sensor, unit, quantity kind, location, service) sit on the IotStream.
@@ -205,12 +208,15 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W2970064150`: The result of a web service call (a Yelp search) is wrapped as a sosa observation blank node by a JavaScript accessor.
 - `openalex:W2972992288`: The feature of interest is used to hold the sensor and actuator limits and faulty patterns against which observations are compared; Sampling stores observations over a period.
 - `openalex:W2974197489`: Own relations (:isObservationFor, :isObservedPropertyFor, :isDataSourceFor) link hazards, observations, observed properties and data sources.
+- `openalex:W2977865058`: A social IoT ontology reuses ssn:Location as the object of its own hasLocation property, alongside wgs84:SpatialThing; the figure text is too garbled to say more.
 - `openalex:W2979435185`: The kind of measurement is given by the type of the result node (HeartRateObservationValue) rather than an observed property.
 - `openalex:W2980451194`: Reuses a non-existent sosa:ObservationValue; actuations are HTTP requests with OWL-S preconditions and effects for AI planning.
 - `openalex:W2985339799`: Properties carry the expected value type (semic:observationType / actionType) and static properties hold literal values; sosa:Sensor is split into physical and virtual (software) sensors.
 - `openalex:W2985807578`: IoT devices modelled as a subclass of sosa:Platform inside a privacy preference ontology, with no observations.
 - `openalex:W2987452795`: Built on the 2011 SSN with DUL: indicators are ssn:SensorOutput and scoring processes are ssn:Sensing with inputs and outputs. Observations satisfy goals expressed by benchmarks.
+- `openalex:W2989572172`: Domain notions subclass old SSN classes: SemanticNotification from ssn:Observation, Users from ssn:System, NotificationThreshold from ssn:ObservationValue.
 - `openalex:W2989739206`: Rules as SPARQL CONSTRUCT stored in RDF (SPIN-like rso:) classify observations (health:Healthy); misspelled ssn:observerBy.
+- `openalex:W2992879629`: N3 rules derive sensor queries and observations whose symptom (SN:hasSymptom) feeds fault diagnosis; uses sosa:hasObservation, a term SOSA does not define.
 - `openalex:W2995271153`: The feature of interest of fault-detection observations is a sensor itself; actuations produce system states with own timespans, inserted by SPARQL Update rules.
 - `openalex:W2999380148`: A bridge cross-section is declared a sosa:Platform hosting the sensors installed on it. Observations produced by R2RML mappings and stored in HBase.
 - `openalex:W3001254279`: Multi-typing: a musical instrument individual is at once an iot:Thing, mo:Instrument, prov:Entity and sosa:Platform.
@@ -239,6 +245,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W3177319477`: Observations subclassed per meaning and rule outcome (ExhibitProximityObservation, ObservationToHighLevelEnergy) with SWRL rules deciding lamp brightness.
 - `openalex:W3180800754`: Mobile sensors whose observations are coordinates (m2ssn:MobileSensor); complex event detection over multimedia sensor observations.
 - `openalex:W3184451757`: Calibrated sensors carry a dynamic transfer model whose parameters have units and uncertainties, with covariance matrices encoded in MathML.
+- `openalex:W3197279399`: System properties (accuracy, sensitivity, operating range) described with ssn-system classes, their values as schema:PropertyValue with schema:minValue/maxValue and a QUDT unit in schema:unitCode.
 - `openalex:W3200558953`: The feature of interest is a node per property and location (tempFOI/location/001); about 80 to 90 triples per observation.
 - `openalex:W3201971413`: The patient wearing a sensor is modelled as the platform that hosts it; situations detected by C-SPARQL aggregates over windows.
 - `openalex:W3203151633`: Queries use 2011 SSN terms (observedBy, observationResultTime, hasValue) under the 2017 ssn: namespace, with iot-lite for quantity kinds and devices.
@@ -262,6 +269,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W4220838552`: Each observable property declares the observation type it takes as value (semic:observationType), observations are subclassed per type (occupancy observations), and static properties hold literal values.
 - `openalex:W4226190403`: Models written in YAML and converted to N-Quads to generate edge deployments.
 - `openalex:W4226271820`: SOSA classes used only as qb:concept of Data Cube dimensions and measures, combined with SKOS concepts.
+- `openalex:W4226370265`: Derived spatial relations are annotated with ssn:resultTime through RDF-star; SOSA terms are written with the ssn: prefix; sensors are attached to the vehicle by own properties (:mountedOn) and streams by :generatedBy.
 - `openalex:W4229018183`: Data-quality assessments are attached per observation through idqa:qualityOfObservation, a subproperty of ssn-system:qualityOfObservation, after SHACL validation; the IoT device collecting data is called a sosa:Sampler.
 - `openalex:W4229052159`: Process steps and transformation processes are subclasses of sosa:Actuation, performed by sosa:Actuator (PO2:Material) with sosa:Procedure (PO2:Method); observations are attached to steps.
 - `openalex:W4237246775`: Alignment axioms only (SOSA to PROV-O, OBOE, BCO/OBI/BFO), no instance data. oboe:Measurement is made equivalent to sosa:Observation and an OBOE observation groups measurements through rdfs:member; ssn:Property is aligned to bfo:Quality.
@@ -305,6 +313,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W4388540746`: sosa:isObservedBy links observations to gateways (the property is meant for observable properties); observations are presence intervals derived from image interpretation.
 - `openalex:W4388720837`: Lists ssn:PowerConsumption among SSN core entities, a term that SSN does not define, with legacy ssn:ObservationValue and ssn:SensorOutput.
 - `openalex:W4390098492`: In a MERODE domain model, a Device class generalises Sensor and Actuator and a Device Usage class generalises Observation, Actuation and Sampling; an own Platform Deployment ties a platform to one feature of interest.
+- `openalex:W4390308309`: The work's model adds a data acquisition system class (DAS) that implements sosa:Procedure.
 - `openalex:W4391093128`: Uses non-existent SOSA terms (sosa:madeObservation, sosa:hasObservableProperty, sosa:isObservedBy) and ssn:Device as a subclass of ssn:System; a controller regulates observable properties (priv:controls).
 - `openalex:W4391684103`: The patient is the feature of interest of the observations, queried through sosa:isFeatureOfInterestOf.
 - `openalex:W4391713859`: The observation module is centred on FeatureOfInterest and ObservationValue (an SSN 2011 class) mixed with SOSA, OWL-Time and OM/QUDT terms.
@@ -335,6 +344,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W4407919831`: Observation IRIs minted from the OPC UA nodeId and the timestamp; RML stream mapping from OPC UA.
 - `openalex:W4408472960`: dcat:Dataset declared a subclass of sosa:Result to point to files and external databases (dcat:DataService) from observations.
 - `openalex:W4409191336`: The work models IoT measurements with SAREF (saref:Measurement, saref:hasValue, saref:isMeasuredIn), not SOSA/SSN; SOSA is only compared and declared as a prefix.
+- `openalex:W4409637388`: Quantities (Temperature, CO2, NO2) are subclasses of sosa:FeatureOfInterest while sensor readings are a subclass of sosa:ObservableProperty, conflating property, feature and observation.
 - `openalex:W4410794932`: Indoor-positioning observations of workers have locations as their values and are chained by dicp:hasNextObservation; observedProperty points to saref:Property in the SAREF alignment.
 - `openalex:W4411369836`: Observations are satellite images (sors:SatelliteImage equivalent to sosa:Observation) subclassed per satellite (LandsatImage, SentinelImage, MODISImage); results are subclassed per land-cover percentage.
 - `openalex:W4411440164`: sosa:Observation and saref:Measurement are mapped to the work's own observation and measurement classes for construction quality inspection.
@@ -348,6 +358,7 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W4415398083`: Only SOSA properties are imported, not its classes; observations are subclassed into NumericObservation and StatusObservation, and sensors are linked by own correlation and influence properties for diagnosis.
 - `openalex:W4415507007`: The fused value and its standard deviation go on the result (qudt:standardUncertainty); observations are then translated into logical facts for regulation checking.
 - `openalex:W4415974463`: Observations subclassed per quantity (ex:TemperatureObservation); the C-SPARQL queries re-mint SOSA properties in the work's anomaly: namespace (anomaly:hosts, anomaly:madeObservation, anomaly:hasSimpleResult).
+- `openalex:W7019259560`: Emission calculations over observation results are SPARQL CONSTRUCT steps whose outputs are linked to EP-Plan variables, recording a provenance trace.
 - `openalex:W7116695360`: Observations kept as rows of a time-series database with sosa:madeBySensor, quantity, unit, value and timestamp columns, federated with Brick/BOT graphs.
 - `openalex:W7117991961`: sosa:hasSimpleResult used with a structured QUDT node instead of a literal.
 - `openalex:W7118161186`: Names an own class in the sosa namespace (sosa:ObservableVehicleProperty) and own relations observesVehicleProperty; ADAS as ssn:System subclass for forensic investigation.
@@ -359,9 +370,12 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W7128318862`: SensorThings API entities mapped to SOSA with OWL functional and inverse-functional constraints to detect inconsistencies; result and unit arrays of MultiDatastreams lose their pairing when flattened.
 - `openalex:W7128925937`: hasSimpleResult mapped as subproperty of domain quantity properties (Length, Volume); SWRL rules over observations infer hazards.
 - `openalex:W7134970444`: Measurements hang off asset states (AssetState → Measurement) with an uncertainty value; measurement IRIs embed probe and timestamp.
+- `openalex:W7135432687`: Domain relations are declared subproperties of ssn:isPropertyOf (vulnerabilityOfElementAtRisk).
+- `openalex:W7135994103`: In KWG, sosa:FeatureOfInterest is reinterpreted to cover anything with a spatial representation and geometry.
 - `openalex:W7139934035`: Observations carry key-value tags (<hasTags>, <keyTag>, <keyValue>) used to select time series for AI services.
 - `openalex:W7143478328`: Observation classes defined by a value restriction on hasSimpleResult (ex:HighTempObservation) for anomaly classification; sosa:observes points to a unit.
 - `openalex:W7147154016`: A textbook example in which the device is a platform hosting its sensing element; the observation shown has no sensor or property link.
+- `openalex:W7148221653`: An observation is linked to the executed process task during which it was made (meta:observedOn), inferred by a CONSTRUCT over resultTime and the hosting platform.
 - `openalex:W7148571504`: Quality of Observation attributes (qoo:hasQoO) attached to observation values; virtual sensors described with SSN capabilities.
 - `openalex:W7148666581`: Sensor subclasses for mobility (hssn:MobileSensor, hssn:StaticSensor) and a coverage area per sensor, tracked over time with past coverage areas and OWL-Time entities.
 - `openalex:W7148860605`: SWRL privacy rules over observations, which are matched to terms of service by an own string observation_name and given data categories and privacy rules.
@@ -379,9 +393,12 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W7152090635`: Controllers and predictors implement procedures (pep:implements) and optimise properties of HVAC spaces as features of interest.
 - `openalex:W7152396788`: Zones and devices are subclasses of a platform and nest through sosa:hosts; quality indicators are attached to observations or sensors.
 - `openalex:W7153352983`: ssn:observedProperty given on raster scientific field layers (ex:BaseLayer with rows, cols, WKT bbox) rather than on observations.
+- `openalex:W7158729080`: Observation kinds are the work's own classes (core:Capture, core:Record) with DL universal restrictions on sosa:hasResult and sosa:madeBySensor, used to flag wrong modelling and infer result types.
+- `openalex:W7160184733`: In the episodic KG schema, daily-activity videos are linked to a camera by sosa:madeBySensor, with multimedia descriptors (mssn bounding boxes, visual segments) as classes.
 - `openalex:W7160320950`: ssn:observes links a service or its telemetry to a seas:Process rather than a sensor to a property.
 - `openalex:W7161559072`: Observations subclassed per feature type (RoadObservation, IncidentObservation, ActivityObservation); a shortcut property from road to length besides the observation.
 - `openalex:W7163808232`: Observation events carry sensor and timestamp so that precise measurements are fetched from a time-series database on demand.
+- `openalex:W7164620721`: Observation streams are fragmented (TREE relations) on the sosa:madeBySensor path for access control and traversal.
 - `openalex:W7165866707`: Observation subclasses per quantity (EnvironmentTemperatureObservation) and a local aal:madeBySensor subproperty used in place of sosa:madeBySensor.
 - `openalex:W7167743913`: TBox only: SEAS energy forms beside sosa:ObservableProperty, ethic modes attached to ssn:System, devices linked to sensors by ioto:hasSensor.
 - `openalex:W7171320046`: Actuator modules linked to agricultural properties by ssn:forProperty; observations named by kind (NDVIObservation) as individuals.
@@ -390,8 +407,22 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `openalex:W7214725585`: Results linked to evidence resources (photos, videos, reports) and data segments; crack states model the temporal evolution of the feature.
 - `openalex:W7214739339`: Spatial relations link sensors, observable properties and bridge components, with space types from SPOT.
 - `openalex:W7221564856`: Observations carry no feature of interest; they reach the machine through the sensor and the own property am:isAttachedToMachine. sosa:Sensor and sosa:Actuator are declared subclasses of an own am:Device class to keep OWL 2 RL.
+- `openalex:W7223667088`: Retrieval follows sosa:hasFeatureOfInterest from observations to hydrological features to gather literal attributes for RAG.
 - `openalex:W7225094972`: Observations are evidence (EvidenceObservation) clustered into maintained hazard events; one feature of interest per incoming bundle.
 - `openalex:W7225115631`: Observations subclassed per modality (TimeSeriesObservation, ImageObservation, ComputedObservation derivedFrom sources); SWRL rules compare simple results with specification limits bound to the same observable property; DetectionMethod subclasses sosa:Procedure.
+- `openalex:W7226027974`: Anomaly rules are mapped to PANOPTES Policy individuals linked to the site, over a SOSA/SSN and CIDOC-CRM aligned digital twin ontology.
+- `openalex:W7235036865`: Local alignment classes rt:Observation, rt:Sensor, rt:InspectionPlatform subclass SOSA classes, while an equivalence Observation = sosa:Observation is also declared; the observation is linked to a platform directly, and inspections are also prov:Activity.
+- `openalex:W7237363365`: Observations from several edge sources are fused into one RDF graph and heuristics resolve uncertain observations, adding triples (e.g. classifying a truck).
+- `openalex:W7239494416`: Sensor readings are MTConnect data items (class Dataitem with subclasses Temperature, Pressure…) attached to device components by mto:hasDataItem, not SOSA observations; ssn:hasPart is used though it is not an SSN term.
+- `openalex:W7239533087`: Uses terms absent from SOSA (sosa:hasId, sosa:hasSimpleValue, sosa:hasUnit) and attaches sensors to building elements by lfm:hasSensor rather than sosa:hosts.
+- `openalex:W7239535972`: An interoceptive signal is modelled as an ObservableProperty originating inside a system, with the system concept taken from Mizoguchi and Borgo rather than SSN.
+- `openalex:W7239537677`: The work mirrors the SOSA pattern in its own COPE namespace (cope:Observation, cope:observedProperty) rather than using SOSA terms in its data.
+- `openalex:W7239545334`: Observations are subclassed per kind (homein:LocationObservation); the result is a place individual and the feature of interest is a person.
+- `openalex:W7239570612`: Computing-continuum nodes are platforms whose runtime metrics (throughput, latency, availability) are observable properties.
+- `openalex:W7239621062`: Derived (scaled) observations point to a scaling procedure by sosa:usedProcedure; property individuals carry rdfs:domain and rdfs:range as if they were RDF properties.
+- `openalex:W7239644249`: Observations are subclassed (deo:ImpactObservation) and linked to a hazard by sosa:hasUltimateFeatureOfInterest.
+- `openalex:W7239683263`: SWRL rules compare observation results with comfort settings and set an oaic:activate flag on actuators; sosa:Observation is declared equivalent to oaic:Measurement, with NightObservation and DayObservation subclasses defined by result time.
+- `openalex:W7239690515`: The feature of interest IRI is minted from latitude and longitude, so a location acts as the feature of interest in the mapping.
 - `s2orc:116374294`: Property IRIs invented in the ssn namespace; IFC devices linked to sensors by ssn:observedBy.
 - `s2orc:12551620`: Old SSN data published from a relational database with D2RQ mappings that generate both the sensor-type classes and the sensor instances.
 - `s2orc:129943213`: SOSA is aligned by mapping: sosa:Observation made equivalent to lhr:EnvSSNResource, sosa:madeObservation to a subproperty of lhr:hasResource, sosa:resultTime to lhr:hasObservationDateTime.
@@ -468,7 +499,6 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `s2orc:247157978`: sosa:resultTime drives window membership of LDP stream containers.
 - `s2orc:247158231`: Detected bounding boxes linked to tracked objects with sosa:isSampleOf, asserted by soft ASP rules for video stream fusion.
 - `s2orc:247358657`: Instance IRIs are minted under the specification URL (https://www.w3.org/TR/vocab-ssn/Sensor{col3}); a toy weather example for table-to-graph mapping.
-- `s2orc:248006013`: Terms are invented in the ssn namespace: ssn:Temperature, ssn:WindSpeed, ssn:relativehumidity as datatype properties.
 - `s2orc:248368566`: Cameras are the features of interest of aggregated count observations, the aggregation tool being the sensor; aggregation function given by cot:usingFunction.
 - `s2orc:248790886`: sosa:hasSimpleResult applied to the result node rather than the observation; Jena rules over observations for fault detection and control, with Brick points.
 - `s2orc:249442873`: Observations are stream events whose materialised inferences are cached by structure; sensors and properties are static background knowledge.
@@ -480,7 +510,6 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `s2orc:252976593`: Social media users treated as social sensors (sosa:Sensor) and tweets annotated with sosa:resultTime and the property they report on.
 - `s2orc:254754915`: Observations are deliberately kept out of the knowledge graph (BIM-IoTDI) to avoid growth; only sensors, properties and rooms are described semantically, with BOT, IFC and Brick.
 - `s2orc:255799616`: The record subject <sosa/sensor/86338> is typed sosa:Weather_Station (a term not in SOSA) yet carries observedProperty and hasSimpleResult; all IRIs minted in the sosa namespace. Tweets modelled as social sensors observing a property.
-- `s2orc:256061953`: Quality-of-context indicators (precision, freshness) are attached to the sensor output of each observation.
 - `s2orc:256589646`: Datasets are modelled as collections of virtual entities whose primary source is a sensor, linked with PROV-O activities such as measurement campaigns.
 - `s2orc:258059842`: An own class of collections of EV registrations (ev-ont:ElectricVehicleRegistrationCollection) modelled on sosa:ObservationCollection, without SOSA observations.
 - `s2orc:258140669`: A hosts property relates a welding machine to the part it welds; whether it is sosa:hosts is not shown.
@@ -512,7 +541,6 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `s2orc:271710251`: Observable properties carry the file locations of acceptance limits and results; observations link to test reports by an own property.
 - `s2orc:272085822`: Observations are event detections whose results are events, with the detection rule as sosa:Procedure; raw readings stay in InfluxDB and the model links each sensor to its InfluxDB instance.
 - `s2orc:272260384`: Reuses SSN 2011 through the Global City Indicator Pollution ontology: concentrations link directly to the weather station by ssn:isProducedBy, keeping raw and calibrated values side by side.
-- `s2orc:273482761`: Observations subclassed per theme (kwg-ont:VulnerabilityObservation); census and survey statistics modelled as observations of regions and S2 cells; integration through the spatial feature rather than shared properties.
 - `s2orc:273501528`: ssn:hasProperty links objects of video scenes to their characteristics in a causal knowledge graph, outside any sensing context.
 - `s2orc:273501606`: ssn:hasProperty links objects of video scenes to their characteristics in a causal knowledge graph.
 - `s2orc:273502244`: Property chains compose sosa:hasFeatureOfInterest with spatial relations to S2 grid cells, which act as features for gridded data.
@@ -521,7 +549,6 @@ Shown in 89 of the 481 works coded; the coder hesitated on 23.
 - `s2orc:276449905`: Sensors are omitted when no data layer describes them; observations are validated with generic SOSA-SHACL shapes.
 - `s2orc:278697593`: ssn:System given an ethics mode (:hasEthicMode) and privacy attributes from ColPri; SEAS connections between systems.
 - `s2orc:279301474`: Test messages use non-standard SSN terms (ssn:hasID, ssn:hasUnit with qu:DegreeCelsius) as inputs to an automatic mapping system.
-- `s2orc:280017575`: A knowledge graph merging 2011 SSN and SOSA terms, choosing ssn:Property over sosa:ObservableProperty as the property class.
 - `s2orc:281134834`: Laptop hardware components (temperature, pressure, humidity sensors) reuse sosa:Sensor subclasses in a digital product passport ontology.
 - `s2orc:281653562`: Replaces sosa:actsOnProperty with an own 'actsOn' relation between Actuator and ActuableProperty after its reasoner inferred Actuation and Actuator equivalent.
 - `s2orc:281825082`: Sensors are linked to their observations through a hasResult relation, and threshold readings are tied to building components by an own ContainedIn relation; SOSA is aligned rather than reused directly.

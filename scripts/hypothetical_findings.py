@@ -17,7 +17,9 @@ less those whose text that model took for another work or a whole volume
 (`text_is_the_work` = no).
 RQ2 counts every such work, by basis (full text or abstract); RQ3 to RQ9 count the works
 coded from their full text only (protocol section 4: the works coded from an abstract are
-reported apart). Standard library only.
+reported apart). One coding per work: the records of one work (scripts/dedupe.py,
+corpus/duplicate-of.csv) count once, with the coding `one_coding_per_work` takes. Standard
+library only.
 """
 import collections
 import csv
@@ -29,7 +31,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from article_macros import num, pct, tex_escape  # noqa: E402
-from strata import ROOT, load_corpus, load_seeds  # noqa: E402
+from strata import ROOT, canonical, duplicate_rows, load_corpus, load_seeds, merged_stratum  # noqa: E402
 
 RESULTS = ROOT / "results"
 LEVELS = ["E0", "E1", "E2", "E3", "E4", "E5"]
@@ -126,19 +128,56 @@ def ladder_answers():
             answers[item] = rec
             source[item] = mid
             (not_work.add if a["text_is_the_work"] == "no" else not_work.discard)(item)
-    return answers, not_work, source
+    return one_coding_per_work(answers, not_work, source)
+
+
+SUPERSEDED = {}  # item -> item whose coding is taken for its work (filled by ladder_answers)
+ALL_ANSWERS = {}  # item -> answers, every item coded, before one coding per work is taken
+
+
+def one_coding_per_work(answers, not_work, source):
+    """One coding per work (scripts/dedupe.py, corpus/duplicate-of.csv): of the items and
+    records of one work that a model coded, the coding taken is one from the full text before
+    one from the abstract, a text that is the work before one that is not, a text held before
+    the work was taken in from a watch before the text taken in with it, then the coding of
+    the kept record, then that of the record nearest it (strata.one_per_work). The other codings
+    are kept in the raw runs and in recommendations.jsonl, not counted; SUPERSEDED lists them."""
+    from strata import load_corpus, one_per_work
+    # the record of a work taken in from an observatory watch (harvest_openalex.py --take-in)
+    # when the work already had a text of another record, coded before: that coding stays
+    later = {f"openalex:{w['openalex']}" for w in load_corpus() if w.get("intake")}
+
+    def worse(i):
+        e = answers[i].get("engagement")
+        return (e is None, i in not_work, (e or {}).get("basis") == "abstract", i in later)
+    ALL_ANSWERS.clear()
+    ALL_ANSWERS.update(answers)
+    chosen = one_per_work([i for i in answers if answers[i]], worse)
+    keep = set(chosen.values())
+    SUPERSEDED.clear()
+    SUPERSEDED.update({i: chosen[canonical(i)] for i in answers if answers[i] and i not in keep})
+    answers = {i: a for i, a in answers.items() if i in keep}
+    return answers, not_work & keep, {i: v for i, v in source.items() if i in keep}
 
 
 def items():
+    """{item: item} of screening/items.jsonl, each with `work`, the kept record of its work
+    (scripts/dedupe.py), and `stratum`, the stratum of the merged work (that of build_items.py
+    when the work is in no cluster)."""
     out = {}
     with open(ROOT / "screening/items.jsonl", encoding="utf-8") as f:
         for d in map(json.loads, f):
+            d["work"] = canonical(d["item"])
+            d["stratum"] = merged_stratum(d["item"], d["stratum"])
             out[d["item"]] = d
     return out
 
 
 def work_meta():
-    """(by openalex id, by doi) of the candidates, for the year and the seeds cited."""
+    """(by openalex id, by doi) of the candidates and stratum D works, for the year and the seeds
+    cited. A record linked to another (corpus/duplicate-of.csv) resolves to the metadata of its
+    kept record, under its own OpenAlex id and DOI; the kept record carries the seeds of its
+    whole cluster. So a lookup by the identifiers of any item gives the merged work."""
     by_id, by_doi = {}, {}
     for w in load_corpus():
         by_id[w["openalex"]] = w
@@ -151,6 +190,26 @@ def work_meta():
                 by_id.setdefault(w["openalex"], w)
                 if w.get("doi"):
                     by_doi.setdefault(w["doi"].lower(), w)
+    for r in duplicate_rows():
+        k = r["kept"]
+        if not k.startswith("openalex:") or k[9:] not in by_id:
+            continue
+        kept = by_id[k[9:]]
+        if r["id"] == k:
+            if sorted(kept.get("seeds") or []) != sorted(r["seeds_merged"].split()):
+                kept = by_id[k[9:]] = {**kept, "seeds": r["seeds_merged"].split()}
+                if kept.get("doi"):
+                    by_doi[kept["doi"].lower()] = kept
+            continue
+    for r in duplicate_rows():
+        k = r["kept"]
+        if r["id"] == k or not k.startswith("openalex:") or k[9:] not in by_id:
+            continue
+        kept = by_id[k[9:]]
+        if r["id"].startswith("openalex:"):
+            by_id[r["id"][9:]] = kept
+        if r["doi"]:
+            by_doi[r["doi"].lower()] = kept
     return by_id, by_doi
 
 
@@ -193,6 +252,8 @@ def main():
     full = [i for i in pop if basis[i] != "abstract"]
     eng = {i: answers[i]["engagement"]["value"] for i in pop}
     M["coded"] = num(len(pop))
+    # codings of a duplicate record of a work already counted (scripts/dedupe.py): set aside
+    M["dup-codings-aside"] = num(len(SUPERSEDED))
     by_model = collections.Counter(source[i] for i in pop)
     for name, mid in (("opus", "claude-opus-5-5"), ("sonnet", "claude-sonnet-5-5")):
         M[f"from-{name}"] = num(by_model.get(mid, 0))
@@ -264,8 +325,18 @@ def main():
     ver = {i: answers[i].get("version_used", {}).get("value", "unknown") for i in users}
 
     # RQ3: version cited x version used
+    # the seeds a work cites: OpenAlex, else the Semantic Scholar citation harvests (works that
+    # only Semantic Scholar links to a seed belong to strata A and B, not to "none")
+    from findings_rq123 import s2_citing
+    s2 = s2_citing()
+    s2_by_doi = {d["doi"]: d for d in s2.values() if d["doi"]}
+
     def cited(i):
         seeds = meta(i).get("seeds") or []
+        if not seeds:
+            d = s2.get(int(i[6:])) if i.startswith("s2orc:") else None
+            d = d or s2_by_doi.get((its.get(i, {}).get("doi") or "").lower())
+            seeds = sorted(d["seeds"]) if d else []
         roles = {role.get(s) for s in seeds}
         if not seeds:
             return "none"
@@ -515,7 +586,7 @@ def main():
     # RQ9: gaps, by keyword themes
     gap_pop = [i for i in full if eng[i] in ("E2", "E3", "E4", "E5")]
     gaps = {i: (answers[i].get("gaps", {}).get("value") or "").strip() for i in gap_pop}
-    gaps = {i: g for i, g in gaps.items() if g and not re.match(r"^(none|no gaps?|not reported|n/?a)\b", g, re.I)}
+    gaps = {i: g for i, g in gaps.items() if g and not re.match(r"^(none|no gaps?|not reported|n/?a|unknown)\b", g, re.I)}
     M["gap-works"] = num(len(gaps))
     M["gap-works-pct"] = pct(len(gaps), len(gap_pop), 0)
     about = {i for i, g in gaps.items() if re.search(r"sosa|ssn|semantic sensor", g, re.I)}
